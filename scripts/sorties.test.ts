@@ -1,7 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  commenceAvant20h, convientAuxAges, creneaux, depuisAjout, depuisMetropole, depuisRegion, erreurAjout, reservationExplicite, sansDoublons,
+  commenceAvant20h, convientAuxAges, creneaux, depuisAjout, depuisDatatourisme, depuisMetropole, depuisRegion, erreurAjout, lireCsv,
+  reservationExplicite, sansDoublons,
 } from "./sorties.ts";
 
 test("âges : garde si au moins un enfant de 3 à 9 ans peut y aller (DEC-07)", () => {
@@ -156,7 +157,8 @@ test("ajouts : une sortie complète passe, avec son lien vers l'organisateur", (
 test("ajouts : on refuse ce qui est incomplet ou hors règles", () => {
   assert.match(erreurAjout({ ...ajout, lienOrganisateur: undefined })!, /lienOrganisateur/);
   assert.match(erreurAjout({ ...ajout, date: "12/12/2026" })!, /date/);
-  assert.match(erreurAjout({ ...ajout, lat: 48.85, lon: 2.35 })!, /km/);
+  assert.match(erreurAjout({ ...ajout, lat: 48.85, lon: 2.35 })!, /zones/);
+  assert.equal(erreurAjout({ ...ajout, ville: "Vannes", lat: 47.658, lon: -2.76 }), null); // DEC-43
   assert.match(erreurAjout({ ...ajout, pilule: "Concerts" })!, /pilule/);
   assert.match(erreurAjout({ ...ajout, id: "Avec Espace" })!, /id/);
   assert.equal(depuisAjout({ ...ajout, ageMin: 12 }, ["2026-12-12"]), null); // DEC-07
@@ -170,4 +172,45 @@ test("ajouts : le fichier du dépôt est valide", async () => {
   for (const a of ajouts) assert.equal(erreurAjout(a), null, `${a?.titre} : ${erreurAjout(a)}`);
   const ids = ajouts.filter((a: any) => a.id).map((a: any) => a.id);
   assert.equal(new Set(ids).size, ids.length, "deux ajouts ont le même id");
+});
+
+// ---------- DATAtourisme (DEC-43) ----------
+
+const enTete = "Nom_du_POI,Categories_de_POI,Latitude,Longitude,Adresse_postale,Code_postal_et_commune,Periodes_regroupees,Contacts_du_POI,Description,URI_ID_du_POI";
+const cat = (...t: string[]) => t.map((x) => `https://www.datatourisme.fr/ontology/core#${x}`).join("|");
+const dt = {
+  Nom_du_POI: "Heure du conte", Categories_de_POI: cat("ChildrensEvent", "CulturalEvent", "EntertainmentAndEvent", "PointOfInterest"),
+  Latitude: "47.668", Longitude: "-2.982", Adresse_postale: "Place de la République", Code_postal_et_commune: "56400#Auray",
+  Periodes_regroupees: "2026-12-12<->2026-12-13|2026-12-20<->2026-12-20", Contacts_du_POI: "Médiathèque#https://mediatheque.example.fr/|#",
+  Description: "", URI_ID_du_POI: "https://data.datatourisme.fr/38/abc-123",
+};
+
+test("CSV : guillemets, virgules et retours à la ligne dans un champ", () => {
+  const l = lireCsv(`a,b\n"x, ""y""","deux\nlignes"\r\nz,w\n`);
+  assert.deepEqual(l, [{ a: 'x, "y"', b: "deux\nlignes" }, { a: "z", b: "w" }]);
+  assert.equal(lireCsv(`${enTete}\n`).length, 0);
+});
+
+test("DATAtourisme : une sortie par jour couvert, sans heure ni âge inventés", () => {
+  const s = depuisDatatourisme(dt, ["2026-12-12", "2026-12-13", "2026-12-14"]);
+  assert.deepEqual(s.map((x) => x.date), ["2026-12-12", "2026-12-13"]);
+  assert.deepEqual([s[0]!.id, s[0]!.ville, s[0]!.pilule, s[0]!.debut, s[0]!.ageMin], ["d-abc-123-2026-12-12", "Auray", "Histoires", null, null]);
+  assert.equal(s[0]!.lienOrganisateur, "https://mediatheque.example.fr/");
+});
+
+test("DATAtourisme : sans la marque enfants, le titre doit en parler, sans concert ni vente (DEC-17)", () => {
+  const jours = ["2026-12-12"];
+  const sansMarque = (Nom_du_POI: string, ...types: string[]) =>
+    depuisDatatourisme({ ...dt, Nom_du_POI, Categories_de_POI: cat("EntertainmentAndEvent", ...types) }, jours).length;
+  assert.equal(sansMarque("Marché de Noël de Belz", "SaleEvent"), 1);
+  assert.equal(sansMarque("Atelier d'écriture", "Traineeship"), 0);
+  assert.equal(sansMarque("Concert de Noël", "Concert"), 0);
+  assert.equal(sansMarque("Vente directe des glaces de la ferme", "SaleEvent"), 0);
+});
+
+test("DATAtourisme : écarte le trop loin, les lieux et les longues périodes", () => {
+  const jours = ["2026-12-12"];
+  assert.equal(depuisDatatourisme({ ...dt, Latitude: "48.39", Longitude: "-4.49" }, jours).length, 0); // Brest
+  assert.equal(depuisDatatourisme({ ...dt, Categories_de_POI: cat("Museum", "PointOfInterest") }, jours).length, 0);
+  assert.equal(depuisDatatourisme({ ...dt, Periodes_regroupees: "2026-12-01<->2027-01-05" }, jours).length, 0);
 });

@@ -19,7 +19,7 @@ Un parent de jeunes enfants vit à Nantes. Un mercredi, un week-end ou un jour d
 
 ## 2. Pour qui
 
-- **Cœur de cible :** les parents d'enfants de 3 à 9 ans à Nantes et alentours (jusqu'à 1 h de voiture) qui, le jour même, se demandent « on fait quoi aujourd'hui ? ». Tout arbitrage se tranche en leur faveur.
+- **Cœur de cible :** les parents d'enfants de 3 à 9 ans à Nantes et alentours (jusqu'à 1 h de voiture), et autour de Vannes et Auray (45 min, DEC-43), qui, le jour même, se demandent « on fait quoi aujourd'hui ? ». Tout arbitrage se tranche en leur faveur.
 - **Hors cible :** les parents d'ados de 12 ans et plus, qui ont d'autres envies et plus d'autonomie ; les organisateurs, qui n'auront pas d'espace pour publier en V1.
 - **Le job à accomplir :** « Quand un mercredi, un week-end ou un jour de vacances arrive sans programme, je veux voir d'un coup d'œil les sorties adaptées à l'âge de mes enfants près de chez moi, pour en choisir une en 2 minutes. »
 

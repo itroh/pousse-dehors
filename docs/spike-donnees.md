@@ -15,6 +15,7 @@ Mesuré le 2026-12-04 (un vendredi), sur le samedi 5, le dimanche 6 et le mercre
 | Agrégat public OpenAgenda (`evenements-publics-openagenda`) | API ouverte, sans clé, sur [public.opendatasoft.com](https://public.opendatasoft.com) | toute la France, tous les agendas OpenAgenda (communes, quartiers, musées, associations) ; champs `age_min`, `age_max` | Licence Ouverte | quotidienne ; **peu de gain** : 5 sorties nouvelles sur 4 jours (mesure du 2026-12-04, voir plus bas) |
 | Comptes Instagram de parents (@plein_centre, @momesnantais) | aucune API ; les sorties y passent surtout en story (24 h) | | | **pas exploitable** automatiquement ; reste une source d'inspiration |
 | Agenda de Plein Centre, l'association des commerçants du centre-ville ([pleincentre.net/evenements](https://pleincentre.net/evenements/)) | site WordPress, sans API ni flux ; bloque les scripts | centre-ville de Nantes ; surtout des animations de Noël, une partie pour enfants (contes en librairie, déambulations) | | suivi par la veille du lundi (`docs/veille.md`), ajouté le 2026-12-08 |
+| **DATAtourisme, export Bretagne** (`datatourisme-reg-bre.csv`, [data.gouv.fr](https://www.data.gouv.fr/datasets/datatourisme-la-plateforme-nationale-des-donnees-touristiques)) | fichier CSV, sans clé | la Bretagne, par les offices de tourisme ; branché pour la zone Vannes et Auray (DEC-43) | Licence Ouverte | quotidienne |
 | Kidiklik Loire-Atlantique ([44.kidiklik.fr](https://44.kidiklik.fr/)), agrégateur privé de sorties pour enfants (Société Kidiklik, Cholet) | site sans API ; une page par sortie ; des mises en avant payées | tout le département, dont Saint-Nazaire et les zoos, fermes et parcs | reproduction interdite sans autorisation (mentions légales) | **repérage seulement** : suivi par la veille du lundi, chaque sortie vérifiée chez son organisateur ; ajouté le 2026-12-08 |
 
 ## Source 1 : l'agenda de Nantes Métropole
@@ -162,6 +163,10 @@ Demande : élargir aux sorties à 45 min de voiture de Vannes et d'Auray (enviro
 **Non testés depuis le cloud (connexion refusée) :** aires de jeux OpenStreetMap, liste des Musées de France, Data ES (piscines).
 
 **Conclusion :** DATAtourisme, déjà publié chaque jour sans clé, couvre Auray, la baie de Quiberon et l'arrière-pays ; Vannes passe par l'agenda de son office de tourisme (lecture des fiches ou flux demandé) et par la veille.
+
+**Le Morbihan entier ?** (mesure du 2026-12-12) Le cercle de 50 km autour de Vannes et d'Auray couvre déjà presque tout le département : Lorient à 46 km de Vannes, Pontivy à 48, Ploërmel à 41, Belle-Île à 46. Sur deux mois, DATAtourisme donne 79 sorties pour enfants dans le Morbihan ; seules 9 sont hors du cercle (Le Faouët, La Gacilly, Mauron, Cléguérec), à plus d'1 h de Vannes. À l'inverse, le cercle prend Quimperlé et Clohars-Carnoët (Finistère) et le pays de Redon. Le Morbihan n'ouvre pas de nouvelle source ouverte : OpenAgenda n'y a que 74 entrées sur deux mois, aucune pour enfants ; Lorient Agglomération publie 122 jeux de données sur data.gouv.fr, aucun agenda. **Le vrai trou, c'est Lorient** : 1 seule sortie en deux mois dans DATAtourisme, l'office Lorient Bretagne Sud n'y publie pas. Piste : son agenda ([lorientbretagnesudtourisme.fr](https://www.lorientbretagnesudtourisme.fr/fr/agenda/date-a-date)) en veille.
+
+**Premier passage du script (export du 2026-12-12) :** 64 sorties pour enfants du 12 au 15 décembre, dont 23 le samedi : marchés de Noël (Belz, Caro, Pluneret), la calèche et la maison du Père Noël à Auray, Branféré, les trains du Père Noël à Camors et Pontivy, contes à Plouharnel.
 
 ## Les types d'activité (pour le filtre de l'étape ②)
 

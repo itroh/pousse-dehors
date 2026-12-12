@@ -1,17 +1,17 @@
-// Récupère les sorties des deux sources ouvertes, produit public/sorties.json et, avec la clé secrète, les range dans la base (DEC-26).
-// Les règles appliquées ici viennent de docs/decisions.md (DEC-07, DEC-09, DEC-13, DEC-14, DEC-15)
+// Récupère les sorties des trois sources ouvertes, produit public/sorties.json et, avec la clé secrète, les range dans la base (DEC-26).
+// Les règles appliquées ici viennent de docs/decisions.md (DEC-07, DEC-09, DEC-13, DEC-14, DEC-15, DEC-43)
 // et les sources sont décrites dans docs/spike-donnees.md.
 
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createClient } from "@supabase/supabase-js";
-import { NANTES, distanceKm } from "../src/lib/geo.ts";
+import { dansUneZone, distanceKm } from "../src/lib/geo.ts";
 import { SUPABASE_URL } from "../src/lib/base.ts";
 
 export type Pilule = "Spectacles" | "Ateliers et jeux" | "Histoires" | "Expos et visites" | "Fêtes et marchés";
 
 export interface Sortie {
   id: string;
-  source: "metropole" | "region" | "ajout";
+  source: "metropole" | "region" | "datatourisme" | "ajout";
   titre: string;
   description: string | null;
   date: string; // AAAA-MM-JJ
@@ -36,7 +36,6 @@ export interface Sortie {
   accesFauteuil: boolean | null;
 }
 
-const RAYON_KM = 70; // « 1 h de voiture », à vol d'oiseau (DEC-16)
 const HEURE_MAX = "20:00"; // rien qui commence à 20 h ou plus (DEC-13)
 const AGE_MIN = 3;
 const AGE_MAX = 9;
@@ -47,6 +46,8 @@ const METROPOLE_API =
   "https://data.nantesmetropole.fr/api/explore/v2.1/catalog/datasets/244400404_agenda-evenements-nantes-metropole_v3/exports/json";
 const REGION_API =
   "https://data.paysdelaloire.fr/api/explore/v2.1/catalog/datasets/234400034_070-002_offre-touristique-fetes_et_manifestations-rpdl/exports/json";
+// L'export Bretagne de DATAtourisme, refait chaque nuit ; cette adresse data.gouv.fr mène toujours au dernier fichier (DEC-43).
+const DATATOURISME_BRETAGNE = "https://www.data.gouv.fr/api/1/datasets/r/ab746af8-d21a-42d1-acae-fdfb2e52ecd5";
 
 // Les 24 communes de Nantes Métropole : couvertes par l'agenda métropolitain, donc ignorées dans la base régionale.
 const COMMUNES_METROPOLE = [
@@ -98,7 +99,7 @@ const MOTS_ENFANTS =
   /enfant|famil|parent|\d+\s*(a|-)\s*\d+\s*ans|\d+\s*ans|kid|junior|p'?tit|conte|histoire|pere noel|noel|manege|marionnette|cirque|magie|gouter|chasse aux|jeux?\b|ludique|ferme/;
 
 export function titreParleDEnfants(titre: string): boolean {
-  return MOTS_ENFANTS.test(titre.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase());
+  return MOTS_ENFANTS.test(normaliserTitre(titre));
 }
 
 // DEC-23 : dans l'agenda métropole, une sortie marquée « enfants : non » passe si son titre annonce une fête
@@ -107,8 +108,13 @@ const MOTS_FETES = /enfant|famil|kid|noel|parade|manege/;
 const MOTS_ADULTES = /concert|conference|concours|portes ouvertes/;
 
 export function titreAnnonceUneFete(titre: string): boolean {
-  const t = titre.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const t = normaliserTitre(titre);
   return MOTS_FETES.test(t) && !MOTS_ADULTES.test(t);
+}
+
+/** Sans accents, en minuscules : la forme sur laquelle portent les listes de mots. */
+function normaliserTitre(titre: string): string {
+  return titre.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 }
 
 // ---------- utilitaires ----------
@@ -153,6 +159,32 @@ export async function lireJson(url: string): Promise<any[]> {
   const rep = await fetch(url);
   if (!rep.ok) throw new Error(`${url} → HTTP ${rep.status}`);
   return (await rep.json()) as any[];
+}
+
+export async function lireTexte(url: string): Promise<string> {
+  const rep = await fetch(url);
+  if (!rep.ok) throw new Error(`${url} → HTTP ${rep.status}`);
+  return rep.text();
+}
+
+/** Un fichier CSV (séparateur virgule, champs entre guillemets possibles) en lignes nommées par l'en-tête. */
+export function lireCsv(texteCsv: string): Record<string, string>[] {
+  const lignes: string[][] = [];
+  let ligne: string[] = [], champ = "", guillemets = false;
+  for (let i = 0; i < texteCsv.length; i++) {
+    const c = texteCsv[i]!;
+    if (guillemets) {
+      if (c === '"' && texteCsv[i + 1] === '"') { champ += '"'; i++; }
+      else if (c === '"') guillemets = false;
+      else champ += c;
+    } else if (c === '"') guillemets = true;
+    else if (c === ",") { ligne.push(champ); champ = ""; }
+    else if (c === "\n") { ligne.push(champ.replace(/\r$/, "")); lignes.push(ligne); ligne = []; champ = ""; }
+    else champ += c;
+  }
+  if (champ || ligne.length) { ligne.push(champ); lignes.push(ligne); }
+  const [entete, ...reste] = lignes;
+  return reste.filter((l) => l.length > 1).map((l) => Object.fromEntries(entete!.map((nom, i) => [nom, l[i] ?? ""])));
 }
 
 // ---------- source 1 : Nantes Métropole ----------
@@ -250,7 +282,7 @@ export function depuisRegion(r: any, jours: string[]): Sortie[] {
   if (!CATEGORIES_REGION_ENTIERES.has(r.categorie) && !titreParleDEnfants(r.nomoffre ?? "")) return [];
   if (r.commune && METROPOLE_NORM.has(normaliser(r.commune))) return [];
   if (typeof r.latitude !== "number" || typeof r.longitude !== "number") return [];
-  if (distanceKm(NANTES, { lat: r.latitude, lon: r.longitude }) > RAYON_KM) return [];
+  if (!dansUneZone({ lat: r.latitude, lon: r.longitude })) return [];
   const sorties: Sortie[] = [];
   const base = `r-${normaliser(r.nomoffre ?? "")}-${r.codeinseecommune ?? ""}`;
   for (const c of creneaux(r.ouverturegranule)) {
@@ -288,7 +320,93 @@ export function depuisRegion(r: any, jours: string[]): Sortie[] {
   return sorties;
 }
 
-// ---------- source 3 : sorties ajoutées (veille des lieux, docs/veille.md) ----------
+// ---------- source 3 : DATAtourisme, la base des offices de tourisme (Bretagne, DEC-43) ----------
+
+// Les types DATAtourisme (fin de l'adresse de chaque catégorie), regroupés en 5 pilules (DEC-15).
+// L'ordre compte, du plus précis au plus vague, comme PILULES.
+const PILULES_DATATOURISME: [string, Pilule][] = [
+  ["Market", "Fêtes et marchés"], ["GarageSale", "Fêtes et marchés"], ["BricABrac", "Fêtes et marchés"],
+  ["Reading", "Histoires"],
+  ["Cirque", "Spectacles"], ["TheaterEvent", "Spectacles"], ["ShowEvent", "Spectacles"], ["ScreeningEvent", "Spectacles"],
+  ["Traineeship", "Ateliers et jeux"], ["Game", "Ateliers et jeux"], ["Practice", "Ateliers et jeux"],
+  ["Exhibition", "Expos et visites"], ["Visit", "Expos et visites"],
+  ["Parade", "Fêtes et marchés"], ["Carnival", "Fêtes et marchés"], ["Festival", "Fêtes et marchés"],
+  ["TraditionalCelebration", "Fêtes et marchés"], ["SaleEvent", "Fêtes et marchés"], ["FairOrShow", "Fêtes et marchés"],
+];
+// Les offices classent souvent une sortie dans un type vague (« CulturalEvent ») ou faux (un marché noté spectacle) :
+// le titre décide d'abord, le type ensuite. Même ordre, du plus précis au plus vague.
+const PILULES_PAR_TITRE: [RegExp, Pilule][] = [
+  [/conte|lecture|histoire/, "Histoires"],
+  [/spectacle|cirque|marionnette|theatre|cinema|projection|boum|magie/, "Spectacles"],
+  [/atelier|jeu|dessin|chasse aux/, "Ateliers et jeux"],
+  [/expo|visite|creche/, "Expos et visites"],
+  [/marche|noel|fete|feu d.artifice|village|parade|carnaval/, "Fêtes et marchés"],
+];
+// Comme DEC-14 : sans la marque « enfants » de l'office (ChildrensEvent), ces types-là ne sont jamais gardés.
+const TYPES_DATATOURISME_ECARTES = new Set([
+  "Concert", "Conference", "SportsEvent", "SportsCompetition", "Rally", "OpenDay", "ReligiousEvent", "Commemoration",
+]);
+
+/** « 2026-12-18<->2026-12-18|2026-12-01<->2027-01-05 » : les périodes, sans heures dans cet export. */
+function periodesDatatourisme(champ: string): { du: string; au: string }[] {
+  return champ.split("|").flatMap((p) => {
+    const [du, au] = p.split("<->").map((d) => d.slice(0, 10));
+    if (!du || !au || !DATE.test(du) || !DATE.test(au)) return [];
+    // Comme pour la région : une période de plus d'un mois, c'est une ouverture, pas une sortie datée.
+    if ((Date.parse(au) - Date.parse(du)) / 86_400_000 > LONGUE_PERIODE_JOURS) return [];
+    return [{ du, au }];
+  });
+}
+
+export function depuisDatatourisme(r: Record<string, string>, jours: string[]): Sortie[] {
+  const types = (r.Categories_de_POI ?? "").split("|").filter((c) => c.includes("datatourisme")).map((c) => c.split("#").pop()!);
+  if (!types.includes("EntertainmentAndEvent")) return [];
+  const titre = texte(r.Nom_du_POI);
+  if (!titre) return [];
+  // DEC-17 : sans âge dans la source, il faut la marque « enfants » de l'office, ou un titre qui parle d'enfants.
+  if (!types.includes("ChildrensEvent")) {
+    if (types.some((t) => TYPES_DATATOURISME_ECARTES.has(t))) return [];
+    if (!titreParleDEnfants(titre) || MOTS_ADULTES.test(normaliserTitre(titre)) || /vente/.test(normaliserTitre(titre))) return [];
+  }
+  const lat = Number(r.Latitude), lon = Number(r.Longitude);
+  if (!Number.isFinite(lat) || !Number.isFinite(lon) || !dansUneZone({ lat, lon })) return [];
+  const [codePostal, ville] = (r.Code_postal_et_commune ?? "").split("#");
+  const type = PILULES_DATATOURISME.find(([t]) => types.includes(t));
+  const pilule = PILULES_PAR_TITRE.find(([mots]) => mots.test(normaliserTitre(titre)))?.[1] ?? type?.[1] ?? null;
+  // Contacts : « nom#site|nom#site » ; on prend le premier site.
+  const site = (r.Contacts_du_POI ?? "").match(/https?:\/\/[^|#\s]+/)?.[0] ?? null;
+  const uid = (r.URI_ID_du_POI ?? "").split("/").pop() || normaliser(titre);
+  const joursCouvertsParLaSortie = new Set<string>();
+  for (const p of periodesDatatourisme(r.Periodes_regroupees ?? "")) for (const j of jours) if (j >= p.du && j <= p.au) joursCouvertsParLaSortie.add(j);
+  return [...joursCouvertsParLaSortie].sort().map((jour) => ({
+    id: `d-${uid}-${jour}`,
+    source: "datatourisme",
+    titre,
+    description: texte(r.Description),
+    date: jour,
+    debut: null, // l'export ne donne pas les heures : « Horaires non précisés »
+    fin: null,
+    lieu: null,
+    adresse: [r.Adresse_postale, codePostal].map(texte).filter(Boolean).join(", ") || null,
+    ville: texte(ville),
+    lat,
+    lon,
+    ageMin: null,
+    ageMax: null,
+    pilule,
+    type: type?.[0] ?? null,
+    gratuit: null,
+    prix: null,
+    reservation: reservationExplicite(r.Description),
+    complet: null,
+    image: null,
+    lienSource: null,
+    lienOrganisateur: site,
+    accesFauteuil: null,
+  }));
+}
+
+// ---------- source 4 : sorties ajoutées (veille des lieux, docs/veille.md) ----------
 
 const PILULES_VALIDES: (Pilule | null)[] = ["Spectacles", "Ateliers et jeux", "Histoires", "Expos et visites", "Fêtes et marchés", null];
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -302,7 +420,7 @@ export function erreurAjout(a: any): string | null {
   if (typeof a.date !== "string" || !DATE.test(a.date)) return "date au format AAAA-MM-JJ attendue";
   for (const h of ["debut", "fin"]) if (a[h] != null && !HEURE.test(a[h])) return `${h} au format HH:MM attendu`;
   if (typeof a.lat !== "number" || typeof a.lon !== "number") return "lat et lon (nombres) attendus";
-  if (distanceKm(NANTES, { lat: a.lat, lon: a.lon }) > RAYON_KM) return `à plus de ${RAYON_KM} km de Nantes`;
+  if (!dansUneZone({ lat: a.lat, lon: a.lon })) return "hors des zones couvertes (70 km de Nantes, 50 km de Vannes ou d'Auray)";
   if (!/^https:\/\//.test(a.lienOrganisateur ?? "")) return "lienOrganisateur (https://…) attendu : la source doit toujours être là";
   for (const k of ["ageMin", "ageMax"]) if (a[k] != null && !Number.isInteger(a[k])) return `${k} entier ou null attendu`;
   if (!PILULES_VALIDES.includes(a.pilule ?? null)) return `pilule inconnue : ${a.pilule}`;
@@ -381,7 +499,11 @@ export function sansDoublons(sorties: Sortie[]): Sortie[] {
 async function main() {
   const jours = joursCouverts(new Date(), NB_JOURS);
   const filtre = encodeURIComponent(`date>="${jours[0]}" and date<="${jours[jours.length - 1]}"`);
-  const [metro, region] = await Promise.all([lireJson(`${METROPOLE_API}?where=${filtre}`), lireJson(REGION_API)]);
+  const [metro, region, bretagne] = await Promise.all([
+    lireJson(`${METROPOLE_API}?where=${filtre}`),
+    lireJson(REGION_API),
+    lireTexte(DATATOURISME_BRETAGNE).then(lireCsv),
+  ]);
 
   const ajouts: any[] = JSON.parse(await readFile(AJOUTS, "utf8"));
   for (const a of ajouts) {
@@ -393,6 +515,7 @@ async function main() {
   const sorties = [
     ...metro.map(depuisMetropole).filter((s): s is Sortie => s !== null),
     ...region.flatMap((r) => depuisRegion(r, jours)),
+    ...bretagne.flatMap((r) => depuisDatatourisme(r, jours)),
     ...ajouts.map((a) => depuisAjout(a, jours)).filter((s): s is Sortie => s !== null),
   ];
   const uniques = sansDoublons(sorties).sort(
@@ -410,7 +533,8 @@ async function main() {
   else console.log("Pas de SUPABASE_SECRET_KEY : la base n'est pas mise à jour.");
   for (const j of jours) {
     const du = uniques.filter((s) => s.date === j);
-    console.log(`  ${j} : ${du.filter((s) => s.source === "metropole").length} métropole, ${du.filter((s) => s.source === "region").length} région, ${du.filter((s) => s.source === "ajout").length} ajoutées`);
+    const nb = (source: Sortie["source"]) => du.filter((s) => s.source === source).length;
+    console.log(`  ${j} : ${nb("metropole")} métropole, ${nb("region")} région, ${nb("datatourisme")} DATAtourisme, ${nb("ajout")} ajoutées`);
   }
 }
 

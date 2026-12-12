@@ -46,13 +46,17 @@ export interface SortieAffichee extends Sortie {
   km: number;
 }
 
-/** Les sorties d'un jour, sans les terminées, triées par distance (ordre neutre, DEC-03). */
+/** Au-delà, une sortie est dans une autre zone (DEC-43) : celles de Vannes ne s'affichent pas autour de Nantes. */
+const PORTEE_KM = 70;
+
+/** Les sorties d'un jour, à moins de 70 km, sans les terminées, triées par distance (ordre neutre, DEC-03). */
 export function sortiesDuJour(sorties: Sortie[], jour: string, depuis: Point, maintenant: Date): SortieAffichee[] {
   const [aujourdhui] = troisJours(maintenant);
   const heure = heureDeParis(maintenant);
   return sorties
     .filter((s) => s.date === jour && !estTerminee(s, aujourdhui!, heure))
     .map((s) => ({ ...s, km: distanceKm(depuis, s) }))
+    .filter((s) => s.km <= PORTEE_KM)
     .sort((a, b) => a.km - b.km || (a.debut ?? "").localeCompare(b.debut ?? ""));
 }
 

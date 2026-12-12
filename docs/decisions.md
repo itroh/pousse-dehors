@@ -6,6 +6,13 @@ Une entrée publiée ne change plus. Pour revenir sur un choix, on écrit une no
 
 ---
 
+### DEC-43 · 2026-12-12 · Deuxième zone : Vannes et Auray, par DATAtourisme et la veille
+
+- **Décision :** le site couvre une deuxième zone, à 45 min de voiture de Vannes et d'Auray (50 km à vol d'oiseau autour de l'une ou l'autre ; DEC-16 reste pour Nantes). Les sorties de Bretagne viennent de l'export quotidien de DATAtourisme sur data.gouv.fr (sans clé, Licence Ouverte), troisième source du script de la nuit ; même tri que la base régionale (DEC-14, DEC-17) : la marque « enfants » de l'office, sinon un titre qui parle d'enfants, sans concert, conférence, sport ni vente. Vannes, absente de DATAtourisme, passe par la veille (office de tourisme du Golfe du Morbihan), comme Auray pour les sorties que DATAtourisme n'a pas. La liste n'affiche que les sorties à moins de 70 km du parent (ou de Nantes) : celles de Vannes ne se mêlent pas à celles de Nantes. Le Morbihan entier n'est pas retenu : le cercle de 50 km en couvre déjà presque tout (Lorient, Pontivy, Ploërmel) ; le reste (Le Faouët, Gourin, La Gacilly) est à plus d'1 h de Vannes et n'a donné que 9 sorties pour enfants en deux mois.
+- **Pourquoi :** demande de la gérante ; aucune des sources déjà branchées ne couvre le Morbihan (mesures du 2026-12-10 et du 2026-12-12, `docs/spike-donnees.md`).
+- **Conséquences :** `scripts/sorties.ts` (`depuisDatatourisme`, `lireCsv`, `erreurAjout`), `src/lib/geo.ts` (`ZONES`, `dansUneZone`), `src/lib/affichage.ts` (portée de 70 km), `src/textes.ts` (sources), `docs/veille.md`, `AGENTS.md`. L'export ne donne ni heure, ni âge, ni prix : ces sorties s'affichent « Horaires non précisés » et « Âge non précisé ». Le choix de la zone sans géolocalisation reste à trancher (maquettes du 2026-12-12) : en attendant, sans position, on voit Nantes.
+- **Source :** Hortense, le 2026-12-12.
+
 ### DEC-42 · 2026-12-08 · Toute la fiche mène au site ; plus de bouton « Voir »
 
 - **Décision :** sur une sortie ou un lieu qui a un site, toucher n'importe où sur la fiche ouvre ce site (le titre est un lien étendu à toute la fiche). Les pictogrammes (itinéraire, partage, crayon, cœur) et l'étiquette « À revoir » restent au-dessus et gardent leur action. Le bouton « Voir » des sorties et le pictogramme mappemonde des lieux disparaissent. Sur ordinateur, au survol, une barre verticale vert jardin de 3 px apparaît à gauche de la fiche, et les pictogrammes se posent sur un rond blanc. Le titre n'est pas souligné.

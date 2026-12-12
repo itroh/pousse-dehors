@@ -112,5 +112,5 @@ export const textes = {
   supprimer: "Supprimer",
   aRevoir: "À revoir",
   introuvable: "Cette sortie n'est plus dans la liste : elle est peut-être passée.",
-  sources: "Sources : agenda de Nantes Métropole (Licence Ouverte) ; Fêtes et manifestations en Pays de la Loire, réseau e-SPRIT (ODbL) ; programmes publiés par les lieux ; équipements publics et horaires de Nantes Métropole (Licence Ouverte).",
+  sources: "Sources : agenda de Nantes Métropole (Licence Ouverte) ; Fêtes et manifestations en Pays de la Loire, réseau e-SPRIT (ODbL) ; DATAtourisme, offices de tourisme de Bretagne (Licence Ouverte) ; programmes publiés par les lieux ; équipements publics et horaires de Nantes Métropole (Licence Ouverte).",
 };

@@ -4,7 +4,7 @@ Ce fichier est lu au début de chaque session. Il tient en moins de 200 lignes :
 
 ## Pousse dehors en bref
 
-Un site web, mobile d'abord, qui montre en un seul endroit les sorties adaptées aux enfants de 3 à 9 ans autour de Nantes (jusqu'à 1 h de voiture), filtrables par jour, âge, type et lieu. La promesse : passer de « on fait quoi aujourd'hui ? » à « j'ai choisi une sortie » en 2 minutes. Le détail vit dans [`docs/discovery.md`](docs/discovery.md).
+Un site web, mobile d'abord, qui montre en un seul endroit les sorties adaptées aux enfants de 3 à 9 ans autour de Nantes (jusqu'à 1 h de voiture) et de Vannes et Auray (45 min, DEC-43), filtrables par jour, âge, type et lieu. La promesse : passer de « on fait quoi aujourd'hui ? » à « j'ai choisi une sortie » en 2 minutes. Le détail vit dans [`docs/discovery.md`](docs/discovery.md).
 
 - **Hors champ :** ni un agenda culturel généraliste (rien de réservé aux adultes), ni une plateforme de réservation (on renvoie vers l'organisateur), ni un espace pour les organisateurs. Aucune sortie sponsorisée ou mise en avant payée.
 - **Ton :** tutoiement partout, sobre, les faits d'abord (quand, où, pour quel âge, combien). Le détail vit dans [`PRODUCT.md`](PRODUCT.md).
@@ -29,7 +29,7 @@ Un site web, mobile d'abord, qui montre en un seul endroit les sorties adaptées
 ## Technique
 
 Site statique, sans serveur ; les sorties vivent dans une base Supabase (DEC-16, DEC-26) :
-- **Données :** un script TypeScript, lancé chaque nuit vers 3 h par GitHub Actions, lit l'agenda de Nantes Métropole et la base régionale, applique les règles (3-9 ans, avant 20 h, catégories, 5 pilules), produit `sorties.json` et range les sorties dans la base (avec le secret `SUPABASE_SECRET_KEY`). Un second script lit les équipements publics de la métropole et leurs horaires, et les range dans la table `lieux` (DEC-38, DEC-40). Les sources sont décrites dans [`docs/spike-donnees.md`](docs/spike-donnees.md).
+- **Données :** un script TypeScript, lancé chaque nuit vers 3 h par GitHub Actions, lit l'agenda de Nantes Métropole, la base régionale et l'export Bretagne de DATAtourisme (DEC-43), applique les règles (3-9 ans, avant 20 h, catégories, 5 pilules), produit `sorties.json` et range les sorties dans la base (avec le secret `SUPABASE_SECRET_KEY`). Un second script lit les équipements publics de la métropole et leurs horaires, et les range dans la table `lieux` (DEC-38, DEC-40). Les sources sont décrites dans [`docs/spike-donnees.md`](docs/spike-donnees.md).
 - **Site :** Vite + Svelte en TypeScript ; lit la base Supabase ; carte Leaflet + OpenStreetMap ; favoris en stockage local. La gérante se connecte (« Gérer les sorties ») pour corriger l'âge, masquer une sortie et envoyer des captures de sorties (DEC-28).
 - **Hébergement :** Cloudflare Pages, projet `pousse-dehors`, site ouvert et non référencé (DEC-35). `.github/workflows/site.yml` vérifie, récupère les sorties, construit et publie à chaque push sur `main` et chaque nuit vers 3 h. L'ancienne adresse `kids-planner-3xa.pages.dev` redirige vers la nouvelle (retrait prévu : `docs/now.md`). **Mesure :** GoatCounter (`index.html`, événement `activation` sur le titre, étendu à toute la fiche, de `src/SortieResume.svelte`), voir `docs/discovery.md` §7.
 
@@ -50,7 +50,7 @@ Une tâche n'est finie que si `npm run check` passe.
 
 | Pour… | Regarde… |
 |---|---|
-| Les règles de tri des sorties (âges, 20 h, catégories, pilules) et la lecture des deux sources | `scripts/sorties.ts`, la seule source ; tests dans `scripts/sorties.test.ts` |
+| Les règles de tri des sorties (âges, 20 h, catégories, pilules) et la lecture des trois sources | `scripts/sorties.ts`, la seule source ; tests dans `scripts/sorties.test.ts` ; les zones couvertes (Nantes, Vannes et Auray) dans `src/lib/geo.ts` |
 | Les lieux ouverts sans programmation et leurs horaires (DEC-38) | `scripts/lieux.ts` (`npm run lieux`, table `lieux` : `supabase/2026-12-08-lieux.sql`), tests dans `scripts/lieux.test.ts` ; leur ligne d'ouverture dans `src/lib/affichage.ts` ; les horaires saisis à la main (DEC-40) dans `src/HorairesLieux.svelte` (`#/lieux`) et `src/lib/horaires.ts` |
 | Les sorties ajoutées par la veille ou à la main | `donnees/sorties-ajoutees.json`, vérifié par `erreurAjout` (`scripts/sorties.ts`) et par un test |
 | Les captures envoyées depuis l'appli (DEC-28) | `src/MesEnvois.svelte` (`#/envois`), tables `captures` et `envois` (`supabase/2026-12-05-captures.sql`), `scripts/captures.ts` (`npm run captures`, compte robot) ; la consigne de la tâche dans `docs/veille.md` |

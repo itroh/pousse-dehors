@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Des parents d'enfants de 3 à 9 ans, à Nantes et alentours (jusqu'à 1 h de voiture). Deux moments d'usage :
+Des parents d'enfants de 3 à 9 ans, à Nantes et alentours (jusqu'à 1 h de voiture), et autour de Vannes et Auray (45 min, DEC-43). Deux moments d'usage :
 - le jour même sur téléphone, pressés, les enfants autour : « on fait quoi aujourd'hui ? » ;
 - la veille au soir sur ordinateur, au calme, pour comparer.
 

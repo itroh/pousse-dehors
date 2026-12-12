@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import type { Sortie } from "../../scripts/sorties.ts";
 import type { Lieu } from "../../scripts/lieux.ts";
 import { age, convientA, dateLongue, estTerminee, filtrer, horaire, lieuxDuJour, ouverture, plagesDuJour, resumeAges, sansHorairesSource, sortiesDuJour, troisJours, type LieuEnBase } from "./affichage.ts";
-import { NANTES } from "./geo.ts";
+import { NANTES, VANNES } from "./geo.ts";
 
 const base = {
   id: "x", source: "metropole", titre: "T", description: null, date: "2026-12-05", debut: "10:00", fin: "12:00",
@@ -43,6 +43,14 @@ test("les sorties du jour sont triées par distance", () => {
   const autreJour = { ...base, id: "autre", date: "2026-12-06" };
   const r = sortiesDuJour([loin, pres, autreJour], "2026-12-05", NANTES, new Date("2026-12-05T08:00:00Z"));
   assert.deepEqual(r.map((s) => s.id), ["pres", "loin"]);
+});
+
+test("une sortie d'une autre zone ne s'affiche pas (DEC-43)", () => {
+  const vannes = { ...base, id: "vannes", lat: VANNES.lat, lon: VANNES.lon };
+  const nantes = { ...base, id: "nantes", lat: NANTES.lat, lon: NANTES.lon };
+  const maintenant = new Date("2026-12-05T08:00:00Z");
+  assert.deepEqual(sortiesDuJour([vannes, nantes], "2026-12-05", NANTES, maintenant).map((s) => s.id), ["nantes"]);
+  assert.deepEqual(sortiesDuJour([vannes, nantes], "2026-12-05", VANNES, maintenant).map((s) => s.id), ["vannes"]);
 });
 
 test("fratrie : garde si au moins un enfant peut y aller, et l'âge inconnu (DEC-07)", () => {
