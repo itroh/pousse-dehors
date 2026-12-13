@@ -14,9 +14,10 @@
   import { SUPABASE_CLE_PUBLIQUE, SUPABASE_URL } from "./lib/base.ts";
   import { motifsARevoir, type Capture } from "./lib/captures.ts";
   import { appliquer, type Correction, type SortieEnBase } from "./lib/corrections.ts";
-  import { dateLongue, filtrer, heureDeParis, lieuxDuJour, resumeAges, sansHorairesSource, sortiesDuJour, troisJours, type LieuEnBase } from "./lib/affichage.ts";
+  import { dateLongue, filtrer, heureDeParis, lieuxDuJour, resumeFiltres, sansHorairesSource, sortiesDuJour, troisJours, type LieuEnBase } from "./lib/affichage.ts";
   import { picto } from "./lib/pictos.ts";
-  import { NANTES, type Point } from "./lib/geo.ts";
+  import { NANTES, ZONES, centreDe, dansZone, zoneDe, type IdZone, type Point } from "./lib/geo.ts";
+  import * as preferences from "./lib/preferences.ts";
   import { textes } from "./textes.ts";
 
   const maintenant = new Date();
@@ -33,14 +34,31 @@
   let lieux = $state<LieuEnBase[] | null>(null);
   let erreurLieux = $state(false);
   let typesLieux = $state<string[]>([]);
-  // DEC-39 : le jour est le premier filtre ; chaque filtre déplie ses pastilles dessous, un seul à la fois.
-  let filtreOuvert = $state<"jours" | "ages" | "types" | null>(null);
-  const ouvrir = (f: "jours" | "ages" | "types") => (filtreOuvert = filtreOuvert === f ? null : f);
+  // DEC-44 : la zone, le jour, puis « Filtres » (âge et type) ; chacun déplie ses pastilles dessous, un seul à la fois.
+  type Filtre = "zone" | "jours" | "filtres";
+  let filtreOuvert = $state<Filtre | null>(null);
+  const ouvrir = (f: Filtre) => {
+    filtreOuvert = filtreOuvert === f ? null : f;
+    if (f === "filtres" && filtreOuvert) mesurer("ouvrir-filtres"); // trouve-t-on encore l'âge, rangé sous « Filtres » ?
+  };
+  // La zone : celle de la position du parent ; sans position, son dernier choix sur cet appareil, sinon Nantes.
+  let zone = $state<IdZone>(preferences.lireZone() ?? "nantes");
+  let zoneChoisieCetteVisite = false; // un choix à la main l'emporte sur la position, le temps de la visite
+  function choisirZone(z: IdZone) {
+    zone = z;
+    zoneChoisieCetteVisite = true;
+    preferences.ecrireZone(z);
+    filtreOuvert = null;
+  }
+  // Les distances se comptent depuis le parent s'il est dans la zone, sinon depuis la ville de la zone.
+  const centre = $derived(dansZone(zone, position) ? position : centreDe(zone));
   const nomDuJour = (j: string) => textes.jours[jours.indexOf(j)] ?? dateLongue(j).split(" ")[0]!;
   let choisie = $state<string | null>(null);
-  let ages = $state<number[]>([]);
-  const agesTries = $derived(textes.agesChoisis([...ages].sort((a, b) => a - b)));
+  // DEC-44 : les âges sont gardés sur l'appareil, pour ne pas les rechoisir à chaque visite.
+  let ages = $state<number[]>(preferences.lireAges());
+  $effect(() => preferences.ecrireAges(ages));
   let pilules = $state<string[]>([]);
+  const resume = $derived(resumeFiltres(mode === "activites" ? ages : [], mode === "activites" ? pilules.length : typesLieux.length));
   let favoris = $state<Sortie[]>(favorisStockes.lire(jours[0]!));
   // DEC-26 : seule la gérante a un compte (inscriptions fermées) ; connectée, elle corrige pour tout le monde.
   let connectee = $state(false);
@@ -159,18 +177,32 @@
     return !error;
   }
 
-  // DEC-06 : on demande la position sans bloquer ; sans réponse, on reste centré sur Nantes.
+  // DEC-06 : on demande la position sans bloquer ; sans réponse, on reste sur la zone gardée, ou Nantes.
   // L'événement « mesure » est compté par index.html (GoatCounter).
   const mesurer = (nom: string) => dispatchEvent(new CustomEvent("mesure", { detail: nom }));
+  // DEC-44 : une visite compte pour une zone (« zone-nantes », « zone-vannes »), une fois la position connue ou refusée.
+  let zoneMesuree = false;
+  const mesurerZone = () => {
+    if (!zoneMesuree) mesurer(`zone-${zone}`);
+    zoneMesuree = true;
+  };
+  setTimeout(mesurerZone, 10_000); // le parent ne répond pas à la demande de position
+  if (!navigator.geolocation) mesurerZone();
   navigator.geolocation?.getCurrentPosition((p) => {
     position = { lat: p.coords.latitude, lon: p.coords.longitude };
+    const ici = zoneDe(position);
+    if (ici && !zoneChoisieCetteVisite) zone = ici;
     mesurer("localisation-acceptee");
-  }, () => mesurer("localisation-refusee"));
+    mesurerZone();
+  }, () => {
+    mesurer("localisation-refusee");
+    mesurerZone();
+  });
 
   const actives = $derived(appliquer((sorties ?? []).filter((s) => s.statut === "actif")));
   const masquees = $derived((sorties ?? []).filter((s) => s.statut === "inactif"));
-  const affichees = $derived(sorties ? filtrer(sortiesDuJour(actives, jour, position, maintenant), ages, pilules) : []);
-  const lieuxAffiches = $derived(lieux ? lieuxDuJour(lieux, jour, position, maintenant, typesLieux) : []);
+  const affichees = $derived(sorties ? filtrer(sortiesDuJour(actives, jour, centre, maintenant, zone), ages, pilules) : []);
+  const lieuxAffiches = $derived(lieux ? lieuxDuJour(lieux, jour, centre, maintenant, typesLieux, zone) : []);
   const TYPES_LIEUX = $derived([...new Set((lieux ?? []).map((l) => l.type))].sort());
   const lendemain = $derived(jours[jours.indexOf(jour) + 1]);
   const reperes = $derived<Repere[]>(
@@ -202,47 +234,57 @@
   </div>
 {/snippet}
 
-<!-- DEC-39 : le jour, puis l'âge (activités seulement) et le type ; chacun déplie ses pastilles dessous, un seul à la fois.
-     Les mêmes sur la liste et sur la carte. -->
+<!-- DEC-44 : la zone et le jour restent visibles ; l'âge et le type se rangent sous « Filtres », qui dit ce qui est choisi.
+     Chacun déplie ses pastilles dessous, un seul à la fois. Les mêmes sur la liste et sur la carte. -->
 {#snippet filtres(ici: "liste" | "carte")}
   <section class="filtres {ici}" aria-label={textes.filtres}>
     <div class="ligne-filtres">
-      <button class="filtre jour" aria-expanded={filtreOuvert === "jours"} aria-controls="{ici}-filtre-jours" onclick={() => ouvrir("jours")}>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3" /><path d="M4 10h16M9 3v4M15 3v4" /></svg>
+      <button class="filtre valeur zone" aria-label={textes.zoneChoisie(textes.zones[zone])} aria-expanded={filtreOuvert === "zone"} aria-controls="{ici}-filtre-zone" onclick={() => ouvrir("zone")}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
+        {textes.zonesCourtes[zone]}
+      </button>
+      <!-- Sans son calendrier depuis DEC-44 : la place va à la zone, et le jour se lit seul. -->
+      <button class="filtre valeur" aria-expanded={filtreOuvert === "jours"} aria-controls="{ici}-filtre-jours" onclick={() => ouvrir("jours")}>
         {nomDuJour(jour)}
       </button>
-      {#if mode === "activites"}
-        <button class="filtre" class:actif={ages.length} aria-expanded={filtreOuvert === "ages"} aria-controls="{ici}-filtre-ages" onclick={() => ouvrir("ages")} title={ages.length > 3 ? agesTries : undefined}>
-          {textes.filtreAge}{ages.length ? ` · ${resumeAges(ages)}` : ""}
-        </button>
-      {/if}
-      <button class="filtre" class:actif={mode === "activites" ? pilules.length : typesLieux.length} aria-expanded={filtreOuvert === "types"} aria-controls="{ici}-filtre-types" onclick={() => ouvrir("types")}>
-        {textes.filtreType}{mode === "activites" && pilules.length ? ` · ${pilules.length}` : mode === "lieux" && typesLieux.length ? ` · ${typesLieux.length}` : ""}
+      <button class="filtre plus-de-filtres" class:actif={resume} aria-label={resume ? textes.filtresChoisis(resume) : undefined} aria-expanded={filtreOuvert === "filtres"} aria-controls="{ici}-filtres" onclick={() => ouvrir("filtres")}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg>
+        {resume ?? textes.filtres}
       </button>
+    </div>
+    <div class="puces" id="{ici}-filtre-zone" role="group" aria-label={textes.zone} hidden={filtreOuvert !== "zone"}>
+      {#each ZONES as z (z.id)}
+        <button aria-pressed={zone === z.id} data-mesure="filtre-zone-{z.id}" onclick={() => choisirZone(z.id)}>{textes.zones[z.id]}</button>
+      {/each}
     </div>
     <div class="puces" id="{ici}-filtre-jours" role="group" aria-label={textes.jour} hidden={filtreOuvert !== "jours"}>
       {#each jours as j, i (j)}
         <button aria-pressed={jour === j} data-mesure="filtre-jour-{i + 1}" aria-label={textes.jours[i] ? undefined : dateLongue(j)} onclick={() => { jour = j; filtreOuvert = null; }}>{nomDuJour(j)}</button>
       {/each}
     </div>
-    {#if mode === "activites"}
-      <div class="puces" id="{ici}-filtre-ages" role="group" aria-label={textes.ages} hidden={filtreOuvert !== "ages"}>
-        {#each AGES as a (a)}
-          <button aria-pressed={ages.includes(a)} data-mesure="filtre-age-{a}" onclick={() => (ages = basculer(ages, a))}>{textes.ageEnfant(a)}</button>
-        {/each}
-      </div>
-      <div class="puces" id="{ici}-filtre-types" role="group" aria-label={textes.types} hidden={filtreOuvert !== "types"}>
-        {#each PILULES as p (p)}
-          <button aria-pressed={pilules.includes(p)} data-mesure="filtre-type-{p}" onclick={() => (pilules = basculer(pilules, p))}>{p}</button>
-        {/each}
-      </div>
-    {:else}
-      <div class="puces" id="{ici}-filtre-types" role="group" aria-label={textes.typesLieux} hidden={filtreOuvert !== "types"}>
-        {#each TYPES_LIEUX as t (t)}
-          <button aria-pressed={typesLieux.includes(t)} data-mesure="filtre-lieu-{t}" onclick={() => (typesLieux = basculer(typesLieux, t))}>{t}</button>
-        {/each}
-      </div>
-    {/if}
+    <div class="plus" id="{ici}-filtres" hidden={filtreOuvert !== "filtres"}>
+      {#if mode === "activites"}
+        <p class="titre-puces" id="{ici}-titre-ages">{textes.ages}</p>
+        <div class="puces" role="group" aria-labelledby="{ici}-titre-ages">
+          {#each AGES as a (a)}
+            <button aria-pressed={ages.includes(a)} data-mesure="filtre-age-{a}" onclick={() => (ages = basculer(ages, a))}>{textes.ageEnfant(a)}</button>
+          {/each}
+        </div>
+        <p class="titre-puces" id="{ici}-titre-types">{textes.types}</p>
+        <div class="puces" role="group" aria-labelledby="{ici}-titre-types">
+          {#each PILULES as p (p)}
+            <button aria-pressed={pilules.includes(p)} data-mesure="filtre-type-{p}" onclick={() => (pilules = basculer(pilules, p))}>{p}</button>
+          {/each}
+        </div>
+      {:else}
+        <p class="titre-puces" id="{ici}-titre-lieux">{textes.typesLieux}</p>
+        <div class="puces" role="group" aria-labelledby="{ici}-titre-lieux">
+          {#each TYPES_LIEUX as t (t)}
+            <button aria-pressed={typesLieux.includes(t)} data-mesure="filtre-lieu-{t}" onclick={() => (typesLieux = basculer(typesLieux, t))}>{t}</button>
+          {/each}
+        </div>
+      {/if}
+    </div>
   </section>
 {/snippet}
 
@@ -320,7 +362,7 @@
   </main>
 {:else if ecran === "carte"}
   <div class="plein-ecran">
-    <Carte bind:this={carte} {reperes} centre={position} choisie={(mode === "activites" ? surCarte?.id : lieuSurCarte?.id) ?? null} choisir={(id) => (choisie = id)} />
+    <Carte bind:this={carte} {reperes} {centre} choisie={(mode === "activites" ? surCarte?.id : lieuSurCarte?.id) ?? null} choisir={(id) => (choisie = id)} />
     <div class="dessus">
       {@render bascule("carte")}
       {@render filtres("carte")}
@@ -356,7 +398,7 @@
 <main class="feuille" hidden={ecran !== "liste"}>
   {#if ecran === "liste"}
     <a class="mini-carte" href="#/carte" aria-label={textes.deplierCarte}>
-      <Carte {reperes} centre={position} choisir={() => {}} mini />
+      <Carte {reperes} {centre} choisir={() => {}} mini />
       <span class="deplier" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /></svg>
         {textes.deplierCarte}
@@ -373,7 +415,7 @@
       <p class="info">{textes.chargementLieux}</p>
     {:else if lieuxAffiches.length === 0}
       <div class="rien">
-        <p class="info">{textes.rienLieux}</p>
+        <p class="info">{lieux.some((l) => dansZone(zone, l)) ? textes.rienLieux : textes.pasDeLieuxIci}</p>
         {#if lendemain}<button class="bouton" data-mesure="vide-voir-demain" onclick={() => (jour = lendemain)}>{textes.voirDemain}</button>{/if}
         {#if typesLieux.length}<button class="bouton secondaire" data-mesure="vide-tout-voir" onclick={toutVoir}>{textes.toutVoir}</button>{/if}
       </div>
@@ -610,16 +652,17 @@
     white-space: nowrap;
     cursor: pointer;
   }
-  /* Le jour est toujours choisi ; un filtre appliqué prend le même contour vert. */
-  .filtre.jour,
+  /* La zone et le jour ont toujours une valeur ; un filtre appliqué prend le même contour vert. */
+  .filtre.valeur,
   .filtre.actif,
-  .filtres.carte .filtre.jour,
+  .filtres.carte .filtre.valeur,
   .filtres.carte .filtre.actif {
     border-color: #0f4c3a;
     color: #0f4c3a;
     font-weight: 700;
   }
-  .filtre.jour {
+  .filtre.zone,
+  .filtre.plus-de-filtres {
     padding-left: 12px;
   }
   .filtre svg {
@@ -632,8 +675,26 @@
     flex-wrap: wrap;
     gap: 8px;
   }
-  .puces[hidden] {
+  .puces[hidden],
+  .plus[hidden] {
     display: none;
+  }
+  /* Sous « Filtres » : les âges, puis les types, chacun sous son intitulé. */
+  .plus {
+    display: grid;
+    gap: 8px;
+  }
+  .titre-puces {
+    margin: 4px 0 0;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #4a5f57;
+  }
+  .filtres.carte .titre-puces {
+    justify-self: start;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #fff;
   }
   .puces button,
   .bouton {

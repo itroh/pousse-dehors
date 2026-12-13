@@ -18,12 +18,12 @@
 ① On fait quoi aujourd'hui ?  →  ② Pour mes enfants  →  ③ Celle-là a l'air chouette, on y va
 ```
 
-Le parcours tient sur trois onglets, en bas de l'écran (DEC-30) : Sorties (la liste, avec la carte repliée), Carte (la carte dépliée, où l'on change aussi l'âge et le type) et Favoris. On n'est jamais « perdu » : les onglets ramènent à la liste avec les mêmes filtres. À chaque nouvelle visite, on repart sans filtre.
+Le parcours tient sur trois onglets, en bas de l'écran (DEC-30) : Sorties (la liste, avec la carte repliée), Carte (la carte dépliée, où l'on change aussi la zone, le jour et les filtres) et Favoris. On n'est jamais « perdu » : les onglets ramènent à la liste avec les mêmes filtres. À chaque nouvelle visite, on retrouve les âges et la zone choisis la dernière fois sur cet appareil (DEC-44) ; le jour et le type repartent de zéro.
 
 ## ① On fait quoi aujourd'hui ?
 
 - **But :** voir tout de suite ce qui existe aujourd'hui autour de soi, sans rien remplir.
-- **On demande :** rien. Le navigateur propose la géolocalisation ; si le parent refuse ou si elle échoue, on centre sur Nantes. Le lieu n'est plus affiché (DEC-31) : il reviendra dans les filtres. Changer de lieu n'est pas dans la V1 (DEC-18).
+- **On demande :** rien. Le navigateur propose la géolocalisation : la zone (Nantes, ou Vannes et Auray) suit la position du parent. S'il refuse ou si elle échoue, on prend la zone choisie la dernière fois sur cet appareil, sinon Nantes (DEC-44).
 - **On renvoie :** en tête, le choix entre **Activités** (les sorties à une heure précise, par défaut) et **Lieux** (parcs, musées, bibliothèques, piscines… ouverts ce jour-là, DEC-38) ; puis la carte repliée, la liste dessous, les sorties du jour. Toucher la carte (ou l'onglet Carte) la déplie : chaque point ouvre la sortie, avec le même résumé et les mêmes actions que dans la liste. Celles qui ont déjà commencé restent, avec leur horaire de fin (« Jusqu'à 17 h ») ; celles qui sont terminées disparaissent. Une sortie qui commence à 20 h ou plus n'apparaît jamais. Chaque sortie montre l'horaire, la distance, l'âge conseillé, le type, et les étiquettes « Gratuit » ou « Réservation nécessaire ».
 - **Mots bannis :** « géolocalisation », « événement », « programmation », « jeune public ».
 - **Sortie :** une sortie attire l'œil (→ ③), ou le parent veut affiner (→ ②).
@@ -32,9 +32,9 @@ Le parcours tient sur trois onglets, en bas de l'écran (DEC-30) : Sorties (la l
 
 - **But :** ne garder que ce qui convient à ses enfants, ce jour-là, à cet endroit.
 - **On demande :** au choix, aucun n'est obligatoire :
-  - **le jour**, premier des filtres (DEC-39) : « Aujourd'hui ▾ » déplie « Aujourd'hui · Demain · Mardi » (le 3e jour par son nom, « Après-demain » n'était pas clair) ;
-  - **les âges des enfants**, un ou plusieurs (par exemple 3 ans et 6 ans) ;
-  - **le type d'activité**, en 5 pilules : « Spectacles · Ateliers et jeux · Histoires · Expos et visites · Fêtes et marchés ». La correspondance avec les types des sources est dans [`docs/spike-donnees.md`](spike-donnees.md). En mode Lieux, les types de lieux : « Parcs et aires de jeux · Musées et châteaux · Bibliothèques et ludothèques · Piscines et patinoires », et pas d'âge (DEC-39) ;
+  - **la zone**, premier bouton (DEC-44) : « Nantes » déplie « Nantes · Vannes et Auray ». Seules les sorties de la zone s'affichent ; sans position dans la zone, les distances se comptent depuis Nantes ou Vannes ;
+  - **le jour** (DEC-39) : « Aujourd'hui » déplie « Aujourd'hui · Demain · Mardi » (le 3e jour par son nom, « Après-demain » n'était pas clair) ;
+  - sous **« Filtres »** (DEC-44), qui dit ce qui est choisi (« 4, 6 ans · 1 type ») : **les âges des enfants**, un ou plusieurs (par exemple 3 ans et 6 ans), gardés sur l'appareil ; et **le type d'activité**, en 5 pilules : « Spectacles · Ateliers et jeux · Histoires · Expos et visites · Fêtes et marchés ». La correspondance avec les types des sources est dans [`docs/spike-donnees.md`](spike-donnees.md). En mode Lieux, les types de lieux : « Parcs et aires de jeux · Musées et châteaux · Bibliothèques et ludothèques · Piscines et patinoires », et pas d'âge (DEC-39) ;
 - **On renvoie :** la liste et la carte mises à jour, sans changer d'écran. Avec plusieurs âges, on montre les sorties qui conviennent à **au moins un** enfant. Sur chaque sortie, une courte liste par âge dit pour qui elle va : « 6 ans ✓ · 3 ans ✗ » (une icône et l'âge écrit, jamais la couleur seule). Les sorties sans âge connu restent mélangées aux autres, avec l'étiquette « Âge non précisé ».
 - **Mots bannis :** « critères », « tranche d'âge », « réinitialiser les filtres » (on dit « Tout voir »).
 - **Si rien ne correspond :** « Rien trouvé pour ce jour avec ces filtres. » puis deux boutons : « Voir demain » et « Tout voir » (retire les filtres). En mode Lieux : « Aucun lieu ouvert ce jour avec ce filtre. »
@@ -67,8 +67,8 @@ Ce n'est pas une étape du parcours : c'est un écran à part, pour retrouver ce
 ## Ce qui n'est pas dans le parcours, volontairement
 
 - Les comptes et la connexion : les favoris vivent sur l'appareil.
-- Changer de lieu (« Ville ou code postal ») : sans géolocalisation, la liste reste centrée sur Nantes (DEC-18).
-- La mémorisation des filtres d'une visite à l'autre.
+- Changer de lieu (« Ville ou code postal ») (DEC-18) : on choisit seulement entre les deux zones (DEC-44).
+- La mémorisation du jour et du type d'une visite à l'autre (les âges et la zone, eux, sont gardés : DEC-44).
 - Les dates au-delà d'après-demain et le sélecteur de calendrier : la V1 vise la dernière minute.
 - Les alertes (« préviens-moi quand… »).
 - Une fiche détaillée par sortie, et « Ajouter à mon agenda » (DEC-19).

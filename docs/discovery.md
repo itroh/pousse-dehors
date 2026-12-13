@@ -61,9 +61,11 @@ Faire passer un parent de « on fait quoi ? » à « je vois toutes les possibil
 - **Activation :** le parent ouvre le site d'une sortie (« Site de l'organisateur » ou « Voir sur l'agenda »), DEC-20. Jusqu'au 2026-12-08, c'était le bouton « Voir » ; depuis, toute la fiche (DEC-42) : la cible est plus grande, le taux d'avant ne se compare pas tel quel.
 - **Comment on la mesure :** GoatCounter (`pousse-dehors.goatcounter.com`), événement `activation` ; taux = clics `activation` / visites. Chaque écran compte comme une page (`/#/carte`, `/#/favoris`, `/#/sortie/<id>`…). Les autres événements, comptés par `index.html` sur les éléments marqués `data-mesure` (un filtre ou un favori qu'on retire ne compte pas) :
   - `y-aller`, `partage`, `favori` (sortie) ; `voir-lieu`, `y-aller-lieu` (lieu) ;
-  - `filtre-jour-1` à `3`, `filtre-age-<âge>`, `filtre-type-<pilule>`, `filtre-lieu-<type>`, `mode-activites`, `mode-lieux` ;
+  - `filtre-jour-1` à `3`, `filtre-age-<âge>`, `filtre-type-<pilule>`, `filtre-lieu-<type>`, `mode-activites`, `mode-lieux` ; `ouvrir-filtres` (le bouton « Filtres » déplié, DEC-44) ;
+  - `zone-nantes`, `zone-vannes` : une fois par visite, la zone affichée une fois la position connue, refusée ou sans réponse après 10 s ; `filtre-zone-nantes`, `filtre-zone-vannes` : le parent change de zone à la main (DEC-44) ;
   - `carte-recentrer`, `vide-voir-demain`, `vide-tout-voir` (liste vide) ;
   - `localisation-acceptee`, `localisation-refusee` (réponse à la demande de position).
+- **Par zone :** les événements `zone-*` ci-dessus. GoatCounter ne donne pas la ville du visiteur, seulement le pays et la région (dans « Locations », un clic sur France) : Pays de la Loire et Bretagne recoupent Nantes et Vannes `[à vérifier : la région s'affiche dans le tableau de bord]`.
 - **Par canal :** `[à compléter]`
 - **On conclut à partir de :** `[à compléter]`
 

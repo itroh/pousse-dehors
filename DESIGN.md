@@ -49,14 +49,15 @@ Des coins arrondis doux (environ 14 px pour les fiches) et des pilules pour les 
 
 Construits sur le premier écran (`src/`). Le focus clavier est toujours un contour rose de 3 px, décalé de 2 px.
 
-- **En-tête** (`App.svelte`) : bandeau vert jardin, la promesse en Bricolage 800, le lieu (« Autour de toi » ou « Autour de Nantes »), puis les pilules de jour.
+- **En-tête** (`App.svelte`) : bandeau vert jardin, la promesse en Bricolage 800, le choix Activités / Lieux, puis la rangée de filtres.
 - **Pilule de jour** : 44 px de haut, contour blanc sur le bandeau ; choisie, fond blanc et texte vert.
 - **Résumé de sortie** (`SortieResume.svelte`) : fond blanc, filet #D5E2DC, coins de 14 px ; une sortie touchée sur la carte prend un contour vert de 2 px. En tête : l'horaire en vert gras à gauche, la distance et la ville à droite. Puis le titre, les étiquettes, deux lignes de description, et en bas la rangée d'actions : le bouton à gauche, trois pictogrammes discrets à droite (itinéraire, partage, cœur ; 44 px, sans contour, verts). Le cœur se remplit de rose quand la sortie est en favori. Les sources sont citées en bas de la liste, en petit.
 - **Étiquette** : pilule à contour vert ; « Gratuit » en rose plein ; « Complet » en vert foncé plein, texte blanc.
 - **Bouton principal** : pilule vert jardin, texte blanc, au moins 44 px de haut.
 - **Carte** (`Carte.svelte`) : environ un tiers de l'écran (180 à 360 px), coins de 14 px, des ronds verts cerclés de blanc pour les sorties. Toucher un rond fait défiler jusqu'à la sortie.
 
-- **Puce de filtre** (âges de 3 à 9 ans, 5 types) : sur fond blanc, sous l'en-tête ; pilule à contour vert de 2 px, 44 px de haut ; choisie, fond vert et texte blanc. Une rangée par filtre, qui défile à l'horizontale.
+- **Rangée de filtres** (DEC-44) : trois boutons sur une ligne, en pilule de 44 px : la zone (repère + « Nantes »), le jour (« Aujourd'hui », sans icône) et « Filtres » (icône de curseurs). La zone et le jour ont toujours une valeur : contour vert, texte gras. « Filtres » prend le même contour quand un âge ou un type est choisi, et affiche alors ce choix (« 4, 6 ans · 1 type ») ; il déplie les âges puis les types, chacun sous un petit intitulé gris en gras.
+- **Puce de filtre** (zones, jours, âges de 3 à 9 ans, 5 types) : sur fond blanc, sous l'en-tête ; pilule à contour vert de 2 px, 44 px de haut ; choisie, fond vert et texte blanc. Une rangée par filtre, qui défile à l'horizontale.
 - **Étiquette « À revoir »** (vue de la gérante seule, DEC-28) : une étiquette comme les autres, filet en pointillés et texte gras, sans couleur nouvelle ; le motif suit en petit.
 - **Pour qui** : avec au moins deux âges choisis, une ligne « 6 ans ✓ · 3 ans ✗ » sous les étiquettes, avec des icônes dessinées (pas d'emoji). Oui : vert et gras ; non : gris, normal. L'âge est toujours écrit.
 - **Rien trouvé** : la phrase, puis « Voir demain » (bouton plein) et « Tout voir » (bouton à contour).

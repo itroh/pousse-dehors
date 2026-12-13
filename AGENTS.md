@@ -58,6 +58,7 @@ Une tâche n'est finie que si `npm run check` passe.
 | Ce que l'écran montre d'une sortie (jours, horaires, âge, distance, tri) | `src/lib/affichage.ts`, testé dans `src/lib/affichage.test.ts` |
 | Les écrans | `src/App.svelte` (liste ; `#/carte` ; `#/favoris` ; `#/gerer`, `#/envois`, `#/masquees`, `#/lieux` ; `#/sortie/<id>` ouvre la liste sur une sortie), `src/Onglets.svelte` (barre du bas), `src/SortieResume.svelte` (une sortie et ses actions), `src/LieuResume.svelte` (un lieu), `src/lib/pictos.ts` (pictogrammes par type), `src/Correction.svelte` (panneau du crayon), `src/Carte.svelte` (repliée ou dépliée), `src/MesFavoris.svelte`, `src/PourQui.svelte` |
 | Les favoris (stockage local) | `src/lib/favoris.ts`, testé dans `src/lib/favoris.test.ts` |
+| Les âges et la zone gardés sur l'appareil (DEC-44) | `src/lib/preferences.ts`, testé dans `src/lib/preferences.test.ts` ; les zones dans `src/lib/geo.ts` |
 | Les corrections d'âge et le statut actif / inactif (DEC-26) | colonnes `corrige` et `statut` de la base ; `src/lib/corrections.ts`, testé dans `src/lib/corrections.test.ts` ; connexion dans `src/lib/base.ts` |
 | Les textes de l'interface | `src/textes.ts` |
 | Le logo, le favicon et l'icône d'écran d'accueil (DEC-33) | `public/` (copiés tels quels par Vite), liés dans `index.html` |

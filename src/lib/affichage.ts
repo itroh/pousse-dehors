@@ -2,7 +2,7 @@
 import type { HorairesSemaine, Lieu, Plage } from "../../scripts/lieux.ts";
 import { jourDe } from "./horaires.ts";
 import type { Sortie } from "../../scripts/sorties.ts";
-import { distanceKm, type Point } from "./geo.ts";
+import { dansZone, distanceKm, type IdZone, type Point } from "./geo.ts";
 
 /** Les 3 jours des pilules (DEC-08), à l'heure de Paris. */
 export function troisJours(maintenant: Date): string[] {
@@ -46,26 +46,28 @@ export interface SortieAffichee extends Sortie {
   km: number;
 }
 
-/** Au-delà, une sortie est dans une autre zone (DEC-43) : celles de Vannes ne s'affichent pas autour de Nantes. */
-const PORTEE_KM = 70;
-
-/** Les sorties d'un jour, à moins de 70 km, sans les terminées, triées par distance (ordre neutre, DEC-03). */
-export function sortiesDuJour(sorties: Sortie[], jour: string, depuis: Point, maintenant: Date): SortieAffichee[] {
+/** Les sorties d'un jour dans la zone choisie (DEC-44), sans les terminées, triées par distance (ordre neutre, DEC-03). */
+export function sortiesDuJour(sorties: Sortie[], jour: string, depuis: Point, maintenant: Date, zone: IdZone): SortieAffichee[] {
   const [aujourdhui] = troisJours(maintenant);
   const heure = heureDeParis(maintenant);
   return sorties
-    .filter((s) => s.date === jour && !estTerminee(s, aujourdhui!, heure))
+    .filter((s) => s.date === jour && !estTerminee(s, aujourdhui!, heure) && dansZone(zone, s))
     .map((s) => ({ ...s, km: distanceKm(depuis, s) }))
-    .filter((s) => s.km <= PORTEE_KM)
     .sort((a, b) => a.km - b.km || (a.debut ?? "").localeCompare(b.debut ?? ""));
 }
 
-/** Le résumé des âges choisis sur le bouton Âge : une suite devient « 3-6 ans » (comme sur les sorties), au-delà de 3 âges épars, leur nombre. */
+/** Le résumé des âges choisis : une suite devient « 3-6 ans » (comme sur les sorties), au-delà de 3 âges épars, leur nombre. */
 export function resumeAges(ages: number[]): string {
   const a = [...ages].sort((x, y) => x - y);
   const premier = a[0]!, dernier = a[a.length - 1]!;
   if (a.length > 2 && dernier - premier === a.length - 1) return `${premier}-${dernier} ans`;
-  return a.length > 3 ? `${a.length} choisis` : `${a.join(", ")} ans`;
+  return a.length > 3 ? `${a.length} âges` : `${a.join(", ")} ans`;
+}
+
+/** DEC-44 : le bouton « Filtres » dit ce qui est choisi (« 3-6 ans · 2 types »), ou null si rien ne l'est. */
+export function resumeFiltres(ages: number[], nbTypes: number): string | null {
+  const parts = [ages.length ? resumeAges(ages) : null, nbTypes ? (nbTypes === 1 ? "1 type" : `${nbTypes} types`) : null];
+  return parts.filter(Boolean).join(" · ") || null;
 }
 
 /** L'âge d'un enfant est-il dans la fourchette de la sortie ? null si la source ne dit rien. */
@@ -124,11 +126,11 @@ export interface LieuAffiche extends LieuEnBase {
  * Les lieux ouverts un jour donné, des types choisis. Ceux qu'on sait ouverts d'abord, puis ceux aux horaires
  * non précisés (la liste le dit) ; chaque groupe trié par distance (ordre neutre, DEC-03).
  */
-export function lieuxDuJour(lieux: LieuEnBase[], jour: string, depuis: Point, maintenant: Date, types: string[]): LieuAffiche[] {
+export function lieuxDuJour(lieux: LieuEnBase[], jour: string, depuis: Point, maintenant: Date, types: string[], zone: IdZone): LieuAffiche[] {
   const [aujourdhui] = troisJours(maintenant);
   const heure = heureDeParis(maintenant);
   return lieux
-    .filter((l) => types.length === 0 || types.includes(l.type))
+    .filter((l) => (types.length === 0 || types.includes(l.type)) && dansZone(zone, l))
     .map((l) => {
       const plages = plagesDuJour(l, jour);
       return { ...l, km: distanceKm(depuis, l), ouverture: ouverture(plages, jour, aujourdhui!, heure), connus: plages !== null };
