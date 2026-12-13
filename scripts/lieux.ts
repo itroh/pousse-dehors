@@ -128,7 +128,7 @@ async function main() {
   await writeFile("public/lieux.json", JSON.stringify({ genereLe: new Date().toISOString(), jours, lieux }));
   console.log(`${lieux.length} lieux écrits dans public/lieux.json`);
   console.log(`  dont ${vannes.lieux.length} autour de Vannes et d'Auray`);
-  if (process.env.SUPABASE_SECRET_KEY) await rangerDansLaBase(lieux, vannes.echecs.length === 0);
+  if (process.env.SUPABASE_SECRET_KEY) await rangerDansLaBase(lieux, vannes.absents);
   else console.log("Pas de SUPABASE_SECRET_KEY : la base n'est pas mise à jour.");
   for (const t of new Set(lieux.map((l) => l.type))) {
     const duType = lieux.filter((l) => l.type === t);
@@ -138,18 +138,19 @@ async function main() {
 
 /**
  * Ajoute ou met à jour les lieux sans toucher aux horaires saisis à la main, puis retire ceux que les sources ne donnent plus.
- * Si une source n'a pas répondu, on ne retire rien : ses lieux restent jusqu'à la nuit suivante.
+ * Une source qui n'a pas répondu garde ses lieux jusqu'à la nuit suivante (`absents` : le début de leurs identifiants).
  */
-async function rangerDansLaBase(lieux: Lieu[], nettoyer: boolean) {
+async function rangerDansLaBase(lieux: Lieu[], absents: string[]) {
   const base = createClient(SUPABASE_URL, process.env.SUPABASE_SECRET_KEY!, { auth: { persistSession: false } });
   const vuLe = new Date().toISOString();
   for (let i = 0; i < lieux.length; i += 500) {
     const { error } = await base.from("lieux").upsert(lieux.slice(i, i + 500).map((l) => ({ ...l, vuLe })));
     if (error) throw new Error(`Base : envoi refusé (${error.message})`);
   }
-  if (!nettoyer) return console.log(`${lieux.length} lieux rangés dans la base ; une source manquait, rien n'est retiré`);
   // Un lieu renseigné à la main reste, même absent un soir de la source : la saisie de la gérante ne se perd pas.
-  const { error } = await base.from("lieux").delete().lt("vuLe", vuLe).is("horairesManuels", null);
+  let anciens = base.from("lieux").delete().lt("vuLe", vuLe).is("horairesManuels", null);
+  for (const prefixe of absents) anciens = anciens.not("id", "like", `${prefixe}%`);
+  const { error } = await anciens;
   if (error) throw new Error(`Base : nettoyage refusé (${error.message})`);
   console.log(`${lieux.length} lieux rangés dans la base`);
 }

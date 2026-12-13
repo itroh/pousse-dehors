@@ -108,7 +108,12 @@ export function depuisDataEs(equipements: any[], jours: string[]): Lieu[] {
 
 // ---------- OpenStreetMap : parcs et aires de jeux qui portent un nom ----------
 
-const OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"];
+// Les serveurs publics d'Overpass sont souvent saturés : trois serveurs, deux tours, une pause entre les deux.
+const OVERPASS = [
+  "https://overpass-api.de/api/interpreter",
+  "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+  "https://overpass.private.coffee/api/interpreter",
+];
 export const REQUETE_OSM =
   "[out:json][timeout:120];(" +
   VANNES.centres
@@ -117,20 +122,21 @@ export const REQUETE_OSM =
   ");out center tags;";
 
 export async function lireOsm(): Promise<any[]> {
-  let derniere: unknown;
-  for (const serveur of OVERPASS) {
+  const erreurs: string[] = [];
+  for (const [tour, serveur] of [...OVERPASS, ...OVERPASS].entries()) {
+    if (tour === OVERPASS.length) await new Promise((fin) => setTimeout(fin, 30_000));
     try {
-      const rep = await fetch(serveur, { method: "POST", body: new URLSearchParams({ data: REQUETE_OSM }) });
+      const rep = await fetch(serveur, { method: "POST", body: new URLSearchParams({ data: REQUETE_OSM }), signal: AbortSignal.timeout(180_000) });
       if (!rep.ok) throw new Error(`${serveur} → HTTP ${rep.status}`);
       // Surchargé, Overpass peut répondre 200 sans liste, avec seulement une remarque : c'est un échec.
       const json = (await rep.json()) as any;
       if (!Array.isArray(json?.elements)) throw new Error(`${serveur} → ${json?.remark ?? "réponse sans lieux"}`);
       return json.elements;
     } catch (e) {
-      derniere = e;
+      erreurs.push(String(e));
     }
   }
-  throw derniere;
+  throw new Error(erreurs.join(" ; "));
 }
 
 export function depuisOsm(e: any, jours: string[], communeDe: (p: Point) => string | null): Lieu | null {
@@ -210,8 +216,11 @@ export function sansDoublonsLieux(lieux: Lieu[]): Lieu[] {
 
 // ---------- tout ensemble ----------
 
-/** Les lieux de la zone, et les sources qui n'ont pas répondu (on ne retire alors rien de la base cette nuit-là). */
-export async function lieuxVannes(jours: string[]): Promise<{ lieux: Lieu[]; echecs: string[] }> {
+/**
+ * Les lieux de la zone, et le début des identifiants des sources qui n'ont pas répondu :
+ * leurs lieux restent dans la base cette nuit-là.
+ */
+export async function lieuxVannes(jours: string[]): Promise<{ lieux: Lieu[]; absents: string[] }> {
   const [datatourisme, esportifs, basilic, osm, communes] = await Promise.allSettled([
     lireTexte(DATATOURISME_BRETAGNE).then((t) => lireCsv(t)),
     lireJson(DATA_ES),
@@ -219,19 +228,19 @@ export async function lieuxVannes(jours: string[]): Promise<{ lieux: Lieu[]; ech
     lireOsm(),
     lireCommunes(),
   ]);
-  const echecs: string[] = [];
-  const valeur = <T>(r: PromiseSettledResult<T>, nom: string, parDefaut: T): T => {
+  const absents: string[] = [];
+  const valeur = <T>(r: PromiseSettledResult<T>, nom: string, parDefaut: T, prefixe?: string): T => {
     if (r.status === "fulfilled" && (!Array.isArray(parDefaut) || Array.isArray(r.value))) return r.value;
-    echecs.push(nom);
+    if (prefixe) absents.push(prefixe);
     console.warn(`${nom} : pas de réponse (${r.status === "rejected" ? r.reason : "pas une liste"})`);
     return parDefaut;
   };
   const communeDe = valeur(communes, "Contours des communes", () => null);
   const lieux = sansDoublonsLieux([
-    ...valeur(datatourisme, "DATAtourisme", []).map((r) => depuisDatatourismeLieu(r, jours)),
-    ...depuisDataEs(valeur(esportifs, "Data ES", []), jours),
-    ...valeur(basilic, "Basilic", []).map((r) => depuisBasilic(r, jours)),
-    ...valeur(osm, "OpenStreetMap", []).map((e) => depuisOsm(e, jours, communeDe)),
+    ...valeur(datatourisme, "DATAtourisme", [], "lieu-dt-").map((r) => depuisDatatourismeLieu(r, jours)),
+    ...depuisDataEs(valeur(esportifs, "Data ES", [], "lieu-es-"), jours),
+    ...valeur(basilic, "Basilic", [], "lieu-basilic-").map((r) => depuisBasilic(r, jours)),
+    ...valeur(osm, "OpenStreetMap", [], "lieu-osm-").map((e) => depuisOsm(e, jours, communeDe)),
   ].filter((l): l is Lieu => l !== null));
-  return { lieux, echecs: echecs.filter((e) => e !== "Contours des communes") };
+  return { lieux, absents };
 }
