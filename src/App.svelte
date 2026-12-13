@@ -11,7 +11,7 @@
   import SortieResume from "./SortieResume.svelte";
   import * as favorisStockes from "./lib/favoris.ts";
   import { createClient } from "@supabase/supabase-js";
-  import { SUPABASE_CLE_PUBLIQUE, SUPABASE_URL } from "./lib/base.ts";
+  import { SUPABASE_CLE_PUBLIQUE, SUPABASE_URL, toutLire } from "./lib/base.ts";
   import { motifsARevoir, type Capture } from "./lib/captures.ts";
   import { appliquer, type Correction, type SortieEnBase } from "./lib/corrections.ts";
   import { dateLongue, filtrer, heureDeParis, lieuxDuJour, resumeFiltres, sansHorairesSource, sortiesDuJour, troisJours, type LieuEnBase } from "./lib/affichage.ts";
@@ -154,16 +154,14 @@
   const basculer = <T,>(liste: T[], v: T) => (liste.includes(v) ? liste.filter((x) => x !== v) : [...liste, v]);
 
   async function charger() {
-    const { data, error } = await base.from("sorties").select("*").gte("date", jours[0]!);
+    const { data, error } = await toutLire((de, a) => base.from("sorties").select("*").gte("date", jours[0]!).order("id").range(de, a));
     if (error) erreur = true;
     else sorties = data as SortieEnBase[];
   }
   charger();
 
   // Les lieux et leurs horaires, rangés dans la base chaque nuit (DEC-38, DEC-40).
-  base
-    .from("lieux")
-    .select("*")
+  toutLire((de, a) => base.from("lieux").select("*").order("id").range(de, a))
     .then(({ data, error }) => {
       if (error) erreurLieux = true;
       else lieux = data as LieuEnBase[];
