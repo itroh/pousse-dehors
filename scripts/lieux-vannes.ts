@@ -122,7 +122,10 @@ export async function lireOsm(): Promise<any[]> {
     try {
       const rep = await fetch(serveur, { method: "POST", body: new URLSearchParams({ data: REQUETE_OSM }) });
       if (!rep.ok) throw new Error(`${serveur} → HTTP ${rep.status}`);
-      return ((await rep.json()) as any).elements;
+      // Surchargé, Overpass peut répondre 200 sans liste, avec seulement une remarque : c'est un échec.
+      const json = (await rep.json()) as any;
+      if (!Array.isArray(json?.elements)) throw new Error(`${serveur} → ${json?.remark ?? "réponse sans lieux"}`);
+      return json.elements;
     } catch (e) {
       derniere = e;
     }
@@ -218,9 +221,9 @@ export async function lieuxVannes(jours: string[]): Promise<{ lieux: Lieu[]; ech
   ]);
   const echecs: string[] = [];
   const valeur = <T>(r: PromiseSettledResult<T>, nom: string, parDefaut: T): T => {
-    if (r.status === "fulfilled") return r.value;
+    if (r.status === "fulfilled" && (!Array.isArray(parDefaut) || Array.isArray(r.value))) return r.value;
     echecs.push(nom);
-    console.warn(`${nom} : pas de réponse (${r.reason})`);
+    console.warn(`${nom} : pas de réponse (${r.status === "rejected" ? r.reason : "pas une liste"})`);
     return parDefaut;
   };
   const communeDe = valeur(communes, "Contours des communes", () => null);
