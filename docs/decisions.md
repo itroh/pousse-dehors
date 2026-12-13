@@ -6,6 +6,13 @@ Une entrée publiée ne change plus. Pour revenir sur un choix, on écrit une no
 
 ---
 
+### DEC-45 · 2026-12-13 · « Filtres » ne recopie plus les choix : une pastille les compte
+
+- **Décision :** le bouton reste « Filtres », quels que soient les choix. Quand un âge ou un type est choisi, il prend le contour vert et une pastille vert plein, posée sur son coin, donne le nombre de choix (« 3 » pour 4 ans, 6 ans et Histoires). Le détail (« Filtres : 4, 6 ans · 1 type ») reste lu par les lecteurs d'écran. Pour que la ligne tienne, les trois boutons et leurs écarts se resserrent, et sous 375 px « Filtres » perd son icône de curseurs. Remplace le résumé visible de DEC-44.
+- **Pourquoi :** la ligne reste sur une seule rangée (à 390, 375 et 360 px, filtres choisis ou non) et l'en-tête reste léger. Le nombre est écrit : l'information ne passe pas par la seule couleur.
+- **Conséquences :** `src/App.svelte`, `DESIGN.md`, `docs/parcours.md`. Le parent ne voit plus quels âges sont gardés sans ouvrir « Filtres » : on le suivra avec `ouvrir-filtres`.
+- **Source :** Hortense, le 2026-12-13 (« ne pas afficher le rappel des filtres sélectionnés, seulement un état du bouton ou une vignette »).
+
 ### DEC-44 · 2026-12-13 · Zone et jour visibles, âge et type sous « Filtres » ; âges et zone gardés sur l'appareil
 
 - **Décision :** la rangée de filtres a trois boutons : la zone (« Nantes » ou « Vannes », solution B des maquettes du 2026-12-12), le jour, et « Filtres », qui regroupe les âges et les types et affiche ce qui est choisi (« 4, 6 ans · 1 type »). Seules les sorties et les lieux de la zone s'affichent. La zone suit la position du parent ; sans position, c'est la dernière choisie sur l'appareil, sinon Nantes ; un choix à la main l'emporte sur la position le temps de la visite. Les âges sont gardés sur l'appareil, comme les favoris. Le jour perd son petit calendrier pour que les trois boutons tiennent sur une ligne d'un téléphone de 390 px. GoatCounter compte la zone de chaque visite (`zone-nantes`, `zone-vannes`), les changements de zone et l'ouverture de « Filtres ». Remplace la portée de 70 km de DEC-43 et complète DEC-31 et DEC-39.

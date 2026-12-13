@@ -59,6 +59,8 @@
   $effect(() => preferences.ecrireAges(ages));
   let pilules = $state<string[]>([]);
   const resume = $derived(resumeFiltres(mode === "activites" ? ages : [], mode === "activites" ? pilules.length : typesLieux.length));
+  // DEC-45 : le bouton reste « Filtres » ; une pastille dit combien de choix sont faits, le détail va aux lecteurs d'écran.
+  const nbFiltres = $derived(mode === "activites" ? ages.length + pilules.length : typesLieux.length);
   let favoris = $state<Sortie[]>(favorisStockes.lire(jours[0]!));
   // DEC-26 : seule la gérante a un compte (inscriptions fermées) ; connectée, elle corrige pour tout le monde.
   let connectee = $state(false);
@@ -249,7 +251,8 @@
       </button>
       <button class="filtre plus-de-filtres" class:actif={resume} aria-label={resume ? textes.filtresChoisis(resume) : undefined} aria-expanded={filtreOuvert === "filtres"} aria-controls="{ici}-filtres" onclick={() => ouvrir("filtres")}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg>
-        {resume ?? textes.filtres}
+        {textes.filtres}
+        {#if nbFiltres}<span class="nb-filtres" aria-hidden="true">{nbFiltres}</span>{/if}
       </button>
     </div>
     <div class="puces" id="{ici}-filtre-zone" role="group" aria-label={textes.zone} hidden={filtreOuvert !== "zone"}>
@@ -630,7 +633,7 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
   }
   /* Sur la carte : boutons et pastilles détachés du fond par une ombre douce, comme les autres éléments posés dessus. */
   .filtres.carte .filtre,
@@ -640,7 +643,7 @@
   }
   .filtre {
     min-height: 44px;
-    padding: 0 16px;
+    padding: 0 14px;
     border-radius: 999px;
     border: 1px solid #d5e2dc;
     background: #fff;
@@ -663,7 +666,37 @@
   }
   .filtre.zone,
   .filtre.plus-de-filtres {
-    padding-left: 12px;
+    padding-left: 10px;
+  }
+  /* DEC-45 : la pastille se pose sur le coin du bouton, sans l'élargir, pour que la ligne tienne. */
+  .filtre.plus-de-filtres {
+    position: relative;
+  }
+  .nb-filtres {
+    position: absolute;
+    top: -6px;
+    right: -4px;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    box-sizing: border-box;
+    border: 2px solid #fff;
+    border-radius: 999px;
+    background: #0f4c3a;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 16px;
+    text-align: center;
+  }
+  /* Sous 375 px, « Filtres » perd ses curseurs pour que les trois boutons tiennent sur une ligne. */
+  @media (max-width: 374px) {
+    .filtre.plus-de-filtres {
+      padding-left: 14px;
+    }
+    .filtre.plus-de-filtres svg {
+      display: none;
+    }
   }
   .filtre svg {
     width: 18px;
