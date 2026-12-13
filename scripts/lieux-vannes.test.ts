@@ -58,13 +58,14 @@ test("Vannes, Data ES : une piscine par installation, sans les piscines d'été"
   assert.equal(lieux[0]?.lien, "https://piscines.vannes.fr");
 });
 
-test("Vannes, OpenStreetMap : les parcs et aires de jeux qui ont un nom, ouverts au public, avec leur commune", () => {
+test("Vannes, OpenStreetMap : les parcs qui ont un nom et les aires de jeux, ouverts au public, avec leur commune", () => {
   const parc = { type: "way", id: 42, center: { lat: 47.67, lon: -2.75 }, tags: { leisure: "park", name: "Kerizac" } };
   const l = depuisOsm(parc, jours, () => "Vannes");
   assert.equal(l?.id, "lieu-osm-way-42");
   assert.equal(l?.ville, "Vannes");
   assert.equal(depuisOsm({ ...parc, tags: { ...parc.tags, "addr:city": "Saint-Avé" } }, jours, () => "Vannes")?.ville, "Saint-Avé");
-  assert.equal(depuisOsm({ ...parc, tags: { leisure: "playground" } }, jours, sansCommune), null);
+  assert.equal(depuisOsm({ ...parc, tags: { leisure: "playground" } }, jours, () => "Séné")?.nom, "Aire de jeux");
+  assert.equal(depuisOsm({ ...parc, tags: { leisure: "park" } }, jours, sansCommune), null);
   assert.equal(depuisOsm({ ...parc, tags: { ...parc.tags, access: "private" } }, jours, sansCommune), null);
 });
 

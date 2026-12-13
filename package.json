@@ -11,6 +11,7 @@
     "sorties": "node --env-file-if-exists=.env scripts/sorties.ts",
     "captures": "node --env-file-if-exists=.env scripts/captures.ts",
     "lieux": "node --env-file-if-exists=.env scripts/lieux.ts",
+    "osm": "node scripts/lieux-vannes.ts",
     "test": "node --test",
     "check": "svelte-check --tsconfig ./tsconfig.json && node --test"
   },

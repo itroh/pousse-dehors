@@ -1,18 +1,24 @@
 <script lang="ts">
   import type { HorairesSemaine } from "../scripts/lieux.ts";
   import type { LieuEnBase } from "./lib/affichage.ts";
+  import { ZONES, zoneDe, type IdZone } from "./lib/geo.ts";
   import { SEMAINE, saisieDepuis, verifier, type Saisie } from "./lib/horaires.ts";
   import { picto } from "./lib/pictos.ts";
   import { textes } from "./textes.ts";
 
   // DEC-40 : les lieux dont la source ne donne pas les horaires ; la gérante saisit leurs horaires habituels.
-  let { lieux, enregistrer }: { lieux: LieuEnBase[]; enregistrer: (id: string, h: HorairesSemaine | null) => Promise<boolean> } = $props();
+  let { lieux, zone, enregistrer }: { lieux: LieuEnBase[]; zone: IdZone; enregistrer: (id: string, h: HorairesSemaine | null) => Promise<boolean> } = $props();
+
+  // DEC-46 : une zone à la fois, celle choisie dans la liste au départ ; des puces pour passer à l'autre.
+  let zoneChoisie = $state<IdZone | null>(null);
+  const zoneVue = $derived(zoneChoisie ?? zone);
+  const deLaZone = $derived(lieux.filter((l) => zoneDe(l) === zoneVue));
 
   // À renseigner d'abord, puis par type et par nom.
   const tries = $derived(
-    [...lieux].sort((a, b) => Number(!!a.horairesManuels) - Number(!!b.horairesManuels) || a.type.localeCompare(b.type) || a.nom.localeCompare(b.nom, "fr")),
+    [...deLaZone].sort((a, b) => Number(!!a.horairesManuels) - Number(!!b.horairesManuels) || a.type.localeCompare(b.type) || a.nom.localeCompare(b.nom, "fr")),
   );
-  const nbARenseigner = $derived(lieux.filter((l) => !l.horairesManuels).length);
+  const nbARenseigner = $derived(deLaZone.filter((l) => !l.horairesManuels).length);
 
   let ouvert = $state<string | null>(null);
   let saisie = $state<Saisie>(saisieDepuis(null));
@@ -42,6 +48,11 @@
 
 <section>
   <p class="discret">{textes.renseignerExplication}</p>
+  <div class="puces" role="group" aria-label={textes.zone}>
+    {#each ZONES as z (z.id)}
+      <button aria-pressed={zoneVue === z.id} onclick={() => { zoneChoisie = z.id; ouvert = null; }}>{textes.zones[z.id]}</button>
+    {/each}
+  </div>
   <p class="compte">{nbARenseigner ? textes.nbARenseigner(nbARenseigner) : textes.tousRenseignes}</p>
   <ol>
     {#each tries as l (l.id)}
@@ -168,6 +179,28 @@
     border: 1px solid #d5e2dc;
     border-radius: 12px;
     font: inherit;
+  }
+  /* Les puces de zone, comme celles des filtres de la liste (DESIGN.md, « Puce de filtre »). */
+  .puces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .puces button {
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    border: 1px solid #d5e2dc;
+    background: #fff;
+    color: #0f2a22;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .puces button[aria-pressed="true"] {
+    border-color: #0f4c3a;
+    background: #0f4c3a;
+    color: #fff;
   }
   .actions {
     display: flex;

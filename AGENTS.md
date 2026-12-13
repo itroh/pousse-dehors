@@ -39,6 +39,7 @@ Node.js 24 ou plus.
 npm install          # installer les dépendances
 npm run sorties      # récupérer les sorties dans public/sorties.json (non versionné) ; avec SUPABASE_SECRET_KEY dans .env, aussi dans la base
 npm run lieux        # récupérer les lieux et leurs horaires dans public/lieux.json (non versionné) ; avec SUPABASE_SECRET_KEY dans .env, aussi dans la base
+npm run osm          # rafraîchir l'instantané des parcs et aires de jeux OpenStreetMap autour de Vannes (donnees/osm-vannes.json, DEC-46), de temps en temps
 npm run dev          # lancer le site en local (http://localhost:5173) ; il lit la base
 npm run build        # construire le site dans dist/
 npm run check        # vérifier : types (svelte-check) et tests

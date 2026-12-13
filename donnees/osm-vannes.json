@@ -1,0 +1,9043 @@
+{
+ "source": "© les contributeurs d'OpenStreetMap, ODbL",
+ "date": "2026-12-13",
+ "elements": [
+  {
+   "type": "node",
+   "id": 10137711407,
+   "lat": 47.5032719,
+   "lon": -2.382615,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10604328353,
+   "lat": 48.0332529,
+   "lon": -3.0965701,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10870382684,
+   "lat": 47.7892222,
+   "lon": -3.412806,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10966245356,
+   "lat": 47.7951103,
+   "lon": -3.4927147,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10966245357,
+   "lat": 47.7952779,
+   "lon": -3.4927214,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11007228831,
+   "lat": 47.9060915,
+   "lon": -2.9777431,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11027399560,
+   "lat": 47.9062684,
+   "lon": -2.977537,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11027399561,
+   "lat": 47.9061646,
+   "lon": -2.9776728,
+   "tags": {
+    "leisure": "playground",
+    "name": "Balançoire nid d'oiseau"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11040424180,
+   "lat": 48.1040058,
+   "lon": -2.7900425,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11048541048,
+   "lat": 47.742039,
+   "lon": -3.5012098,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11065393931,
+   "lat": 48.0687658,
+   "lon": -2.9526042,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11065405788,
+   "lat": 48.0687253,
+   "lon": -2.9530238,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11065421122,
+   "lat": 48.0687847,
+   "lon": -2.9527549,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11065424328,
+   "lat": 48.0686559,
+   "lon": -2.9527686,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11114509001,
+   "lat": 47.6367636,
+   "lon": -2.1632103,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11120051683,
+   "lat": 47.6520758,
+   "lon": -2.7591938,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11156057273,
+   "lat": 47.5933023,
+   "lon": -2.9069774,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11176164945,
+   "lat": 47.4216945,
+   "lon": -2.237514,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1129838394,
+   "lat": 47.9173947,
+   "lon": -3.3440172,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1129841964,
+   "lat": 47.9176624,
+   "lon": -3.3455354,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11576969485,
+   "lat": 47.7684445,
+   "lon": -3.3583173,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11576969486,
+   "lat": 47.7685004,
+   "lon": -3.3582269,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11576969503,
+   "lat": 47.7661395,
+   "lon": -3.3698629,
+   "tags": {
+    "leisure": "playground",
+    "name": "Toile d'araignée"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11576969504,
+   "lat": 47.7662442,
+   "lon": -3.3704009,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11576969505,
+   "lat": 47.7660011,
+   "lon": -3.3702413,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11725120975,
+   "lat": 47.6548919,
+   "lon": -2.7784924,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11762233279,
+   "lat": 47.2724831,
+   "lon": -2.4264187,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11764688529,
+   "lat": 47.5150051,
+   "lon": -2.3777528,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11832566585,
+   "lat": 47.8143118,
+   "lon": -2.1378855,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11848406573,
+   "lat": 47.6318263,
+   "lon": -3.1585726,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11881872014,
+   "lat": 47.8005591,
+   "lon": -3.27377,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12046339063,
+   "lat": 47.5246545,
+   "lon": -3.131449,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12065278817,
+   "lat": 47.5228385,
+   "lon": -2.8003312,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12092385326,
+   "lat": 47.5825346,
+   "lon": -2.8943696,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12104290231,
+   "lat": 47.7312083,
+   "lon": -2.7272969,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12104290232,
+   "lat": 47.7327073,
+   "lon": -2.726435,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12104290259,
+   "lat": 47.7307438,
+   "lon": -2.7277543,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12104290260,
+   "lat": 47.730466,
+   "lon": -2.7286032,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12109994078,
+   "lat": 47.6360518,
+   "lon": -2.9479887,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12114491211,
+   "lat": 47.5791031,
+   "lon": -3.0773673,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12150313590,
+   "lat": 47.930665,
+   "lon": -2.3970555,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12163741762,
+   "lat": 47.4945397,
+   "lon": -2.8152173,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12344419565,
+   "lat": 47.6530175,
+   "lon": -3.2045567,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12452643473,
+   "lat": 47.5808943,
+   "lon": -2.1285598,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12478534598,
+   "lat": 47.6980989,
+   "lon": -2.9619958,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12514758050,
+   "lat": 47.4816723,
+   "lon": -3.1193829,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12514758051,
+   "lat": 47.481909,
+   "lon": -3.1193904,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12660145183,
+   "lat": 47.5226175,
+   "lon": -2.5973823,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12662610813,
+   "lat": 47.5228151,
+   "lon": -2.5941025,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12814519795,
+   "lat": 47.4293678,
+   "lon": -2.392052,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12864390903,
+   "lat": 47.8102345,
+   "lon": -3.3486117,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12892427379,
+   "lat": 47.9059708,
+   "lon": -3.1343712,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12892427380,
+   "lat": 47.9060062,
+   "lon": -3.1344966,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12892427381,
+   "lat": 47.90592,
+   "lon": -3.13416,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12892427383,
+   "lat": 47.9058869,
+   "lon": -3.1340236,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12892427384,
+   "lat": 47.9058418,
+   "lon": -3.1339405,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12898732469,
+   "lat": 47.294741,
+   "lon": -2.5389123,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12965780083,
+   "lat": 47.5256271,
+   "lon": -2.7624016,
+   "tags": {
+    "addr:city": "Sarzeau",
+    "addr:street": "Rue de l'Ancienne Gare",
+    "leisure": "park",
+    "name": "Parc ombragé \"Le Bas Pâtis\""
+   }
+  },
+  {
+   "type": "node",
+   "id": 12965780084,
+   "lat": 47.5377824,
+   "lon": -2.7407264,
+   "tags": {
+    "addr:city": "Sarzeau",
+    "leisure": "park",
+    "name": "Parc ombragé \"Fontaine du Duer / St Colombier\""
+   }
+  },
+  {
+   "type": "node",
+   "id": 13039642527,
+   "lat": 47.7650358,
+   "lon": -2.1334846,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13039889564,
+   "lat": 47.6018201,
+   "lon": -3.0703194,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13039889565,
+   "lat": 47.6016794,
+   "lon": -3.0708723,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13043155934,
+   "lat": 47.8032381,
+   "lon": -2.4328984,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13046030832,
+   "lat": 47.9541462,
+   "lon": -2.5427874,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13064048125,
+   "lat": 47.8357351,
+   "lon": -3.4002694,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin zen"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13076207223,
+   "lat": 47.4774383,
+   "lon": -2.4550249,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13078049049,
+   "lat": 47.6089985,
+   "lon": -3.0663027,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13078049050,
+   "lat": 47.6098864,
+   "lon": -3.0689916,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13087706616,
+   "lat": 47.6654673,
+   "lon": -2.9202466,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13094502161,
+   "lat": 47.8290516,
+   "lon": -3.157698,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13114986379,
+   "lat": 47.673173,
+   "lon": -2.9820215,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13159547301,
+   "lat": 47.951743,
+   "lon": -2.5457852,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13168228309,
+   "lat": 47.9247997,
+   "lon": -3.1941446,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13234133946,
+   "lat": 47.8710782,
+   "lon": -2.5000144,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground",
+    "name": "jeux en bois"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13241025277,
+   "lat": 47.6929946,
+   "lon": -2.7350945,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13241025278,
+   "lat": 47.6931097,
+   "lon": -2.7353333,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13241025279,
+   "lat": 47.6929873,
+   "lon": -2.7352594,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13241025298,
+   "lat": 47.6925251,
+   "lon": -2.734831,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13252219594,
+   "lat": 47.819614,
+   "lon": -2.2802646,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13252247486,
+   "lat": 47.8170643,
+   "lon": -2.2784716,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13252321784,
+   "lat": 47.8037942,
+   "lon": -2.4189187,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13252354801,
+   "lat": 47.8074304,
+   "lon": -2.3795422,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13254641236,
+   "lat": 47.8068645,
+   "lon": -2.3809593,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13261963162,
+   "lat": 47.8191826,
+   "lon": -2.2799172,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13277185139,
+   "lat": 47.9491888,
+   "lon": -2.4207637,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13277185140,
+   "lat": 47.9493812,
+   "lon": -2.4207298,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13277185141,
+   "lat": 47.9493652,
+   "lon": -2.4205642,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13277185142,
+   "lat": 47.9492388,
+   "lon": -2.4205387,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13277185143,
+   "lat": 47.9491666,
+   "lon": -2.4206458,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13456013301,
+   "lat": 47.6940625,
+   "lon": -2.8110719,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13456013401,
+   "lat": 47.6943774,
+   "lon": -2.8110196,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13479678626,
+   "lat": 47.9337767,
+   "lon": -2.389226,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13608019280,
+   "lat": 48.0672166,
+   "lon": -2.8885236,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13658318650,
+   "lat": 47.9218413,
+   "lon": -2.3957967,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13664561391,
+   "lat": 47.8266074,
+   "lon": -2.503778,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13664561392,
+   "lat": 47.8265952,
+   "lon": -2.5036948,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13664561393,
+   "lat": 47.826536,
+   "lon": -2.5037273,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13703158502,
+   "lat": 47.6416909,
+   "lon": -3.0470842,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13703158527,
+   "lat": 47.6417073,
+   "lon": -3.0475368,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13716086695,
+   "lat": 47.7938384,
+   "lon": -2.318533,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13716086696,
+   "lat": 47.7939137,
+   "lon": -2.3186939,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13716086697,
+   "lat": 47.7939206,
+   "lon": -2.3184522,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13730416144,
+   "lat": 47.867596,
+   "lon": -2.4207408,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13730416145,
+   "lat": 47.8675449,
+   "lon": -2.420731,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13730416146,
+   "lat": 47.8674915,
+   "lon": -2.4207319,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13730416147,
+   "lat": 47.8674232,
+   "lon": -2.4204373,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13738128371,
+   "lat": 47.8689522,
+   "lon": -2.4477245,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13793687866,
+   "lat": 47.8573897,
+   "lon": -2.4105374,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13793687867,
+   "lat": 47.8573959,
+   "lon": -2.4105096,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13833578401,
+   "lat": 47.723509,
+   "lon": -3.3409939,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13834000901,
+   "lat": 47.8344707,
+   "lon": -3.3957636,
+   "tags": {
+    "leisure": "playground",
+    "name": "Site de la Montagne"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14020767832,
+   "lat": 47.7576512,
+   "lon": -2.8445513,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14072714701,
+   "lat": 47.278918,
+   "lon": -2.4134388,
+   "tags": {
+    "leisure": "playground",
+    "name": "Club de Plage Les Courlis"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14072729701,
+   "lat": 47.2779219,
+   "lon": -2.4165856,
+   "tags": {
+    "leisure": "playground",
+    "name": "Club Des Korrigans"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14096386601,
+   "lat": 48.0070324,
+   "lon": -2.9535554,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14096400801,
+   "lat": 47.6319583,
+   "lon": -2.8202779,
+   "tags": {
+    "leisure": "playground",
+    "name": "Espace de sport et de loisirs de la brèche"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14166777924,
+   "lat": 48.0561924,
+   "lon": -2.9758024,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1419007248,
+   "lat": 47.8734724,
+   "lon": -3.5196846,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux enfants"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14216225610,
+   "lat": 47.8870309,
+   "lon": -2.8409902,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14216225611,
+   "lat": 47.8869549,
+   "lon": -2.8412337,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14216225612,
+   "lat": 47.8869758,
+   "lon": -2.8406929,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14216225613,
+   "lat": 47.8869454,
+   "lon": -2.8406391,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14216225623,
+   "lat": 47.8871041,
+   "lon": -2.8414812,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14216225624,
+   "lat": 47.8871069,
+   "lon": -2.8418151,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14219299423,
+   "lat": 48.0628407,
+   "lon": -2.9703665,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14219543795,
+   "lat": 48.0626189,
+   "lon": -2.970445,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14220346459,
+   "lat": 48.0790943,
+   "lon": -2.9150335,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14273711005,
+   "lat": 47.9636626,
+   "lon": -3.0438236,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14274834396,
+   "lat": 48.1136637,
+   "lon": -2.8903649,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14274834397,
+   "lat": 48.1134755,
+   "lon": -2.8902475,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14349926186,
+   "lat": 47.9961955,
+   "lon": -2.8274502,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14349926187,
+   "lat": 47.9956273,
+   "lon": -2.8254029,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14349926188,
+   "lat": 47.9959257,
+   "lon": -2.8257446,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14391464107,
+   "lat": 47.5468426,
+   "lon": -2.7217897,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeux \"Saint-Colombier\" - Rue du Stang"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14391787296,
+   "lat": 47.4898761,
+   "lon": -2.7920511,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeux \"Prato de Saint Jacques\" - Rue des Plaisanciers"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14391804097,
+   "lat": 47.4960728,
+   "lon": -2.6824973,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeux \"Centre Nautique Penvins\" - Route de la Chapelle"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14415545043,
+   "lat": 48.0657227,
+   "lon": -2.9615244,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14415545095,
+   "lat": 48.0654121,
+   "lon": -2.9640797,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14468986227,
+   "lat": 48.0792622,
+   "lon": -2.9662013,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1489514865,
+   "lat": 47.9700297,
+   "lon": -2.739355,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1538286777,
+   "lat": 47.7584045,
+   "lon": -3.3952208,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jardin des 4 Jeudis"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1581454722,
+   "lat": 47.2790427,
+   "lon": -2.4190396,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1630381845,
+   "lat": 47.5885809,
+   "lon": -3.0401078,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1662002001,
+   "lat": 47.7273266,
+   "lon": -3.34381,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1671728831,
+   "lat": 47.6593828,
+   "lon": -3.2140327,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1705053038,
+   "lat": 47.874382,
+   "lon": -3.5442945,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux pour enfants"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1728419382,
+   "lat": 47.799776,
+   "lon": -2.4480818,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1742861821,
+   "lat": 47.8779106,
+   "lon": -2.5980901,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1744604030,
+   "lat": 47.5199651,
+   "lon": -2.3022546,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1811028384,
+   "lat": 47.8773789,
+   "lon": -3.5451157,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux enfants"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1862024245,
+   "lat": 47.7889509,
+   "lon": -3.588279,
+   "tags": {
+    "leisure": "park",
+    "name": "Art en Balade"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1881029816,
+   "lat": 47.9349003,
+   "lon": -2.3556277,
+   "tags": {
+    "leisure": "playground",
+    "name": "Terrain de Jeux"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1881058003,
+   "lat": 47.9356838,
+   "lon": -2.3556385,
+   "tags": {
+    "leisure": "playground",
+    "name": "Terrain de Jeux"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1977040008,
+   "lat": 47.6623969,
+   "lon": -2.7442526,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2090250967,
+   "lat": 47.827693,
+   "lon": -3.2461098,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2148982431,
+   "lat": 47.3328253,
+   "lon": -2.4247675,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2171048118,
+   "lat": 48.0788353,
+   "lon": -2.9154865,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2195498760,
+   "lat": 47.7864072,
+   "lon": -3.4071211,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2197825944,
+   "lat": 47.9199614,
+   "lon": -2.8163566,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2293994303,
+   "lat": 47.8899191,
+   "lon": -2.8460192,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2400289957,
+   "lat": 47.6534139,
+   "lon": -3.202485,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2435135347,
+   "lat": 47.5303525,
+   "lon": -2.7692891,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeux \"belvédère du bois de la grée\""
+   }
+  },
+  {
+   "type": "node",
+   "id": 2498590342,
+   "lat": 47.4904222,
+   "lon": -3.1303768,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2521772228,
+   "lat": 47.7230672,
+   "lon": -3.2019151,
+   "tags": {
+    "leisure": "park",
+    "name": "Espace Vert des Hameaux de la Rivière"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3062789144,
+   "lat": 48.1039862,
+   "lon": -2.7897043,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3344683025,
+   "lat": 47.7388193,
+   "lon": -3.3952222,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3344683026,
+   "lat": 47.7395292,
+   "lon": -3.3917156,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3344683027,
+   "lat": 47.7407216,
+   "lon": -3.3950803,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3346586554,
+   "lat": 47.742914,
+   "lon": -3.3947414,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3346586555,
+   "lat": 47.7440279,
+   "lon": -3.3946389,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3652852389,
+   "lat": 47.5178019,
+   "lon": -2.4951594,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3685568404,
+   "lat": 47.7495405,
+   "lon": -3.3613593,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Manège"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3685570655,
+   "lat": 47.7531498,
+   "lon": -3.3714439,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3699092135,
+   "lat": 47.6454285,
+   "lon": -3.1445209,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3965977792,
+   "lat": 47.5799992,
+   "lon": -3.077835,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3971845247,
+   "lat": 47.7349272,
+   "lon": -3.4285256,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3971845249,
+   "lat": 47.7350306,
+   "lon": -3.428562,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3977794499,
+   "lat": 47.7407687,
+   "lon": -3.4125627,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3977794500,
+   "lat": 47.7407997,
+   "lon": -3.4125497,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4328314084,
+   "lat": 47.4796091,
+   "lon": -2.4825696,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4335931369,
+   "lat": 47.663856,
+   "lon": -2.1892922,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4365350591,
+   "lat": 47.4010323,
+   "lon": -2.4724382,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4498642183,
+   "lat": 47.6706694,
+   "lon": -2.763732,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4577394521,
+   "lat": 47.7840518,
+   "lon": -2.590975,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4596833525,
+   "lat": 48.1137313,
+   "lon": -2.8901702,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4607777031,
+   "lat": 47.7403009,
+   "lon": -3.4335781,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4664561062,
+   "lat": 48.07024,
+   "lon": -2.7533749,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 476795478,
+   "lat": 47.540215,
+   "lon": -2.8929894,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 479261282,
+   "lat": 47.5461907,
+   "lon": -2.9129622,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 480771397,
+   "lat": 47.526343,
+   "lon": -2.7700932,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Aire de jeux \"square Père Marie Joseph Coudrin\""
+   }
+  },
+  {
+   "type": "node",
+   "id": 4906576459,
+   "lat": 48.0718306,
+   "lon": -2.9670288,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4959831762,
+   "lat": 47.5131086,
+   "lon": -3.1279936,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5003744737,
+   "lat": 47.4970133,
+   "lon": -3.1292903,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5028121736,
+   "lat": 47.2749462,
+   "lon": -2.4744679,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5154896256,
+   "lat": 47.7141987,
+   "lon": -2.2203563,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5154896261,
+   "lat": 47.7141945,
+   "lon": -2.220466,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5154896263,
+   "lat": 47.7142154,
+   "lon": -2.2205211,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5241637324,
+   "lat": 47.6704506,
+   "lon": -2.7634026,
+   "tags": {
+    "leisure": "park",
+    "name": "Kerizac"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5241637325,
+   "lat": 47.6704217,
+   "lon": -2.7723934,
+   "tags": {
+    "leisure": "park",
+    "name": "Kermesquel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5423517934,
+   "lat": 47.7632119,
+   "lon": -3.385389,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5424878293,
+   "lat": 47.7653047,
+   "lon": -3.3739435,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5582315325,
+   "lat": 47.9365047,
+   "lon": -3.4778536,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5704920910,
+   "lat": 47.4468319,
+   "lon": -2.2403915,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5723741635,
+   "lat": 47.5059759,
+   "lon": -2.7712219,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5781323053,
+   "lat": 47.6988399,
+   "lon": -2.3374201,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5817137654,
+   "lat": 47.8775258,
+   "lon": -2.770651,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5817137655,
+   "lat": 47.846255,
+   "lon": -2.7191641,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5887231057,
+   "lat": 47.4998053,
+   "lon": -2.3783827,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5899623798,
+   "lat": 47.5763524,
+   "lon": -2.283633,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5916839818,
+   "lat": 47.6823662,
+   "lon": -3.1893209,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5948383104,
+   "lat": 47.8905734,
+   "lon": -2.468403,
+   "tags": {
+    "leisure": "park",
+    "name": "Daniel Testard"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5962273128,
+   "lat": 47.4792691,
+   "lon": -2.48173,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6022186274,
+   "lat": 47.964237,
+   "lon": -2.7128046,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 605016219,
+   "lat": 47.28025,
+   "lon": -2.42622,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6201149198,
+   "lat": 47.5468904,
+   "lon": -2.8941676,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6225919880,
+   "lat": 47.7732684,
+   "lon": -2.9410129,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6225920460,
+   "lat": 47.7747655,
+   "lon": -2.9454423,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6240590433,
+   "lat": 47.7894664,
+   "lon": -3.416804,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6325466025,
+   "lat": 47.9791094,
+   "lon": -3.2810309,
+   "tags": {
+    "access": "permissive",
+    "leisure": "playground",
+    "name": "Centre de loisirs"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6496154947,
+   "lat": 47.8298409,
+   "lon": -3.1586721,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6577238813,
+   "lat": 47.710099,
+   "lon": -3.3782315,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6637627884,
+   "lat": 47.7441648,
+   "lon": -3.3627459,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6643338859,
+   "lat": 47.6683253,
+   "lon": -2.7373096,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6654489223,
+   "lat": 47.6529443,
+   "lon": -3.204113,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6733274792,
+   "lat": 47.9820726,
+   "lon": -3.3301151,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6733274793,
+   "lat": 47.9821631,
+   "lon": -3.3300733,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6872779017,
+   "lat": 47.5975662,
+   "lon": -2.1071697,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6883307384,
+   "lat": 47.6007186,
+   "lon": -2.111755,
+   "tags": {
+    "leisure": "park",
+    "name": "Chênes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6883320685,
+   "lat": 47.6003824,
+   "lon": -2.1117315,
+   "tags": {
+    "leisure": "park",
+    "name": "Chêne"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6883320686,
+   "lat": 47.6003867,
+   "lon": -2.1116336,
+   "tags": {
+    "leisure": "park",
+    "name": "Chêne"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6955768165,
+   "lat": 47.3930429,
+   "lon": -2.4237035,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7016712885,
+   "lat": 47.3923364,
+   "lon": -2.4283417,
+   "tags": {
+    "leisure": "park",
+    "name": "parc des judelles"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7141752172,
+   "lat": 47.7372102,
+   "lon": -3.3852344,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux pour enfants du Jardin Elodie La Villette"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7141827999,
+   "lat": 47.7449598,
+   "lon": -3.3908766,
+   "tags": {
+    "leisure": "playground",
+    "name": "Square de Lanveur"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7141828000,
+   "lat": 47.7468012,
+   "lon": -3.3901953,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Place des jumelages"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7141828001,
+   "lat": 47.7469563,
+   "lon": -3.3908364,
+   "tags": {
+    "leisure": "playground",
+    "name": "Square de Galway"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7141828003,
+   "lat": 47.7457101,
+   "lon": -3.3876311,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7141828004,
+   "lat": 47.7481088,
+   "lon": -3.3854237,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7141828038,
+   "lat": 47.7453782,
+   "lon": -3.3777955,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Sainte Brigitte"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7172980174,
+   "lat": 47.7461017,
+   "lon": -3.3750798,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7237353272,
+   "lat": 47.5191679,
+   "lon": -2.6503283,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7253654785,
+   "lat": 47.6327354,
+   "lon": -2.1218459,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7589790034,
+   "lat": 47.906176,
+   "lon": -2.9779079,
+   "tags": {
+    "leisure": "playground",
+    "name": "Filet araignée"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7589794254,
+   "lat": 47.9060352,
+   "lon": -2.9723886,
+   "tags": {
+    "leisure": "playground",
+    "name": "Escalade"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7602342848,
+   "lat": 47.9917347,
+   "lon": -3.4316692,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7602342849,
+   "lat": 47.991566,
+   "lon": -3.4316692,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7688573761,
+   "lat": 47.6404356,
+   "lon": -2.1561916,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7729135206,
+   "lat": 47.6773116,
+   "lon": -3.1585506,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7741435527,
+   "lat": 47.8444088,
+   "lon": -3.0129228,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7762521532,
+   "lat": 47.6753828,
+   "lon": -3.1682883,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7815559686,
+   "lat": 47.3404185,
+   "lon": -2.8787647,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8231791185,
+   "lat": 47.5437394,
+   "lon": -2.8393489,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Aire de jeux \"Kerassel\" - Allée de ker mor"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8718810019,
+   "lat": 47.7174761,
+   "lon": -2.7693658,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8941342932,
+   "lat": 47.2778589,
+   "lon": -2.491835,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8941668324,
+   "lat": 47.7939144,
+   "lon": -2.3185986,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9005335293,
+   "lat": 47.8900537,
+   "lon": -2.8924193,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9007788136,
+   "lat": 47.8642955,
+   "lon": -2.9413495,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9024959119,
+   "lat": 47.7637046,
+   "lon": -2.1287255,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9041598666,
+   "lat": 47.2803439,
+   "lon": -2.406679,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground",
+    "name": "Le Club de L’étoile"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9051715847,
+   "lat": 47.5426126,
+   "lon": -2.8887724,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9105512262,
+   "lat": 47.3115307,
+   "lon": -3.202357,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9168270269,
+   "lat": 47.2824158,
+   "lon": -2.4121251,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9241310948,
+   "lat": 47.3246469,
+   "lon": -2.4252695,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9256599972,
+   "lat": 47.2930828,
+   "lon": -2.5174044,
+   "tags": {
+    "addr:city": "Le Croisic",
+    "addr:housenumber": "12",
+    "addr:street": "Rue Waldeck Rousseau",
+    "leisure": "park",
+    "name": "Jardin Jan",
+    "website": "https://lecroisic.fr/fr/rb/384672/le-jardin-stephane-jan"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9292848101,
+   "lat": 47.4447154,
+   "lon": -2.3675087,
+   "tags": {
+    "addr:city": "Assérac",
+    "addr:street": "Chemin de la Fontaine",
+    "leisure": "park",
+    "name": "parc à biquette"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9320351102,
+   "lat": 47.645181,
+   "lon": -2.7449814,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "baby foot"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9320351103,
+   "lat": 47.6451085,
+   "lon": -2.744983,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "baby foot"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9463524311,
+   "lat": 47.7424321,
+   "lon": -3.3590215,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9468161415,
+   "lat": 47.7615351,
+   "lon": -3.3482632,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9473598157,
+   "lat": 47.7683708,
+   "lon": -3.358402,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9481040335,
+   "lat": 47.5240476,
+   "lon": -2.7740747,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeux \"square Boursia\" - Rue de la Madeleine"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9482900219,
+   "lat": 47.7663291,
+   "lon": -3.3136278,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9488819085,
+   "lat": 47.7887988,
+   "lon": -3.4081355,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9492831161,
+   "lat": 47.7613954,
+   "lon": -3.3405814,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9559964913,
+   "lat": 47.8745215,
+   "lon": -3.5442526,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux pour enfants"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9685220117,
+   "lat": 47.7117162,
+   "lon": -2.1262621,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9780996287,
+   "lat": 47.3402609,
+   "lon": -2.8805912,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9792120852,
+   "lat": 47.7246772,
+   "lon": -2.1321939,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 982776022,
+   "lat": 47.3276962,
+   "lon": -2.4530499,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9855940555,
+   "lat": 47.801757,
+   "lon": -3.2536752,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9870913953,
+   "lat": 47.7359821,
+   "lon": -3.4368316,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9890058965,
+   "lat": 47.5949015,
+   "lon": -3.0969093,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9899421123,
+   "lat": 47.9178114,
+   "lon": -3.3453496,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9922652776,
+   "lat": 47.8453212,
+   "lon": -3.3918425,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9924824773,
+   "lat": 47.5989693,
+   "lon": -2.7951167,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9938760690,
+   "lat": 47.6509623,
+   "lon": -2.7546169,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9938860346,
+   "lat": 47.638298,
+   "lon": -2.7746687,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9938932264,
+   "lat": 47.6469618,
+   "lon": -2.7774413,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9943503677,
+   "lat": 47.5851833,
+   "lon": -2.8960853,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9944629517,
+   "lat": 47.6582805,
+   "lon": -2.7302194,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9950704833,
+   "lat": 47.6435245,
+   "lon": -3.0529773,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9963445411,
+   "lat": 47.3758453,
+   "lon": -2.4917846,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9967597671,
+   "lat": 47.7882456,
+   "lon": -3.3313538,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 16241593,
+   "lat": 47.6140188,
+   "lon": -2.9270635,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 19348397,
+   "lat": 47.553004,
+   "lon": -2.5491241,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1000650552,
+   "lat": 47.8897054,
+   "lon": -2.8919708,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground",
+    "name": "Accro Kids"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1001535057,
+   "lat": 47.8114399,
+   "lon": -2.3832074,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin du Monastère"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1005401234,
+   "lat": 47.3945569,
+   "lon": -2.4707046,
+   "tags": {
+    "addr:city": "Mesquer",
+    "addr:street": "Rue de Trévigale",
+    "leisure": "park",
+    "name": "Terrain de pétanque"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1017866656,
+   "lat": 48.0684928,
+   "lon": -3.2028206,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1017866658,
+   "lat": 48.0683145,
+   "lon": -3.2029508,
+   "tags": {
+    "leisure": "park",
+    "name": "City Guém"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1019098422,
+   "lat": 47.5768856,
+   "lon": -2.6376108,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1019709909,
+   "lat": 47.6699869,
+   "lon": -2.9833058,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin du Bocéno"
+   }
+  },
+  {
+   "type": "way",
+   "id": 10213982,
+   "lat": 47.6650883,
+   "lon": -2.7702951,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc des Vallons de Kerizel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1021521775,
+   "lat": 47.3877313,
+   "lon": -2.9540207,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 10224141,
+   "lat": 47.6559148,
+   "lon": -2.751933,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1026931440,
+   "lat": 47.7646239,
+   "lon": -3.3484939,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1026931441,
+   "lat": 47.7644498,
+   "lon": -3.3486706,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1026931442,
+   "lat": 47.7640715,
+   "lon": -3.3490041,
+   "tags": {
+    "leisure": "park",
+    "name": "Nelson Mandela"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1028592788,
+   "lat": 47.7609126,
+   "lon": -3.3145753,
+   "tags": {
+    "addr:city": "Saint-Guénaël",
+    "addr:street": "Rue du Bol d'Air",
+    "leisure": "park",
+    "name": "air de jeux"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1029384818,
+   "lat": 47.7550871,
+   "lon": -3.336845,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Jules Kernec"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1030595469,
+   "lat": 47.7596581,
+   "lon": -3.3436486,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1030986731,
+   "lat": 47.8132784,
+   "lon": -2.3855788,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin des sœurs"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1032019150,
+   "lat": 47.6072471,
+   "lon": -3.0912109,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1032019151,
+   "lat": 47.6078829,
+   "lon": -3.0906794,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1032969868,
+   "lat": 47.6966478,
+   "lon": -3.349153,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1037178402,
+   "lat": 47.8235389,
+   "lon": -3.2628368,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1039508101,
+   "lat": 47.7331373,
+   "lon": -3.230763,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1039508102,
+   "lat": 47.7331107,
+   "lon": -3.2309943,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1044810071,
+   "lat": 47.7923001,
+   "lon": -3.4848731,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Menhir"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1044810073,
+   "lat": 47.7926632,
+   "lon": -3.4845108,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Menhir"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1049736143,
+   "lat": 47.7345464,
+   "lon": -3.4256993,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1054706637,
+   "lat": 47.6727061,
+   "lon": -2.764615,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1055627894,
+   "lat": 47.9331721,
+   "lon": -2.3962821,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1064022169,
+   "lat": 47.6140939,
+   "lon": -2.9271633,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1065096509,
+   "lat": 47.7438504,
+   "lon": -3.35208,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1065145161,
+   "lat": 47.7468038,
+   "lon": -3.3647223,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1065145162,
+   "lat": 47.7464858,
+   "lon": -3.3640031,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1067831525,
+   "lat": 47.631892,
+   "lon": -3.4179617,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1068010255,
+   "lat": 47.7642574,
+   "lon": -3.2885713,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1068010887,
+   "lat": 47.7488745,
+   "lon": -3.1857532,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1072815604,
+   "lat": 47.3979367,
+   "lon": -2.2995328,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1072822958,
+   "lat": 47.8873746,
+   "lon": -2.4689742,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1088152128,
+   "lat": 47.5204364,
+   "lon": -2.3051462,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1088152129,
+   "lat": 47.5206636,
+   "lon": -2.3054073,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1088808214,
+   "lat": 47.2950319,
+   "lon": -3.0847998,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1088815085,
+   "lat": 47.3154801,
+   "lon": -3.1895121,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 10892586,
+   "lat": 47.6420712,
+   "lon": -2.7583392,
+   "tags": {
+    "leisure": "park",
+    "name": "Butte de Kérino"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1091189716,
+   "lat": 47.2713184,
+   "lon": -2.4317218,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1092126164,
+   "lat": 47.7151355,
+   "lon": -3.3206256,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de Kerdurand"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1092340240,
+   "lat": 47.7328558,
+   "lon": -3.3437328,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de Pen Mané"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1092343217,
+   "lat": 47.8029367,
+   "lon": -3.2566248,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1093409678,
+   "lat": 47.5022239,
+   "lon": -2.8387737,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1096702771,
+   "lat": 47.830399,
+   "lon": -3.2446141,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Bunz"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1097306818,
+   "lat": 47.6694144,
+   "lon": -3.2204657,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 110023740,
+   "lat": 47.5974109,
+   "lon": -3.1117116,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1102805415,
+   "lat": 47.8044007,
+   "lon": -3.4379649,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1102805416,
+   "lat": 47.8042768,
+   "lon": -3.437766,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 11034670,
+   "lat": 47.6627455,
+   "lon": -2.7606975,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Palais des Arts"
+   }
+  },
+  {
+   "type": "way",
+   "id": 111089114,
+   "lat": 47.841797,
+   "lon": -2.6405011,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1123410902,
+   "lat": 47.9199656,
+   "lon": -2.8163555,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1123410903,
+   "lat": 47.9214121,
+   "lon": -2.8165321,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1124504073,
+   "lat": 47.6685616,
+   "lon": -2.7524083,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1145420399,
+   "lat": 47.7779182,
+   "lon": -3.0092846,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1147754742,
+   "lat": 47.3554358,
+   "lon": -2.3690106,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1148185431,
+   "lat": 47.9170903,
+   "lon": -3.3435949,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1148185432,
+   "lat": 47.9173179,
+   "lon": -3.3436788,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1154377368,
+   "lat": 47.550307,
+   "lon": -2.4790727,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1163957966,
+   "lat": 47.7001538,
+   "lon": -3.4535402,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1181302233,
+   "lat": 47.5460879,
+   "lon": -2.9129312,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1181302234,
+   "lat": 47.5462008,
+   "lon": -2.9133454,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1182472622,
+   "lat": 47.6840602,
+   "lon": -2.9944965,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1182472623,
+   "lat": 47.7029556,
+   "lon": -2.9560972,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1182472624,
+   "lat": 47.7222394,
+   "lon": -3.001786,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1184964534,
+   "lat": 47.9060599,
+   "lon": -2.9780593,
+   "tags": {
+    "leisure": "playground",
+    "name": "Tyrolienne"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1187217901,
+   "lat": 47.3856054,
+   "lon": -2.5096204,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeux pour enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1190705022,
+   "lat": 47.7861657,
+   "lon": -3.5531933,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1191935382,
+   "lat": 47.5399129,
+   "lon": -2.8879843,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1193573847,
+   "lat": 47.7471245,
+   "lon": -2.2515869,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1196276862,
+   "lat": 47.7689103,
+   "lon": -3.5473857,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1196906842,
+   "lat": 47.4444376,
+   "lon": -2.4507991,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1201484074,
+   "lat": 47.6146088,
+   "lon": -2.9266084,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1206117214,
+   "lat": 47.6153877,
+   "lon": -3.1613662,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 120675703,
+   "lat": 47.4082583,
+   "lon": -2.4858775,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1212802236,
+   "lat": 48.0746554,
+   "lon": -2.9728484,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc urbain du Poumont Vert"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1217422836,
+   "lat": 47.5977473,
+   "lon": -2.1015852,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1222269602,
+   "lat": 47.9655721,
+   "lon": -3.1720635,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Caudan"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1228397148,
+   "lat": 47.3777356,
+   "lon": -2.5469747,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1228661683,
+   "lat": 47.4788844,
+   "lon": -2.1745325,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1228661684,
+   "lat": 47.4787866,
+   "lon": -2.1747989,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1228661685,
+   "lat": 47.4787163,
+   "lon": -2.1747059,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1228661686,
+   "lat": 47.4787186,
+   "lon": -2.1745319,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1228661687,
+   "lat": 47.4786268,
+   "lon": -2.1743613,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1228661688,
+   "lat": 47.4786139,
+   "lon": -2.1745637,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1228661689,
+   "lat": 47.4786292,
+   "lon": -2.1747621,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1231097442,
+   "lat": 47.7947435,
+   "lon": -2.9139818,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1231097443,
+   "lat": 47.7945273,
+   "lon": -2.916033,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1235822940,
+   "lat": 47.5402712,
+   "lon": -3.1335035,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1235823611,
+   "lat": 47.5706466,
+   "lon": -3.12441,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1235825883,
+   "lat": 47.6019127,
+   "lon": -3.1129946,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1235826805,
+   "lat": 47.5338243,
+   "lon": -3.1399005,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1238677436,
+   "lat": 47.4489553,
+   "lon": -2.3187952,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1238677766,
+   "lat": 47.5793702,
+   "lon": -3.0585593,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1239042760,
+   "lat": 47.3957707,
+   "lon": -2.451243,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1239043319,
+   "lat": 47.3495817,
+   "lon": -2.5067182,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1239043395,
+   "lat": 47.3534063,
+   "lon": -2.4932004,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1240152744,
+   "lat": 47.5833911,
+   "lon": -2.6943358,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1240152939,
+   "lat": 47.6890664,
+   "lon": -2.5448994,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1240195968,
+   "lat": 47.657177,
+   "lon": -2.7608551,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1243192839,
+   "lat": 47.9615239,
+   "lon": -2.9767035,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1243192840,
+   "lat": 47.9614136,
+   "lon": -2.97664,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1245303894,
+   "lat": 47.7668071,
+   "lon": -3.371076,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 124874279,
+   "lat": 47.8615326,
+   "lon": -3.4612311,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1252599129,
+   "lat": 47.5983454,
+   "lon": -2.0996909,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 125626072,
+   "lat": 47.649201,
+   "lon": -2.7291049,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1257244152,
+   "lat": 47.4871546,
+   "lon": -3.1027619,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1260501296,
+   "lat": 47.677655,
+   "lon": -2.7670828,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 126133648,
+   "lat": 47.6179848,
+   "lon": -2.7330534,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 126133659,
+   "lat": 47.6175199,
+   "lon": -2.7335306,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1261913812,
+   "lat": 47.6702477,
+   "lon": -2.7630435,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1262506349,
+   "lat": 47.7506057,
+   "lon": -3.3398648,
+   "tags": {
+    "leisure": "park",
+    "name": "jardin"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1264743613,
+   "lat": 47.750579,
+   "lon": -3.3398695,
+   "tags": {
+    "leisure": "park",
+    "name": "jardin"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1271683000,
+   "lat": 47.8745888,
+   "lon": -2.2078043,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1275070345,
+   "lat": 47.4771587,
+   "lon": -2.4548158,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1275073801,
+   "lat": 47.4764711,
+   "lon": -2.4542858,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1275073802,
+   "lat": 47.4774344,
+   "lon": -2.4527446,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1275073803,
+   "lat": 47.4764394,
+   "lon": -2.4522329,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1275077065,
+   "lat": 47.475629,
+   "lon": -2.4547198,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1275080404,
+   "lat": 47.478008,
+   "lon": -2.4546447,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground",
+    "name": "Bâteau pirate"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1275543986,
+   "lat": 47.4770989,
+   "lon": -2.4570396,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1275968715,
+   "lat": 47.762545,
+   "lon": -3.1137099,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1276728404,
+   "lat": 47.7111752,
+   "lon": -2.1145168,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1276728414,
+   "lat": 47.7107672,
+   "lon": -2.1159857,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1279888771,
+   "lat": 47.6477005,
+   "lon": -2.8110852,
+   "tags": {
+    "addr:city": "Arradon",
+    "addr:street": "Chemin de la Forêt",
+    "leisure": "park",
+    "name": "parc arboré du Petit Molac"
+   }
+  },
+  {
+   "type": "way",
+   "id": 128139136,
+   "lat": 47.4855458,
+   "lon": -2.1756956,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du château de la Bretesche"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1285757943,
+   "lat": 47.7755497,
+   "lon": -2.5151047,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1288408625,
+   "lat": 47.6546696,
+   "lon": -3.1341252,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1289405652,
+   "lat": 47.8016877,
+   "lon": -3.2655163,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1289405653,
+   "lat": 47.8016323,
+   "lon": -3.2653748,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1289405804,
+   "lat": 47.7936858,
+   "lon": -3.1933864,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1298348072,
+   "lat": 47.4759664,
+   "lon": -3.093442,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground",
+    "name": "Clubs enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1298348074,
+   "lat": 47.4757111,
+   "lon": -3.0924892,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1300275054,
+   "lat": 47.4908762,
+   "lon": -3.1152964,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1300360441,
+   "lat": 47.4995138,
+   "lon": -3.1418932,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1300566756,
+   "lat": 47.5210382,
+   "lon": -3.1346922,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1302843016,
+   "lat": 47.6519558,
+   "lon": -2.7592763,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 130342972,
+   "lat": 47.5205646,
+   "lon": -2.3052876,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1305670323,
+   "lat": 47.6577189,
+   "lon": -2.7551163,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1306340380,
+   "lat": 47.6371937,
+   "lon": -2.9413738,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1306340384,
+   "lat": 47.638157,
+   "lon": -2.9429938,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1306340385,
+   "lat": 47.6379483,
+   "lon": -2.9425872,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1307684261,
+   "lat": 47.7529294,
+   "lon": -3.3685288,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1307684262,
+   "lat": 47.5784573,
+   "lon": -3.0582246,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1307684265,
+   "lat": 47.5333765,
+   "lon": -2.2793957,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1307684267,
+   "lat": 47.6849569,
+   "lon": -2.2177998,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1307735942,
+   "lat": 47.8106078,
+   "lon": -2.3857392,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1307735946,
+   "lat": 47.9340103,
+   "lon": -2.3889118,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1307911349,
+   "lat": 47.7602892,
+   "lon": -2.1398436,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1308959370,
+   "lat": 47.745392,
+   "lon": -2.6860014,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1309423613,
+   "lat": 47.647605,
+   "lon": -2.781046,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1309423614,
+   "lat": 47.6477672,
+   "lon": -2.7810036,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1309423615,
+   "lat": 47.6476826,
+   "lon": -2.7810365,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1309496261,
+   "lat": 47.6519975,
+   "lon": -3.0713556,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1311068320,
+   "lat": 47.5216382,
+   "lon": -2.7998154,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1311078887,
+   "lat": 47.5227456,
+   "lon": -2.7965909,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1311078888,
+   "lat": 47.5230058,
+   "lon": -2.7966124,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1311078896,
+   "lat": 47.5239881,
+   "lon": -2.7975193,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1311484346,
+   "lat": 47.8777357,
+   "lon": -2.5946952,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1312410100,
+   "lat": 47.5963991,
+   "lon": -3.1128923,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1313240627,
+   "lat": 47.5437234,
+   "lon": -2.8393478,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1315347116,
+   "lat": 48.044337,
+   "lon": -2.9839276,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1315529371,
+   "lat": 47.9589659,
+   "lon": -2.5947461,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1330855505,
+   "lat": 47.2848991,
+   "lon": -2.3882645,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1334518907,
+   "lat": 47.6124044,
+   "lon": -2.542889,
+   "tags": {
+    "access": "yes",
+    "leisure": "park",
+    "name": "Park Dudi"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1334518908,
+   "lat": 47.6121204,
+   "lon": -2.543569,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1336069333,
+   "lat": 47.3440042,
+   "lon": -3.1576362,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1337712836,
+   "lat": 47.7162412,
+   "lon": -3.3212578,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1338236284,
+   "lat": 47.578524,
+   "lon": -3.0363486,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1338236308,
+   "lat": 47.5454314,
+   "lon": -2.8895225,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1338236324,
+   "lat": 47.609201,
+   "lon": -2.6795821,
+   "tags": {
+    "leisure": "playground",
+    "website": "https://www.theix-noyalo.fr/vos-activites/parcs-et-aires-de-jeux/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1338830780,
+   "lat": 47.6752009,
+   "lon": -2.9592458,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1339509571,
+   "lat": 47.9850582,
+   "lon": -3.0625092,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1339869867,
+   "lat": 47.6886074,
+   "lon": -2.5431567,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1340176493,
+   "lat": 47.6725809,
+   "lon": -2.7741864,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1340570990,
+   "lat": 47.9965421,
+   "lon": -3.3933034,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1341843337,
+   "lat": 47.4849515,
+   "lon": -3.1232855,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1348999074,
+   "lat": 47.6980742,
+   "lon": -2.9619338,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc intergénérationnel du Motten"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1349003441,
+   "lat": 47.6876003,
+   "lon": -3.3569395,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1349073042,
+   "lat": 47.5127157,
+   "lon": -2.6227171,
+   "tags": {
+    "leisure": "park",
+    "name": "Square du Pénerf"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1349114311,
+   "lat": 47.658912,
+   "lon": -2.4480077,
+   "tags": {
+    "leisure": "park",
+    "name": "Le Pré des Garçailles"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1349258629,
+   "lat": 47.8188885,
+   "lon": -2.2818704,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1349319794,
+   "lat": 47.8601487,
+   "lon": -2.2366513,
+   "tags": {
+    "leisure": "playground",
+    "name": "Les Loupiots"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1349553318,
+   "lat": 47.6840579,
+   "lon": -2.610774,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1349588345,
+   "lat": 47.5178802,
+   "lon": -2.3793366,
+   "tags": {
+    "leisure": "park",
+    "name": "Le Jardin du Galitour"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1349588348,
+   "lat": 47.5180776,
+   "lon": -2.3789673,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1349880592,
+   "lat": 47.7567294,
+   "lon": -3.3670791,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1350885584,
+   "lat": 48.0730454,
+   "lon": -2.9702839,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1350885586,
+   "lat": 48.0743869,
+   "lon": -2.9710792,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1350885592,
+   "lat": 48.0740982,
+   "lon": -2.9722479,
+   "tags": {
+    "leisure": "playground",
+    "name": "jeux d eau"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1354933850,
+   "lat": 47.2853937,
+   "lon": -2.4274689,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1355212352,
+   "lat": 47.4755684,
+   "lon": -2.3457383,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1378374656,
+   "lat": 47.6986275,
+   "lon": -3.4498887,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1379170588,
+   "lat": 47.2968388,
+   "lon": -2.4251398,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1392723569,
+   "lat": 47.9058007,
+   "lon": -3.1343777,
+   "tags": {
+    "leisure": "park",
+    "name": "Park Parrez"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1394219106,
+   "lat": 47.8962642,
+   "lon": -3.2600767,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 139529333,
+   "lat": 47.2989721,
+   "lon": -2.3992587,
+   "tags": {
+    "access": "customers",
+    "leisure": "park",
+    "name": "Parc du Château de Careil"
+   }
+  },
+  {
+   "type": "way",
+   "id": 14023101,
+   "lat": 47.648856,
+   "lon": -2.7281925,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de Limur"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1410316365,
+   "lat": 47.676259,
+   "lon": -2.5684202,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1410841741,
+   "lat": 47.5302647,
+   "lon": -2.7692868,
+   "tags": {
+    "addr:city": "Sarzeau",
+    "addr:street": "Impasse de la Grée",
+    "leisure": "park",
+    "name": "Belvédère de la Grée"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1413257404,
+   "lat": 48.0715017,
+   "lon": -3.1859777,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1413966193,
+   "lat": 47.4362504,
+   "lon": -2.1927201,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1414231283,
+   "lat": 47.5272308,
+   "lon": -2.762383,
+   "tags": {
+    "addr:city": "Sarzeau",
+    "addr:street": "Rue Adrien Régent",
+    "leisure": "park",
+    "name": "Le bois du Haut Pâtis"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1415940084,
+   "lat": 47.7384825,
+   "lon": -2.5816954,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Aire de jeux du Guého"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1415940539,
+   "lat": 47.7358532,
+   "lon": -2.5821399,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1416146498,
+   "lat": 47.8245374,
+   "lon": -2.5085331,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1416624609,
+   "lat": 47.575265,
+   "lon": -3.0292491,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1416624611,
+   "lat": 47.5751864,
+   "lon": -3.0291733,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1417631422,
+   "lat": 47.8241527,
+   "lon": -2.5087691,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1417972157,
+   "lat": 47.7334855,
+   "lon": -3.4256119,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1417972158,
+   "lat": 47.7335745,
+   "lon": -3.4256085,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1418547199,
+   "lat": 47.872157,
+   "lon": -3.0178404,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1419660022,
+   "lat": 47.9543159,
+   "lon": -2.5423148,
+   "tags": {
+    "leisure": "playground",
+    "name": "tirolienne"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1419678842,
+   "lat": 47.8742918,
+   "lon": -3.0201507,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Delord"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1420173279,
+   "lat": 47.6779306,
+   "lon": -2.1745861,
+   "tags": {
+    "leisure": "park",
+    "name": "enclos de la mini ferme"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1420173285,
+   "lat": 47.6768814,
+   "lon": -2.1747829,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1420173286,
+   "lat": 47.6765951,
+   "lon": -2.1742085,
+   "tags": {
+    "leisure": "park",
+    "name": "zone à thème japonais"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1420384005,
+   "lat": 47.4960734,
+   "lon": -2.6825175,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeux \"Centre Nautique Penvins\" - Route de la Chapelle"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1422114646,
+   "lat": 47.282897,
+   "lon": -2.3932145,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1424962060,
+   "lat": 47.6731687,
+   "lon": -2.9820511,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1432757806,
+   "lat": 47.4403821,
+   "lon": -2.3291426,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1432757807,
+   "lat": 47.4403667,
+   "lon": -2.3294921,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1437017683,
+   "lat": 47.5541567,
+   "lon": -2.4823912,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin du Vieux-Couvent"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1441814079,
+   "lat": 47.8713674,
+   "lon": -2.4996021,
+   "tags": {
+    "leisure": "park",
+    "name": "L'univers du Poète Ferrailleur",
+    "website": "https://www.poeteferrailleur.com/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1447086978,
+   "lat": 47.9493296,
+   "lon": -2.4206836,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1448223723,
+   "lat": 47.9178136,
+   "lon": -3.3453337,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1454307216,
+   "lat": 47.8061647,
+   "lon": -3.3410786,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 145635528,
+   "lat": 47.6649479,
+   "lon": -2.4487599,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Lamennais"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1456529359,
+   "lat": 47.5015739,
+   "lon": -2.8367347,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1457926991,
+   "lat": 47.877219,
+   "lon": -3.0084709,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1463931069,
+   "lat": 47.7031025,
+   "lon": -3.3866431,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1463931081,
+   "lat": 47.7029151,
+   "lon": -3.3871654,
+   "tags": {
+    "leisure": "park",
+    "name": "La scène"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1463931082,
+   "lat": 47.7032602,
+   "lon": -3.3870334,
+   "tags": {
+    "leisure": "park",
+    "name": "La prairie"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1463931083,
+   "lat": 47.7027456,
+   "lon": -3.3865005,
+   "tags": {
+    "leisure": "park",
+    "name": "Les agrès"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1463931103,
+   "lat": 47.703751,
+   "lon": -3.3851411,
+   "tags": {
+    "leisure": "park",
+    "name": "Esplanade des Algues"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1469396693,
+   "lat": 47.6936501,
+   "lon": -2.7373016,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1473386779,
+   "lat": 47.7557958,
+   "lon": -2.7874907,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1473386780,
+   "lat": 47.7558031,
+   "lon": -2.7873195,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1474485187,
+   "lat": 47.7726987,
+   "lon": -3.3628236,
+   "tags": {
+    "addr:city": "Caudan",
+    "addr:street": "Route des Sternes",
+    "leisure": "park",
+    "name": "Parc du Château du Diable",
+    "website": "https://www.morbihan.fr/nos-actions/environnement-le-departement-un-acteur-engage/le-patrimoine-naturel-morbihannais"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1476916215,
+   "lat": 47.544443,
+   "lon": -2.9096279,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 148094216,
+   "lat": 47.7661464,
+   "lon": -3.5504513,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 148173664,
+   "lat": 47.8259906,
+   "lon": -3.2499754,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 148175579,
+   "lat": 47.8086112,
+   "lon": -3.278952,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1484317090,
+   "lat": 47.8281877,
+   "lon": -3.1586264,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de Pont-Screign"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1490160723,
+   "lat": 47.9217457,
+   "lon": -2.3959406,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1490160726,
+   "lat": 47.9218315,
+   "lon": -2.3958093,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1490160760,
+   "lat": 47.8632721,
+   "lon": -2.4460046,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1490965318,
+   "lat": 47.8266459,
+   "lon": -2.5034389,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1495229935,
+   "lat": 47.3397568,
+   "lon": -2.4270621,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1495798898,
+   "lat": 47.641452,
+   "lon": -3.0466268,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1495798899,
+   "lat": 47.6413967,
+   "lon": -3.0470016,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1495798900,
+   "lat": 47.6417437,
+   "lon": -3.0478768,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1495798909,
+   "lat": 47.6421113,
+   "lon": -3.0484957,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1495798910,
+   "lat": 47.641531,
+   "lon": -3.0476969,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1495887184,
+   "lat": 47.5050476,
+   "lon": -2.6826114,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 149743336,
+   "lat": 47.4407352,
+   "lon": -2.3282737,
+   "tags": {
+    "leisure": "park",
+    "name": "Le Pré Grasseur - Aire naturelle de loisirs"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1499165664,
+   "lat": 47.6145832,
+   "lon": -2.9886973,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1499613521,
+   "lat": 47.9499666,
+   "lon": -2.4202894,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1499613539,
+   "lat": 47.7831424,
+   "lon": -2.5919877,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1499613543,
+   "lat": 47.7835402,
+   "lon": -2.5927763,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1509733913,
+   "lat": 47.6384027,
+   "lon": -2.7552446,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1509733914,
+   "lat": 47.6385602,
+   "lon": -2.7555584,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1509733915,
+   "lat": 47.6386294,
+   "lon": -2.755684,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1529606298,
+   "lat": 47.7669509,
+   "lon": -3.5526785,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1530924728,
+   "lat": 47.4955585,
+   "lon": -2.7993996,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 153524497,
+   "lat": 47.7288334,
+   "lon": -3.3442156,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1539385073,
+   "lat": 47.3864246,
+   "lon": -2.5062733,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeux pour enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1555349412,
+   "lat": 47.49765,
+   "lon": -3.1204737,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1561810361,
+   "lat": 47.2877416,
+   "lon": -2.3931236,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Sacha Guitry"
+   }
+  },
+  {
+   "type": "way",
+   "id": 156699868,
+   "lat": 47.6397799,
+   "lon": -2.7779337,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1567405000,
+   "lat": 47.485915,
+   "lon": -2.3370735,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1567903815,
+   "lat": 47.9595281,
+   "lon": -2.5491378,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1567903816,
+   "lat": 47.961462,
+   "lon": -2.5445925,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1582836918,
+   "lat": 47.9332831,
+   "lon": -2.3964084,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1582836919,
+   "lat": 47.9331674,
+   "lon": -2.396071,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1582836920,
+   "lat": 47.9331,
+   "lon": -2.3961277,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 158745146,
+   "lat": 47.8986525,
+   "lon": -3.5354908,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1589935868,
+   "lat": 47.8619947,
+   "lon": -2.8864842,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1589936810,
+   "lat": 47.9584868,
+   "lon": -2.980224,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1589936811,
+   "lat": 47.9587492,
+   "lon": -2.9801721,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1589936812,
+   "lat": 47.9586432,
+   "lon": -2.9801349,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1589936813,
+   "lat": 47.9585081,
+   "lon": -2.9800659,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1593109836,
+   "lat": 47.873771,
+   "lon": -3.5650367,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1593250207,
+   "lat": 47.9480198,
+   "lon": -2.407183,
+   "tags": {
+    "leisure": "park",
+    "name": "terrain etudiés"
+   }
+  },
+  {
+   "type": "way",
+   "id": 160522885,
+   "lat": 47.8728249,
+   "lon": -3.5518824,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 161889653,
+   "lat": 47.7605219,
+   "lon": -3.3370136,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 161895318,
+   "lat": 47.7608691,
+   "lon": -3.3344611,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Plessis"
+   }
+  },
+  {
+   "type": "way",
+   "id": 161947243,
+   "lat": 47.7043717,
+   "lon": -3.4297152,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 162029611,
+   "lat": 47.6377797,
+   "lon": -2.1616319,
+   "tags": {
+    "leisure": "park",
+    "name": "Square"
+   }
+  },
+  {
+   "type": "way",
+   "id": 162035842,
+   "lat": 47.6376961,
+   "lon": -2.1532037,
+   "tags": {
+    "leisure": "park",
+    "name": "Coueslé"
+   }
+  },
+  {
+   "type": "way",
+   "id": 163268997,
+   "lat": 47.6386954,
+   "lon": -2.7722612,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 168868449,
+   "lat": 47.8062776,
+   "lon": -3.2689365,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 168868450,
+   "lat": 47.8054544,
+   "lon": -3.2674041,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Botanique de Kerbihan"
+   }
+  },
+  {
+   "type": "way",
+   "id": 169473395,
+   "lat": 47.7352084,
+   "lon": -3.3789591,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 170105773,
+   "lat": 47.2830677,
+   "lon": -2.3936333,
+   "tags": {
+    "leisure": "park",
+    "name": "Le bois des Aulnes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 170223415,
+   "lat": 47.6475652,
+   "lon": -2.7790792,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 170714996,
+   "lat": 47.795053,
+   "lon": -3.4895533,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 170714997,
+   "lat": 47.7950924,
+   "lon": -3.4902719,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 173783191,
+   "lat": 47.7443458,
+   "lon": -3.3616247,
+   "tags": {
+    "leisure": "park",
+    "name": "Mail République"
+   }
+  },
+  {
+   "type": "way",
+   "id": 173819263,
+   "lat": 47.6939582,
+   "lon": -2.7432909,
+   "tags": {
+    "leisure": "park",
+    "name": "Mail vert"
+   }
+  },
+  {
+   "type": "way",
+   "id": 173819268,
+   "lat": 47.6928098,
+   "lon": -2.735155,
+   "tags": {
+    "leisure": "playground",
+    "name": "Parc d'Altenwalde"
+   }
+  },
+  {
+   "type": "way",
+   "id": 175478567,
+   "lat": 47.2756282,
+   "lon": -2.4264273,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Jean Prie"
+   }
+  },
+  {
+   "type": "way",
+   "id": 175622401,
+   "lat": 47.2737788,
+   "lon": -2.4271269,
+   "tags": {
+    "leisure": "park",
+    "name": "Petit bois du Pouliguen"
+   }
+  },
+  {
+   "type": "way",
+   "id": 179085866,
+   "lat": 47.6776127,
+   "lon": -3.0007288,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Square Annie Fratellini"
+   }
+  },
+  {
+   "type": "way",
+   "id": 179543978,
+   "lat": 47.5558638,
+   "lon": -2.4824388,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 181054538,
+   "lat": 47.6322042,
+   "lon": -2.8148409,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeux Brèche 4"
+   }
+  },
+  {
+   "type": "way",
+   "id": 181055034,
+   "lat": 47.6333954,
+   "lon": -2.8219443,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 181330007,
+   "lat": 47.9553112,
+   "lon": -2.546667,
+   "tags": {
+    "leisure": "park",
+    "name": "Le Mail"
+   }
+  },
+  {
+   "type": "way",
+   "id": 181988122,
+   "lat": 47.7462061,
+   "lon": -3.3577863,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Rio"
+   }
+  },
+  {
+   "type": "way",
+   "id": 183968039,
+   "lat": 47.6484468,
+   "lon": -2.7789878,
+   "tags": {
+    "leisure": "park",
+    "name": "Vallons de Kercado"
+   }
+  },
+  {
+   "type": "way",
+   "id": 184016534,
+   "lat": 47.6296824,
+   "lon": -2.7795268,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 184022014,
+   "lat": 47.6387079,
+   "lon": -2.7558611,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 185745269,
+   "lat": 47.8844139,
+   "lon": -3.5485832,
+   "tags": {
+    "leisure": "playground",
+    "name": "Espace Jeux"
+   }
+  },
+  {
+   "type": "way",
+   "id": 185755992,
+   "lat": 47.8748333,
+   "lon": -3.5575727,
+   "tags": {
+    "leisure": "playground",
+    "name": "Espace de Jeux"
+   }
+  },
+  {
+   "type": "way",
+   "id": 187425304,
+   "lat": 47.6371407,
+   "lon": -2.7623548,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 188619059,
+   "lat": 47.5577216,
+   "lon": -2.4840111,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardins Saint-Pol"
+   }
+  },
+  {
+   "type": "way",
+   "id": 190514314,
+   "lat": 47.7783674,
+   "lon": -2.6874771,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 190781785,
+   "lat": 47.7350031,
+   "lon": -3.4989849,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 191094875,
+   "lat": 47.6568695,
+   "lon": -2.7609428,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin de Limur"
+   }
+  },
+  {
+   "type": "way",
+   "id": 191805818,
+   "lat": 47.5904077,
+   "lon": -2.4554904,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin Françoise d'Amboise"
+   }
+  },
+  {
+   "type": "way",
+   "id": 191900874,
+   "lat": 47.7367769,
+   "lon": -3.4036798,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 193918534,
+   "lat": 47.8062511,
+   "lon": -3.2686598,
+   "tags": {
+    "leisure": "park",
+    "name": "Volière"
+   }
+  },
+  {
+   "type": "way",
+   "id": 194896745,
+   "lat": 47.7029955,
+   "lon": -2.6533684,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 195367767,
+   "lat": 47.6644053,
+   "lon": -2.755027,
+   "tags": {
+    "leisure": "park",
+    "name": "Square des anciens combattants d'Indochine"
+   }
+  },
+  {
+   "type": "way",
+   "id": 197239045,
+   "lat": 47.6647361,
+   "lon": -2.9845366,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 198603278,
+   "lat": 47.6659451,
+   "lon": -2.9890091,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 199679707,
+   "lat": 48.0609816,
+   "lon": -2.9752341,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 199679713,
+   "lat": 48.0618745,
+   "lon": -2.9770391,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 200988032,
+   "lat": 47.6625301,
+   "lon": -2.7651038,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 204895428,
+   "lat": 47.7881292,
+   "lon": -3.5888346,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 204895429,
+   "lat": 47.7890219,
+   "lon": -3.5884167,
+   "tags": {
+    "leisure": "park",
+    "name": "La Roseraie"
+   }
+  },
+  {
+   "type": "way",
+   "id": 208570624,
+   "lat": 47.6866079,
+   "lon": -2.9915183,
+   "tags": {
+    "leisure": "park",
+    "name": "Champ-des-Martyrs"
+   }
+  },
+  {
+   "type": "way",
+   "id": 209325633,
+   "lat": 47.7861169,
+   "lon": -3.4061927,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 209381864,
+   "lat": 47.8037257,
+   "lon": -3.438137,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 209665255,
+   "lat": 47.6668164,
+   "lon": -2.9795619,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Square CastelBar"
+   }
+  },
+  {
+   "type": "way",
+   "id": 213160709,
+   "lat": 47.6592131,
+   "lon": -2.7352017,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 213905409,
+   "lat": 47.6569602,
+   "lon": -2.7406814,
+   "tags": {
+    "leisure": "playground",
+    "name": "Lutins de Beaupré"
+   }
+  },
+  {
+   "type": "way",
+   "id": 217179827,
+   "lat": 47.6731403,
+   "lon": -2.7653063,
+   "tags": {
+    "leisure": "park",
+    "name": "Esplanade des droits de l'homme"
+   }
+  },
+  {
+   "type": "way",
+   "id": 219524584,
+   "lat": 47.7477348,
+   "lon": -3.3852164,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Chevassu"
+   }
+  },
+  {
+   "type": "way",
+   "id": 222894716,
+   "lat": 47.5181959,
+   "lon": -2.5828147,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 222983166,
+   "lat": 47.7486859,
+   "lon": -3.3668702,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin Mail du Faouëdic"
+   }
+  },
+  {
+   "type": "way",
+   "id": 224826461,
+   "lat": 47.2802752,
+   "lon": -2.4845025,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 228706044,
+   "lat": 47.5710321,
+   "lon": -3.0751266,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 228794008,
+   "lat": 47.3443761,
+   "lon": -3.1563323,
+   "tags": {
+    "leisure": "park",
+    "name": "Bois du Génie"
+   }
+  },
+  {
+   "type": "way",
+   "id": 230742875,
+   "lat": 47.5716156,
+   "lon": -3.0806815,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 231190298,
+   "lat": 47.579551,
+   "lon": -3.0772068,
+   "tags": {
+    "leisure": "park",
+    "name": "Le Jardin de Césarine"
+   }
+  },
+  {
+   "type": "way",
+   "id": 233754855,
+   "lat": 47.667211,
+   "lon": -2.5650072,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 233991398,
+   "lat": 47.6726034,
+   "lon": -2.5715426,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 234862564,
+   "lat": 47.7575236,
+   "lon": -3.3956926,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 24154658,
+   "lat": 47.7659408,
+   "lon": -3.3704028,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Bois du Château"
+   }
+  },
+  {
+   "type": "way",
+   "id": 24168244,
+   "lat": 47.7582896,
+   "lon": -3.3834003,
+   "tags": {
+    "leisure": "park",
+    "name": "Square du Manio"
+   }
+  },
+  {
+   "type": "way",
+   "id": 24215077,
+   "lat": 47.7433896,
+   "lon": -3.3873428,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Youri Gagarine"
+   }
+  },
+  {
+   "type": "way",
+   "id": 242375617,
+   "lat": 47.4900794,
+   "lon": -3.1294042,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 24367842,
+   "lat": 47.7466278,
+   "lon": -3.3638775,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Jules Ferry"
+   }
+  },
+  {
+   "type": "way",
+   "id": 246652793,
+   "lat": 47.7029187,
+   "lon": -2.6527895,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 25799596,
+   "lat": 47.299126,
+   "lon": -2.517223,
+   "tags": {
+    "leisure": "park",
+    "name": "Esplanade du Sous-Lieutenant Marcel Thoby"
+   }
+  },
+  {
+   "type": "way",
+   "id": 258457925,
+   "lat": 47.6054328,
+   "lon": -2.7405158,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 260737737,
+   "lat": 47.6288896,
+   "lon": -2.6499834,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin de Thones"
+   }
+  },
+  {
+   "type": "way",
+   "id": 264624700,
+   "lat": 47.4898505,
+   "lon": -2.7920568,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Aire de jeux Saint Jacques - Rue des Plaisanciers"
+   }
+  },
+  {
+   "type": "way",
+   "id": 266176364,
+   "lat": 47.7687627,
+   "lon": -3.3794195,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Roger de Vitton"
+   }
+  },
+  {
+   "type": "way",
+   "id": 266176365,
+   "lat": 47.7691294,
+   "lon": -3.3826018,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Rue Jean Gosset"
+   }
+  },
+  {
+   "type": "way",
+   "id": 266188522,
+   "lat": 47.773083,
+   "lon": -3.3985676,
+   "tags": {
+    "leisure": "park",
+    "name": "Domaine d'Orient",
+    "website": "www.domainedorient.com"
+   }
+  },
+  {
+   "type": "way",
+   "id": 266200678,
+   "lat": 47.7611818,
+   "lon": -3.3857624,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Place de La Liberté"
+   }
+  },
+  {
+   "type": "way",
+   "id": 266200682,
+   "lat": 47.7719939,
+   "lon": -3.39192,
+   "tags": {
+    "leisure": "park",
+    "name": "Manoir du Pouillot",
+    "website": "https://patrimoine.lorient.bzh/histoire/keryado-son-histoire/enclaves-lorientaises/manoir-du-pouillot/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 275655028,
+   "lat": 47.4396064,
+   "lon": -2.3282828,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 278497105,
+   "lat": 47.8779336,
+   "lon": -3.5201126,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de Bois Joly"
+   }
+  },
+  {
+   "type": "way",
+   "id": 28169451,
+   "lat": 47.8678612,
+   "lon": -3.5459927,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin Public du Bel-Air"
+   }
+  },
+  {
+   "type": "way",
+   "id": 282044773,
+   "lat": 47.6906963,
+   "lon": -2.7351569,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 282044774,
+   "lat": 47.6899216,
+   "lon": -2.7374739,
+   "tags": {
+    "leisure": "playground",
+    "name": "Square place de l'église"
+   }
+  },
+  {
+   "type": "way",
+   "id": 282044775,
+   "lat": 47.6904435,
+   "lon": -2.7378476,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin du presbytère"
+   }
+  },
+  {
+   "type": "way",
+   "id": 282044777,
+   "lat": 47.6843257,
+   "lon": -2.7444011,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 28250486,
+   "lat": 47.8746547,
+   "lon": -3.5429673,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin Public les Gorrrets"
+   }
+  },
+  {
+   "type": "way",
+   "id": 283925772,
+   "lat": 47.7783897,
+   "lon": -3.009585,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Guigner Le Hénanff"
+   }
+  },
+  {
+   "type": "way",
+   "id": 287359279,
+   "lat": 47.7144102,
+   "lon": -2.7674669,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 291800226,
+   "lat": 47.3297646,
+   "lon": -2.5012393,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 292626686,
+   "lat": 47.3279197,
+   "lon": -2.4532964,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Tenny"
+   }
+  },
+  {
+   "type": "way",
+   "id": 295495376,
+   "lat": 48.0111916,
+   "lon": -2.4715742,
+   "tags": {
+    "leisure": "park",
+    "name": "Site des Trois Fontaines"
+   }
+  },
+  {
+   "type": "way",
+   "id": 296767872,
+   "lat": 47.6635842,
+   "lon": -2.9832608,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Jean Royère"
+   }
+  },
+  {
+   "type": "way",
+   "id": 297877004,
+   "lat": 47.6686657,
+   "lon": -3.0009268,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Utting"
+   }
+  },
+  {
+   "type": "way",
+   "id": 298516122,
+   "lat": 47.621583,
+   "lon": -2.7301196,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 298516123,
+   "lat": 47.6213822,
+   "lon": -2.7302656,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 299972712,
+   "lat": 47.5316016,
+   "lon": -2.5440566,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 30286843,
+   "lat": 47.8075829,
+   "lon": -2.3793448,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 30286864,
+   "lat": 47.8120749,
+   "lon": -2.3824263,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 306170491,
+   "lat": 47.6976644,
+   "lon": -3.2494312,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Person"
+   }
+  },
+  {
+   "type": "way",
+   "id": 312785166,
+   "lat": 47.6954137,
+   "lon": -3.2498394,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin des Dunes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 318701420,
+   "lat": 47.735004,
+   "lon": -3.4283472,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 320045043,
+   "lat": 47.4931533,
+   "lon": -2.8312427,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 320048638,
+   "lat": 47.5016648,
+   "lon": -2.8366723,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 320048639,
+   "lat": 47.5128318,
+   "lon": -2.8460635,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 325536282,
+   "lat": 47.7070653,
+   "lon": -3.3906672,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 327044941,
+   "lat": 47.7339376,
+   "lon": -3.4335482,
+   "tags": {
+    "leisure": "park",
+    "name": "Esplanade Yannick Perron"
+   }
+  },
+  {
+   "type": "way",
+   "id": 330638647,
+   "lat": 47.6598185,
+   "lon": -2.7219991,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 330638649,
+   "lat": 47.6596492,
+   "lon": -2.7221614,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de Bohalgo"
+   }
+  },
+  {
+   "type": "way",
+   "id": 334868242,
+   "lat": 47.7079167,
+   "lon": -3.3599492,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Aire de Jeux d'Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 335342039,
+   "lat": 47.6623229,
+   "lon": -2.7428557,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 33827494,
+   "lat": 47.286825,
+   "lon": -2.5163943,
+   "tags": {
+    "leisure": "park",
+    "name": "Penn-Avel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 340715126,
+   "lat": 47.5934269,
+   "lon": -2.9047585,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 346377299,
+   "lat": 47.6399023,
+   "lon": -2.7722579,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 348522407,
+   "lat": 47.652678,
+   "lon": -2.7276836,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 348522409,
+   "lat": 47.6527932,
+   "lon": -2.7284841,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 353434382,
+   "lat": 47.6589027,
+   "lon": -2.449658,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 353434386,
+   "lat": 47.6589801,
+   "lon": -2.4479176,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 35411116,
+   "lat": 47.5672459,
+   "lon": -2.5053576,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 355524973,
+   "lat": 47.6929666,
+   "lon": -2.7457961,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 358776084,
+   "lat": 47.5188694,
+   "lon": -2.6053308,
+   "tags": {
+    "leisure": "park",
+    "name": "Place du Four à Pain"
+   }
+  },
+  {
+   "type": "way",
+   "id": 358857607,
+   "lat": 47.2976702,
+   "lon": -2.5347167,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 361288096,
+   "lat": 47.6469275,
+   "lon": -2.7654214,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 361288097,
+   "lat": 47.6468705,
+   "lon": -2.7655587,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin du Manoir de Trussac"
+   }
+  },
+  {
+   "type": "way",
+   "id": 361921061,
+   "lat": 47.8388123,
+   "lon": -2.6411749,
+   "tags": {
+    "leisure": "park",
+    "name": "Place du Caporal Emile Boetard"
+   }
+  },
+  {
+   "type": "way",
+   "id": 367193090,
+   "lat": 47.7667433,
+   "lon": -2.1337509,
+   "tags": {
+    "leisure": "park",
+    "name": "Stade Aillet"
+   }
+  },
+  {
+   "type": "way",
+   "id": 368945272,
+   "lat": 47.9523277,
+   "lon": -2.5506726,
+   "tags": {
+    "leisure": "park",
+    "name": "Square de Tard"
+   }
+  },
+  {
+   "type": "way",
+   "id": 369279728,
+   "lat": 47.9646474,
+   "lon": -2.5538002,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 37672745,
+   "lat": 47.7874847,
+   "lon": -3.4068843,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de Kerzec"
+   }
+  },
+  {
+   "type": "way",
+   "id": 37935164,
+   "lat": 47.8738218,
+   "lon": -3.5519578,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Marcel Callipe"
+   }
+  },
+  {
+   "type": "way",
+   "id": 387398096,
+   "lat": 47.6504649,
+   "lon": -2.7711512,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 387419720,
+   "lat": 47.6498785,
+   "lon": -2.7746808,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 387419723,
+   "lat": 47.6498323,
+   "lon": -2.7748416,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 387419739,
+   "lat": 47.6484313,
+   "lon": -2.7756107,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 387419741,
+   "lat": 47.6477778,
+   "lon": -2.777029,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 390058628,
+   "lat": 48.082009,
+   "lon": -2.992682,
+   "tags": {
+    "leisure": "park",
+    "name": "Fontaine Saint-Mériadec"
+   }
+  },
+  {
+   "type": "way",
+   "id": 39824077,
+   "lat": 47.7896432,
+   "lon": -3.4240433,
+   "tags": {
+    "leisure": "park",
+    "name": "Place Anatole Le Braz"
+   }
+  },
+  {
+   "type": "way",
+   "id": 401643158,
+   "lat": 47.5470961,
+   "lon": -2.8940113,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin de Lahinch"
+   }
+  },
+  {
+   "type": "way",
+   "id": 401643173,
+   "lat": 47.546235,
+   "lon": -2.9129781,
+   "tags": {
+    "leisure": "park",
+    "name": "Square de l'Océan"
+   }
+  },
+  {
+   "type": "way",
+   "id": 407192683,
+   "lat": 48.0627504,
+   "lon": -2.9703901,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 411488042,
+   "lat": 47.7594979,
+   "lon": -2.3732623,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 427251271,
+   "lat": 47.6005834,
+   "lon": -2.1123255,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux de Pétanque"
+   }
+  },
+  {
+   "type": "way",
+   "id": 429076439,
+   "lat": 47.4710632,
+   "lon": -2.4666292,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 429102615,
+   "lat": 47.4724382,
+   "lon": -2.4643309,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 438978431,
+   "lat": 47.6435225,
+   "lon": -2.7739818,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 439013137,
+   "lat": 47.3438629,
+   "lon": -2.5021327,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 440267548,
+   "lat": 47.3324122,
+   "lon": -2.4997567,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground",
+    "name": "L'Île aux Pirates"
+   }
+  },
+  {
+   "type": "way",
+   "id": 44141339,
+   "lat": 47.8042323,
+   "lon": -3.437288,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Lain"
+   }
+  },
+  {
+   "type": "way",
+   "id": 448282315,
+   "lat": 47.7333076,
+   "lon": -3.4413009,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 464692195,
+   "lat": 47.3346,
+   "lon": -2.4353517,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardins du Léchet"
+   }
+  },
+  {
+   "type": "way",
+   "id": 464696063,
+   "lat": 47.3247763,
+   "lon": -2.4256792,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin d'idées de Versailles"
+   }
+  },
+  {
+   "type": "way",
+   "id": 464727816,
+   "lat": 47.3366651,
+   "lon": -2.4298049,
+   "tags": {
+    "leisure": "park",
+    "name": "Mimosas"
+   }
+  },
+  {
+   "type": "way",
+   "id": 466091733,
+   "lat": 47.3228955,
+   "lon": -2.4177522,
+   "tags": {
+    "leisure": "park",
+    "name": "Le Verger"
+   }
+  },
+  {
+   "type": "way",
+   "id": 466124360,
+   "lat": 47.3290564,
+   "lon": -2.4281313,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de la Tour Sainte-Anne"
+   }
+  },
+  {
+   "type": "way",
+   "id": 466931423,
+   "lat": 47.3282119,
+   "lon": -2.4172986,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Lamartine"
+   }
+  },
+  {
+   "type": "way",
+   "id": 467997136,
+   "lat": 47.3835453,
+   "lon": -2.4305487,
+   "tags": {
+    "leisure": "park",
+    "name": "Pont Clin"
+   }
+  },
+  {
+   "type": "way",
+   "id": 468442458,
+   "lat": 47.2757706,
+   "lon": -2.4818072,
+   "tags": {
+    "leisure": "park",
+    "name": "Le Petit Bois"
+   }
+  },
+  {
+   "type": "way",
+   "id": 478276676,
+   "lat": 47.3344324,
+   "lon": -2.4350717,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 4868171,
+   "lat": 47.651994,
+   "lon": -2.7574521,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 488677324,
+   "lat": 47.6182046,
+   "lon": -2.9187581,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Aire de Jeux"
+   }
+  },
+  {
+   "type": "way",
+   "id": 49023529,
+   "lat": 47.7680361,
+   "lon": -3.5250234,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 492089324,
+   "lat": 47.6568896,
+   "lon": -2.7728107,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 492226503,
+   "lat": 47.5651424,
+   "lon": -2.5016517,
+   "tags": {
+    "leisure": "park",
+    "name": "Zone de Jeux"
+   }
+  },
+  {
+   "type": "way",
+   "id": 493471222,
+   "lat": 47.5642117,
+   "lon": -2.4998999,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc municipal"
+   }
+  },
+  {
+   "type": "way",
+   "id": 493484094,
+   "lat": 47.5648437,
+   "lon": -2.50159,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeu du lotissement de la Croix"
+   }
+  },
+  {
+   "type": "way",
+   "id": 497704664,
+   "lat": 47.6914803,
+   "lon": -2.8020198,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 497704666,
+   "lat": 47.6954607,
+   "lon": -2.8066236,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 497704676,
+   "lat": 47.6957407,
+   "lon": -2.8075651,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de l'Hermine"
+   }
+  },
+  {
+   "type": "way",
+   "id": 498077882,
+   "lat": 47.5877397,
+   "lon": -2.6184375,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 504041498,
+   "lat": 47.8678779,
+   "lon": -3.54558,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 509869804,
+   "lat": 47.4972056,
+   "lon": -3.1210271,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 509872730,
+   "lat": 47.4817378,
+   "lon": -3.1190907,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 512312423,
+   "lat": 47.8651504,
+   "lon": -2.4213564,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 512358486,
+   "lat": 47.6578961,
+   "lon": -2.7825612,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 513573446,
+   "lat": 47.6579392,
+   "lon": -2.7864839,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 517208410,
+   "lat": 47.634112,
+   "lon": -2.7809731,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 51954531,
+   "lat": 47.5552,
+   "lon": -2.4815691,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin Guynemer"
+   }
+  },
+  {
+   "type": "way",
+   "id": 523841785,
+   "lat": 47.6915658,
+   "lon": -2.3542982,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 530765529,
+   "lat": 47.7124123,
+   "lon": -2.2185664,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin du Noisetier"
+   }
+  },
+  {
+   "type": "way",
+   "id": 530981925,
+   "lat": 47.7140328,
+   "lon": -2.2203441,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Pommier"
+   }
+  },
+  {
+   "type": "way",
+   "id": 534935414,
+   "lat": 47.9376584,
+   "lon": -2.4866943,
+   "tags": {
+    "leisure": "park",
+    "name": "L'Enclos de la Pyramide"
+   }
+  },
+  {
+   "type": "way",
+   "id": 536760259,
+   "lat": 47.6226346,
+   "lon": -2.1086881,
+   "tags": {
+    "access": "permissive",
+    "leisure": "park",
+    "name": "La Baignade"
+   }
+  },
+  {
+   "type": "way",
+   "id": 5368752,
+   "lat": 47.6558854,
+   "lon": -2.7537638,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de la Garenne"
+   }
+  },
+  {
+   "type": "way",
+   "id": 548571578,
+   "lat": 47.7588865,
+   "lon": -3.3930644,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 548571596,
+   "lat": 47.7568303,
+   "lon": -3.3973898,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 548571598,
+   "lat": 47.7568772,
+   "lon": -3.3975066,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 551474771,
+   "lat": 47.8078703,
+   "lon": -3.2815818,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 552001424,
+   "lat": 47.7472355,
+   "lon": -3.3798965,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 553083331,
+   "lat": 47.7521224,
+   "lon": -3.3684636,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 561001686,
+   "lat": 47.7576392,
+   "lon": -3.3571983,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 561199184,
+   "lat": 47.7727565,
+   "lon": -3.5442602,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 561884220,
+   "lat": 47.7610717,
+   "lon": -3.3907406,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 562499173,
+   "lat": 47.7583865,
+   "lon": -3.3835103,
+   "tags": {
+    "leisure": "playground",
+    "name": "Le Petit Parc"
+   }
+  },
+  {
+   "type": "way",
+   "id": 568330222,
+   "lat": 47.6224526,
+   "lon": -2.1314638,
+   "tags": {
+    "access": "customers",
+    "leisure": "park",
+    "name": "Parc de la Bousselaie"
+   }
+  },
+  {
+   "type": "way",
+   "id": 569040519,
+   "lat": 47.7067979,
+   "lon": -3.3509437,
+   "tags": {
+    "leisure": "park",
+    "name": "Place du 14 Juillet"
+   }
+  },
+  {
+   "type": "way",
+   "id": 569257241,
+   "lat": 47.7065341,
+   "lon": -3.3560782,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin de la Muse"
+   }
+  },
+  {
+   "type": "way",
+   "id": 584691237,
+   "lat": 47.2736909,
+   "lon": -2.4371401,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 586716065,
+   "lat": 47.3328881,
+   "lon": -2.3903273,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 586716068,
+   "lat": 47.3293736,
+   "lon": -2.3940043,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 587532829,
+   "lat": 47.3321316,
+   "lon": -2.3935514,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 59381656,
+   "lat": 47.7698879,
+   "lon": -3.2830573,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Château de Locguénolé"
+   }
+  },
+  {
+   "type": "way",
+   "id": 598415409,
+   "lat": 48.0674298,
+   "lon": -3.2081414,
+   "tags": {
+    "leisure": "park",
+    "name": "Le Grand Rempart"
+   }
+  },
+  {
+   "type": "way",
+   "id": 598415410,
+   "lat": 48.0667622,
+   "lon": -3.209411,
+   "tags": {
+    "leisure": "park",
+    "name": "Entrée du Château"
+   }
+  },
+  {
+   "type": "way",
+   "id": 598415411,
+   "lat": 48.0665869,
+   "lon": -3.2087902,
+   "tags": {
+    "leisure": "park",
+    "name": "Mur du chateau: Les douves"
+   }
+  },
+  {
+   "type": "way",
+   "id": 609197404,
+   "lat": 47.8647155,
+   "lon": -2.5263175,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 609480567,
+   "lat": 47.7339806,
+   "lon": -2.5916349,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "website": "http://www.mairie-elven.fr/module-Contenus-viewpub-tid-2-pid-166.html"
+   }
+  },
+  {
+   "type": "way",
+   "id": 614123937,
+   "lat": 47.2939602,
+   "lon": -3.0821813,
+   "tags": {
+    "leisure": "park",
+    "name": "Place des Tilleuls"
+   }
+  },
+  {
+   "type": "way",
+   "id": 618071540,
+   "lat": 47.8652842,
+   "lon": -2.5225391,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 623916809,
+   "lat": 47.3820168,
+   "lon": -2.5131312,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground",
+    "name": "Piriac Aventure",
+    "website": "https://piriac-aventure.com/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 624520008,
+   "lat": 47.6335393,
+   "lon": -2.1691035,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 625281115,
+   "lat": 47.7664094,
+   "lon": -2.1337925,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 625816857,
+   "lat": 47.6623895,
+   "lon": -2.4510031,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 625816863,
+   "lat": 47.6615573,
+   "lon": -2.4532343,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de la Tour Belmond"
+   }
+  },
+  {
+   "type": "way",
+   "id": 633754275,
+   "lat": 47.7580962,
+   "lon": -3.3455492,
+   "tags": {
+    "leisure": "park",
+    "name": "Le Parc du chemin de fer"
+   }
+  },
+  {
+   "type": "way",
+   "id": 636264126,
+   "lat": 47.6388094,
+   "lon": -2.1530875,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 636264127,
+   "lat": 47.6389167,
+   "lon": -2.1529945,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 636264128,
+   "lat": 47.6390721,
+   "lon": -2.1536047,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 640525656,
+   "lat": 47.6367202,
+   "lon": -2.1676866,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 640525658,
+   "lat": 47.6370584,
+   "lon": -2.1678294,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 641686476,
+   "lat": 47.8526306,
+   "lon": -3.3841389,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 642868852,
+   "lat": 47.6378103,
+   "lon": -2.1617927,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 642868853,
+   "lat": 47.6378498,
+   "lon": -2.1619365,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 642868855,
+   "lat": 47.6379594,
+   "lon": -2.1618906,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 650624751,
+   "lat": 47.2906959,
+   "lon": -2.3845292,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc paysager de la Torre"
+   }
+  },
+  {
+   "type": "way",
+   "id": 650701405,
+   "lat": 47.2785847,
+   "lon": -2.4190249,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin Benoit"
+   }
+  },
+  {
+   "type": "way",
+   "id": 658248920,
+   "lat": 47.7123806,
+   "lon": -3.3076428,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 66467196,
+   "lat": 47.481803,
+   "lon": -3.1196177,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin de Brétinio"
+   }
+  },
+  {
+   "type": "way",
+   "id": 666543422,
+   "lat": 47.7894545,
+   "lon": -3.4166578,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de la médiathèque"
+   }
+  },
+  {
+   "type": "way",
+   "id": 666670946,
+   "lat": 47.6677053,
+   "lon": -2.1042777,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 66783683,
+   "lat": 47.4787199,
+   "lon": -2.4546126,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 66911291,
+   "lat": 47.2917579,
+   "lon": -2.5063598,
+   "tags": {
+    "access": "yes",
+    "addr:street": "Rue du Bassin",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 669771836,
+   "lat": 47.6570052,
+   "lon": -2.1496645,
+   "tags": {
+    "access": "yes",
+    "leisure": "park",
+    "name": "Parc de Brancheleux"
+   }
+  },
+  {
+   "type": "way",
+   "id": 670661861,
+   "lat": 47.5396959,
+   "lon": -2.880959,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 674222450,
+   "lat": 47.6977482,
+   "lon": -3.3490715,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 674223009,
+   "lat": 47.5162379,
+   "lon": -2.4843975,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 674239048,
+   "lat": 47.7328903,
+   "lon": -2.437649,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 675440476,
+   "lat": 47.9783407,
+   "lon": -3.2826816,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 675440478,
+   "lat": 47.9781071,
+   "lon": -3.28475,
+   "tags": {
+    "addr:city": "Inguiniel",
+    "addr:street": "Impasse des Bruyères",
+    "leisure": "park",
+    "name": "Vallon du Dorvour"
+   }
+  },
+  {
+   "type": "way",
+   "id": 681559940,
+   "lat": 47.5390886,
+   "lon": -2.8880818,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Fogeo"
+   }
+  },
+  {
+   "type": "way",
+   "id": 685284064,
+   "lat": 47.5128648,
+   "lon": -2.6227004,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 685372410,
+   "lat": 47.9537462,
+   "lon": -2.5487121,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin médiéval"
+   }
+  },
+  {
+   "type": "way",
+   "id": 695861283,
+   "lat": 47.9151664,
+   "lon": -2.5110038,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 697638745,
+   "lat": 47.7463512,
+   "lon": -3.3579231,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 699244375,
+   "lat": 47.6979219,
+   "lon": -2.360235,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 699503304,
+   "lat": 47.7655906,
+   "lon": -3.5226352,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 699503305,
+   "lat": 47.7653948,
+   "lon": -3.5227844,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 699504987,
+   "lat": 47.7628646,
+   "lon": -3.5201085,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 699504988,
+   "lat": 47.7625406,
+   "lon": -3.5189907,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 699504990,
+   "lat": 47.7632022,
+   "lon": -3.5203456,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 699519374,
+   "lat": 47.7631377,
+   "lon": -3.5194645,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 700311568,
+   "lat": 47.5379279,
+   "lon": -2.5705972,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 706358195,
+   "lat": 47.7565451,
+   "lon": -3.3635534,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Jeanne Roux"
+   }
+  },
+  {
+   "type": "way",
+   "id": 706806189,
+   "lat": 47.8114141,
+   "lon": -3.3481197,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 707884033,
+   "lat": 47.6141648,
+   "lon": -2.9099452,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 70913325,
+   "lat": 47.3005739,
+   "lon": -2.520456,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 712653779,
+   "lat": 48.0668464,
+   "lon": -2.8882408,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 720995743,
+   "lat": 47.2809354,
+   "lon": -2.4074496,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Castel Marie-Louise"
+   }
+  },
+  {
+   "type": "way",
+   "id": 722583259,
+   "lat": 47.5468302,
+   "lon": -2.7218164,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Aire de jeux de Saint-Colombier"
+   }
+  },
+  {
+   "type": "way",
+   "id": 72464057,
+   "lat": 47.3327819,
+   "lon": -2.4251238,
+   "tags": {
+    "leisure": "park",
+    "name": "La Coulée Verte"
+   }
+  },
+  {
+   "type": "way",
+   "id": 72464062,
+   "lat": 47.3348437,
+   "lon": -2.4299411,
+   "tags": {
+    "leisure": "park",
+    "name": "Bonne Source"
+   }
+  },
+  {
+   "type": "way",
+   "id": 729346225,
+   "lat": 47.7577436,
+   "lon": -2.8442454,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Ti Kreiz Ker"
+   }
+  },
+  {
+   "type": "way",
+   "id": 729508771,
+   "lat": 47.7581019,
+   "lon": -2.7659115,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 742520637,
+   "lat": 48.062813,
+   "lon": -2.9672535,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 753303947,
+   "lat": 47.8717471,
+   "lon": -3.0170726,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 753303948,
+   "lat": 47.8726399,
+   "lon": -3.0176632,
+   "tags": {
+    "leisure": "park",
+    "name": "La Coulée Verte"
+   }
+  },
+  {
+   "type": "way",
+   "id": 755651092,
+   "lat": 47.8689376,
+   "lon": -3.5442437,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 755664574,
+   "lat": 47.8382654,
+   "lon": -3.4068507,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 759026276,
+   "lat": 47.801056,
+   "lon": -3.5849715,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 759236264,
+   "lat": 47.6632924,
+   "lon": -3.202068,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de la Garenne"
+   }
+  },
+  {
+   "type": "way",
+   "id": 762959416,
+   "lat": 47.6231368,
+   "lon": -2.6586457,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux pour enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 762961428,
+   "lat": 47.6233416,
+   "lon": -2.6568922,
+   "tags": {
+    "addr:city": "Theix-Noyalo",
+    "addr:housenumber": "18",
+    "addr:street": "Allée de Brural",
+    "leisure": "park",
+    "name": "Parc de Brural"
+   }
+  },
+  {
+   "type": "way",
+   "id": 763985595,
+   "lat": 47.5822997,
+   "lon": -2.631562,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 763986056,
+   "lat": 47.582173,
+   "lon": -2.6315758,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 763989074,
+   "lat": 47.627027,
+   "lon": -2.6655849,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 763989630,
+   "lat": 47.6270101,
+   "lon": -2.6656221,
+   "tags": {
+    "leisure": "park",
+    "name": "parc Brestivan"
+   }
+  },
+  {
+   "type": "way",
+   "id": 764466153,
+   "lat": 47.7382871,
+   "lon": -3.395135,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de Venzu"
+   }
+  },
+  {
+   "type": "way",
+   "id": 777344026,
+   "lat": 47.633809,
+   "lon": -2.1222358,
+   "tags": {
+    "leisure": "park",
+    "name": "Cirque des lises"
+   }
+  },
+  {
+   "type": "way",
+   "id": 777975240,
+   "lat": 47.6489724,
+   "lon": -2.9241685,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Aire de jeux"
+   }
+  },
+  {
+   "type": "way",
+   "id": 778804113,
+   "lat": 47.8859401,
+   "lon": -3.5533945,
+   "tags": {
+    "leisure": "playground",
+    "name": "Espace de jeux"
+   }
+  },
+  {
+   "type": "way",
+   "id": 779268109,
+   "lat": 47.8110792,
+   "lon": -3.3525959,
+   "tags": {
+    "leisure": "playground",
+    "name": "FitPark"
+   }
+  },
+  {
+   "type": "way",
+   "id": 779268110,
+   "lat": 47.8114451,
+   "lon": -3.352308,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 779268111,
+   "lat": 47.8114321,
+   "lon": -3.3520395,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 779269957,
+   "lat": 47.8127304,
+   "lon": -3.3386243,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 783694380,
+   "lat": 48.0936364,
+   "lon": -2.7955885,
+   "tags": {
+    "leisure": "playground",
+    "name": "Square Albert Le Moing"
+   }
+  },
+  {
+   "type": "way",
+   "id": 79937039,
+   "lat": 47.6569065,
+   "lon": -2.7556027,
+   "tags": {
+    "leisure": "park",
+    "name": "Jardin des remparts"
+   }
+  },
+  {
+   "type": "way",
+   "id": 80249603,
+   "lat": 47.4358543,
+   "lon": -2.1940228,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de loisirs des Trous à Tenaud"
+   }
+  },
+  {
+   "type": "way",
+   "id": 803298855,
+   "lat": 47.6524529,
+   "lon": -2.7474188,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Aire de Jeux inclusive"
+   }
+  },
+  {
+   "type": "way",
+   "id": 810245658,
+   "lat": 47.9087907,
+   "lon": -2.4646575,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc des Coteaux"
+   }
+  },
+  {
+   "type": "way",
+   "id": 812557405,
+   "lat": 47.7096497,
+   "lon": -3.3806353,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 812557406,
+   "lat": 47.7095311,
+   "lon": -3.3804805,
+   "tags": {
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 812944413,
+   "lat": 47.7263074,
+   "lon": -2.2132392,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 814295484,
+   "lat": 47.6373225,
+   "lon": -2.1688699,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 814639538,
+   "lat": 47.8469302,
+   "lon": -2.9982197,
+   "tags": {
+    "leisure": "playground",
+    "name": "Aire de jeux du Mille Club"
+   }
+  },
+  {
+   "type": "way",
+   "id": 83197797,
+   "lat": 47.8838703,
+   "lon": -2.8320365,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Placide Kerrand"
+   }
+  },
+  {
+   "type": "way",
+   "id": 838286775,
+   "lat": 47.6675479,
+   "lon": -2.7507516,
+   "tags": {
+    "leisure": "park",
+    "name": "Espace Saint-Jean-des-Prés"
+   }
+  },
+  {
+   "type": "way",
+   "id": 839919207,
+   "lat": 47.5706932,
+   "lon": -2.1111803,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 842633819,
+   "lat": 47.6224859,
+   "lon": -3.0035242,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 842798762,
+   "lat": 47.7778184,
+   "lon": -2.685211,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 842874853,
+   "lat": 47.866766,
+   "lon": -3.2344009,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 843815959,
+   "lat": 47.6179085,
+   "lon": -2.7724202,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 845068830,
+   "lat": 47.3105635,
+   "lon": -3.2209066,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 851848164,
+   "lat": 47.2752491,
+   "lon": -2.4815463,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 852141660,
+   "lat": 47.549887,
+   "lon": -2.9077775,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 862523044,
+   "lat": 47.6825413,
+   "lon": -3.171657,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 864636195,
+   "lat": 47.6953503,
+   "lon": -3.2500921,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 866351692,
+   "lat": 47.636774,
+   "lon": -2.7768149,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 867856578,
+   "lat": 47.740968,
+   "lon": -3.3749256,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 871964834,
+   "lat": 47.7978903,
+   "lon": -3.2795414,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de Saint-Hervé"
+   }
+  },
+  {
+   "type": "way",
+   "id": 878130820,
+   "lat": 47.290296,
+   "lon": -2.3834929,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 879762496,
+   "lat": 47.5924379,
+   "lon": -2.4568419,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 881536159,
+   "lat": 47.7312986,
+   "lon": -3.3760755,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 888694539,
+   "lat": 47.7924956,
+   "lon": -2.5962087,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Arnaud Beltrame"
+   }
+  },
+  {
+   "type": "way",
+   "id": 892272109,
+   "lat": 47.6613992,
+   "lon": -2.76095,
+   "tags": {
+    "access": "yes",
+    "leisure": "park",
+    "name": "Place de Bretagne"
+   }
+  },
+  {
+   "type": "way",
+   "id": 895656409,
+   "lat": 47.5822685,
+   "lon": -3.0072794,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 895702038,
+   "lat": 47.6525813,
+   "lon": -3.0808064,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Jeux Enfants"
+   }
+  },
+  {
+   "type": "way",
+   "id": 895821831,
+   "lat": 47.6833891,
+   "lon": -2.9985266,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 898595200,
+   "lat": 47.583103,
+   "lon": -2.4059302,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 906167327,
+   "lat": 47.6553111,
+   "lon": -2.7787958,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc urbain du Pargo"
+   }
+  },
+  {
+   "type": "way",
+   "id": 907001332,
+   "lat": 47.5203177,
+   "lon": -2.847637,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 907889339,
+   "lat": 47.7335322,
+   "lon": -3.3897575,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Max Clément"
+   }
+  },
+  {
+   "type": "way",
+   "id": 907889340,
+   "lat": 47.7334582,
+   "lon": -3.3889368,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 910047746,
+   "lat": 47.7715419,
+   "lon": -2.316143,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 911856086,
+   "lat": 47.7804669,
+   "lon": -2.4421583,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 914964607,
+   "lat": 47.6550884,
+   "lon": -2.8664683,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 915117171,
+   "lat": 47.5187949,
+   "lon": -2.6495153,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 925965523,
+   "lat": 47.7307602,
+   "lon": -2.4352995,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 928928378,
+   "lat": 47.6759314,
+   "lon": -2.2939926,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 941571816,
+   "lat": 47.5158361,
+   "lon": -2.5635151,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Parc du Loch"
+   }
+  },
+  {
+   "type": "way",
+   "id": 941571817,
+   "lat": 47.5255485,
+   "lon": -2.5249055,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 941571818,
+   "lat": 47.7393596,
+   "lon": -3.4140527,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 94764524,
+   "lat": 48.0676795,
+   "lon": -3.208121,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Rempart"
+   }
+  },
+  {
+   "type": "way",
+   "id": 94835090,
+   "lat": 47.5731733,
+   "lon": -3.0724148,
+   "tags": {
+    "leisure": "park",
+    "name": "Square Levavaseur"
+   }
+  },
+  {
+   "type": "way",
+   "id": 958903610,
+   "lat": 47.7630152,
+   "lon": -2.1306774,
+   "tags": {
+    "leisure": "park",
+    "name": "Arboretum"
+   }
+  },
+  {
+   "type": "way",
+   "id": 959205577,
+   "lat": 47.9535254,
+   "lon": -2.5440696,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 964882886,
+   "lat": 47.7993423,
+   "lon": -2.222027,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 965858680,
+   "lat": 47.8026778,
+   "lon": -2.2206671,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 965942102,
+   "lat": 47.2865198,
+   "lon": -2.3906323,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 965942103,
+   "lat": 47.2864211,
+   "lon": -2.390474,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 967091881,
+   "lat": 47.3144338,
+   "lon": -3.1921243,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 967792927,
+   "lat": 47.5127512,
+   "lon": -3.1288532,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc de Loisirs de Kergougnec"
+   }
+  },
+  {
+   "type": "way",
+   "id": 968132802,
+   "lat": 47.9248013,
+   "lon": -2.3895336,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 968392718,
+   "lat": 47.4824694,
+   "lon": -3.1113574,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 968392720,
+   "lat": 47.4821876,
+   "lon": -3.1140337,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 969315208,
+   "lat": 47.5265568,
+   "lon": -2.3794976,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 969737844,
+   "lat": 47.5082342,
+   "lon": -2.8040938,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 969737850,
+   "lat": 47.5083006,
+   "lon": -2.8040109,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 969790643,
+   "lat": 47.7030479,
+   "lon": -3.4584842,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 970689606,
+   "lat": 47.628907,
+   "lon": -2.6500613,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 970689607,
+   "lat": 47.6288622,
+   "lon": -2.6500692,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 970741423,
+   "lat": 47.6930248,
+   "lon": -2.7351784,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 971645452,
+   "lat": 47.6731182,
+   "lon": -2.9820553,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc Treulen"
+   }
+  },
+  {
+   "type": "way",
+   "id": 972500296,
+   "lat": 47.5887701,
+   "lon": -3.0853611,
+   "tags": {
+    "leisure": "park",
+    "name": "Parc du Menec"
+   }
+  },
+  {
+   "type": "way",
+   "id": 982176623,
+   "lat": 47.4652557,
+   "lon": -2.4926196,
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "type": "way",
+   "id": 9934659,
+   "lat": 47.6524795,
+   "lon": -2.7465369,
+   "tags": {
+    "leisure": "park",
+    "name": "Espace vert de Tohannic"
+   }
+  },
+  {
+   "type": "way",
+   "id": 995917673,
+   "lat": 47.8896051,
+   "lon": -2.3325384,
+   "tags": {
+    "leisure": "playground"
+   }
+  }
+ ]
+}

@@ -349,7 +349,7 @@
   </main>
 {:else if ecran === "lieux"}
   <main class="feuille">
-    <HorairesLieux lieux={sansHoraires} enregistrer={renseigner} />
+    <HorairesLieux lieux={sansHoraires} {zone} enregistrer={renseigner} />
   </main>
 {:else if ecran === "masquees"}
   <main class="feuille">

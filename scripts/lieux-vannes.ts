@@ -4,6 +4,7 @@
 
 import { DATATOURISME_BRETAGNE, lireCsv, lireJson, lireTexte, normaliser } from "./sorties.ts";
 import { ZONES, distanceKm, zoneDe, type Point } from "../src/lib/geo.ts";
+import { readFile, writeFile } from "node:fs/promises";
 import type { Lieu, TypeLieu } from "./lieux.ts";
 
 const VANNES = ZONES.find((z) => z.id === "vannes")!;
@@ -17,7 +18,8 @@ const premierLien = (...valeurs: unknown[]) =>
 // ---------- DATAtourisme Bretagne : musées, parcs et jardins, médiathèques, avec leur site ----------
 
 const TYPES_DATATOURISME: [RegExp, TypeLieu][] = [
-  [/#(Museum|InterpretationCentre)\b/, "Musées et châteaux"],
+  // Parcs animaliers et parcs de loisirs (Branféré, Tropical Parc) : rangés avec les musées, à la demande de la gérante (DEC-46).
+  [/#(Museum|InterpretationCentre|ZooAnimalPark|ThemePark)\b/, "Musées et châteaux"],
   [/#ParkAndGarden\b/, "Parcs et aires de jeux"],
   [/#Library\b/, "Bibliothèques et ludothèques"],
 ];
@@ -106,7 +108,11 @@ export function depuisDataEs(equipements: any[], jours: string[]): Lieu[] {
   return lieux;
 }
 
-// ---------- OpenStreetMap : parcs et aires de jeux qui portent un nom ----------
+// ---------- OpenStreetMap : parcs qui portent un nom, aires de jeux (nommées « Aire de jeux » sans nom) ----------
+// Les serveurs publics d'Overpass refusent ou saturent depuis GitHub Actions (essais du 2026-12-13) : on garde un
+// instantané dans donnees/osm-vannes.json, lu chaque nuit, et on le rafraîchit à la main (`npm run osm`) de temps en temps.
+
+export const INSTANTANE_OSM = "donnees/osm-vannes.json";
 
 // Les serveurs publics d'Overpass sont souvent saturés : trois serveurs, deux tours, une pause entre les deux.
 const OVERPASS = [
@@ -114,19 +120,40 @@ const OVERPASS = [
   "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
   "https://overpass.private.coffee/api/interpreter",
 ];
-export const REQUETE_OSM =
-  "[out:json][timeout:120];(" +
-  VANNES.centres
-    .flatMap((c) => ["park", "playground"].map((l) => `nwr["leisure"="${l}"]["name"](around:${VANNES.rayonKm * 1000},${c.lat},${c.lon});`))
-    .join("") +
-  ");out center tags;";
+// Quatre petites requêtes (deux centres, parcs puis aires de jeux) : une seule grosse est refusée (HTTP 504).
+export const REQUETES_OSM = VANNES.centres.flatMap((c) =>
+  ['["leisure"="park"]["name"]', '["leisure"="playground"]'].map(
+    (filtre) => `[out:json][timeout:120];nwr${filtre}(around:${VANNES.rayonKm * 1000},${c.lat},${c.lon});out center tags;`,
+  ),
+);
 
 export async function lireOsm(): Promise<any[]> {
+  return JSON.parse(await readFile(INSTANTANE_OSM, "utf8")).elements;
+}
+
+/** Interroge Overpass et écrit l'instantané, réduit à ce que lit depuisOsm. */
+export async function rafraichirOsm(): Promise<void> {
+  const garder = ["name", "leisure", "access", "website", "contact:website", "addr:housenumber", "addr:street", "addr:city"];
+  const vus = new Map<string, any>();
+  for (const requete of REQUETES_OSM) for (const e of await interrogerOverpass(requete)) vus.set(`${e.type}${e.id}`, e);
+  const elements = [...vus.values()]
+    .filter((e) => e.tags?.name || e.tags?.leisure === "playground")
+    .map((e) => ({
+      type: e.type, id: e.id, lat: e.lat ?? e.center?.lat, lon: e.lon ?? e.center?.lon,
+      tags: Object.fromEntries(Object.entries(e.tags).filter(([k]) => garder.includes(k))),
+    }))
+    .sort((a, b) => `${a.type}${a.id}`.localeCompare(`${b.type}${b.id}`));
+  const date = new Date().toISOString().slice(0, 10);
+  await writeFile(INSTANTANE_OSM, JSON.stringify({ source: "© les contributeurs d'OpenStreetMap, ODbL", date, elements }, null, 1) + "\n");
+  console.log(`${elements.length} parcs et aires de jeux écrits dans ${INSTANTANE_OSM} : relis la différence, puis pousse le fichier`);
+}
+
+async function interrogerOverpass(requete: string): Promise<any[]> {
   const erreurs: string[] = [];
   for (const [tour, serveur] of [...OVERPASS, ...OVERPASS].entries()) {
     if (tour === OVERPASS.length) await new Promise((fin) => setTimeout(fin, 30_000));
     try {
-      const rep = await fetch(serveur, { method: "POST", body: new URLSearchParams({ data: REQUETE_OSM }), signal: AbortSignal.timeout(180_000) });
+      const rep = await fetch(serveur, { method: "POST", body: new URLSearchParams({ data: requete }), signal: AbortSignal.timeout(180_000) });
       if (!rep.ok) throw new Error(`${serveur} → HTTP ${rep.status}`);
       // Surchargé, Overpass peut répondre 200 sans liste, avec seulement une remarque : c'est un échec.
       const json = (await rep.json()) as any;
@@ -142,7 +169,7 @@ export async function lireOsm(): Promise<any[]> {
 export function depuisOsm(e: any, jours: string[], communeDe: (p: Point) => string | null): Lieu | null {
   const t = e.tags ?? {};
   const point = { lat: e.lat ?? e.center?.lat, lon: e.lon ?? e.center?.lon };
-  const nom = texte(t.name);
+  const nom = texte(t.name) ?? (t.leisure === "playground" ? "Aire de jeux" : null);
   if (!nom || typeof point.lat !== "number" || typeof point.lon !== "number" || !dansLaZone(point)) return null;
   if (["private", "no", "customers"].includes(t.access)) return null; // l'aire de jeux d'un camping ou d'une école
   return {
@@ -243,4 +270,11 @@ export async function lieuxVannes(jours: string[]): Promise<{ lieux: Lieu[]; abs
     ...valeur(osm, "OpenStreetMap", [], "lieu-osm-").map((e) => depuisOsm(e, jours, communeDe)),
   ].filter((l): l is Lieu => l !== null));
   return { lieux, absents };
+}
+
+if (import.meta.main) {
+  rafraichirOsm().catch((e) => {
+    console.error(e);
+    process.exit(1);
+  });
 }
