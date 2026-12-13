@@ -46,7 +46,8 @@ export const textes = {
   complet: "Complet",
   reservation: "Réservation nécessaire",
   nbSorties: (n: number) => (n === 1 ? "1 activité" : `${n} activités`),
-  nbLieux: (n: number) => (n === 1 ? "1 lieu ouvert" : `${n} lieux ouverts`),
+  // Pas « ouverts » : beaucoup de lieux ont des horaires non précisés (DEC-46).
+  nbLieux: (n: number) => (n === 1 ? "1 lieu" : `${n} lieux`),
   retour: "Retour à la liste",
   voirOrganisateur: "Site de l'organisateur",
   voirAgenda: "Voir sur l'agenda",
