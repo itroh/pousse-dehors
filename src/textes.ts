@@ -32,7 +32,7 @@ export const textes = {
   erreur: "Les sorties n'ont pas pu être chargées. Réessaie dans un instant.",
   rien: "Rien trouvé pour ce jour avec ces filtres.",
   rienLieux: "Aucun lieu ouvert ce jour avec ce filtre.",
-  pasDeLieuxIci: "Pas encore de lieux autour de Vannes : pour l'instant, on n'a que ceux de Nantes Métropole.",
+  pasDeLieuxIci: "Pas de lieux dans cette zone pour l'instant.",
   chargementLieux: "On cherche les lieux…",
   erreurLieux: "Les lieux n'ont pas pu être chargés. Réessaie dans un instant.",
   voirDemain: "Voir demain",
@@ -114,5 +114,5 @@ export const textes = {
   supprimer: "Supprimer",
   aRevoir: "À revoir",
   introuvable: "Cette sortie n'est plus dans la liste : elle est peut-être passée.",
-  sources: "Sources : agenda de Nantes Métropole (Licence Ouverte) ; Fêtes et manifestations en Pays de la Loire, réseau e-SPRIT (ODbL) ; DATAtourisme, offices de tourisme de Bretagne (Licence Ouverte) ; programmes publiés par les lieux ; équipements publics et horaires de Nantes Métropole (Licence Ouverte).",
+  sources: "Sources : agenda de Nantes Métropole (Licence Ouverte) ; Fêtes et manifestations en Pays de la Loire, réseau e-SPRIT (ODbL) ; DATAtourisme, offices de tourisme de Bretagne (Licence Ouverte) ; programmes publiés par les lieux ; équipements publics et horaires de Nantes Métropole (Licence Ouverte) ; lieux culturels du ministère de la Culture et équipements sportifs du ministère des Sports (Licence Ouverte) ; © les contributeurs d'OpenStreetMap (ODbL).",
 };

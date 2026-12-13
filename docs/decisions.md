@@ -6,6 +6,13 @@ Une entrée publiée ne change plus. Pour revenir sur un choix, on écrit une no
 
 ---
 
+### DEC-46 · 2026-12-13 · Les lieux autour de Vannes et d'Auray : quatre sources nationales
+
+- **Décision :** le mode Lieux couvre aussi la zone Vannes et Auray. Le script de la nuit croise DATAtourisme Bretagne (musées, parcs et jardins, avec leur site), Basilic du ministère de la Culture (médiathèques, musées de France), Data ES du ministère des Sports (piscines et patinoire publiques, ouvertes à l'année) et OpenStreetMap (parcs et aires de jeux qui portent un nom). Un même lieu vu par deux sources n'apparaît qu'une fois. Ces sources ne donnent pas d'horaires : les lieux s'affichent sous « Horaires non précisés », et la gérante peut les saisir (DEC-40). Si une source ne répond pas une nuit, on ne retire rien de la base.
+- **Pourquoi :** la source des lieux de Nantes (Nantes Métropole) s'arrête à la métropole, et ni Vannes ni son agglomération ne publient leurs équipements. Les quatre sources sont ouvertes, sans clé et mises à jour.
+- **Conséquences :** `scripts/lieux-vannes.ts` (tests dans `scripts/lieux-vannes.test.ts`), `scripts/lieux.ts`, `scripts/sorties.ts` (`lireCsv` lit aussi les points-virgules), `src/textes.ts` (sources, dont la mention OpenStreetMap exigée par l'ODbL), `docs/spike-donnees.md`. Écartés pour l'instant : les 586 aires de jeux sans nom d'OpenStreetMap, et les parcs animaliers et de loisirs, qui n'ont pas de type.
+- **Source :** Hortense, le 2026-12-13 (« il faut ajouter des données de lieux à Vannes »).
+
 ### DEC-45 · 2026-12-13 · « Filtres » ne recopie plus les choix : une pastille les compte
 
 - **Décision :** le bouton reste « Filtres », quels que soient les choix. Quand un âge ou un type est choisi, il prend le contour vert et une pastille vert plein, posée sur son coin, donne le nombre de choix (« 3 » pour 4 ans, 6 ans et Histoires). Le détail (« Filtres : 4, 6 ans · 1 type ») reste lu par les lecteurs d'écran. Pour que la ligne tienne, les trois boutons et leurs écarts se resserrent, et sous 375 px « Filtres » perd son icône de curseurs. Remplace le résumé visible de DEC-44.

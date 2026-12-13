@@ -47,7 +47,7 @@ const METROPOLE_API =
 const REGION_API =
   "https://data.paysdelaloire.fr/api/explore/v2.1/catalog/datasets/234400034_070-002_offre-touristique-fetes_et_manifestations-rpdl/exports/json";
 // L'export Bretagne de DATAtourisme, refait chaque nuit ; cette adresse data.gouv.fr mène toujours au dernier fichier (DEC-43).
-const DATATOURISME_BRETAGNE = "https://www.data.gouv.fr/api/1/datasets/r/ab746af8-d21a-42d1-acae-fdfb2e52ecd5";
+export const DATATOURISME_BRETAGNE = "https://www.data.gouv.fr/api/1/datasets/r/ab746af8-d21a-42d1-acae-fdfb2e52ecd5";
 
 // Les 24 communes de Nantes Métropole : couvertes par l'agenda métropolitain, donc ignorées dans la base régionale.
 const COMMUNES_METROPOLE = [
@@ -167,8 +167,9 @@ export async function lireTexte(url: string): Promise<string> {
   return rep.text();
 }
 
-/** Un fichier CSV (séparateur virgule, champs entre guillemets possibles) en lignes nommées par l'en-tête. */
-export function lireCsv(texteCsv: string): Record<string, string>[] {
+/** Un fichier CSV (champs entre guillemets possibles) en lignes nommées par l'en-tête. */
+export function lireCsv(texteCsv: string, separateur = ","): Record<string, string>[] {
+  if (texteCsv.startsWith("\uFEFF")) texteCsv = texteCsv.slice(1);
   const lignes: string[][] = [];
   let ligne: string[] = [], champ = "", guillemets = false;
   for (let i = 0; i < texteCsv.length; i++) {
@@ -178,7 +179,7 @@ export function lireCsv(texteCsv: string): Record<string, string>[] {
       else if (c === '"') guillemets = false;
       else champ += c;
     } else if (c === '"') guillemets = true;
-    else if (c === ",") { ligne.push(champ); champ = ""; }
+    else if (c === separateur) { ligne.push(champ); champ = ""; }
     else if (c === "\n") { ligne.push(champ.replace(/\r$/, "")); lignes.push(ligne); ligne = []; champ = ""; }
     else champ += c;
   }

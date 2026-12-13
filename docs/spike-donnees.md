@@ -160,7 +160,18 @@ Demande : élargir aux sorties à 45 min de voiture de Vannes et d'Auray (enviro
 
 **Repérage seulement :** Kidiklik [Finistère-Morbihan](https://finistere-morbihan.kidiklik.fr/) (mêmes règles que Kidiklik 44), le festival jeune public Prom'nons-nous des Scènes du Golfe (fin janvier à février).
 
-**Non testés depuis le cloud (connexion refusée) :** aires de jeux OpenStreetMap, liste des Musées de France, Data ES (piscines).
+**Lieux autour de Vannes et d'Auray (mesure du 2026-12-13, DEC-46).** Vannes et son agglomération ne publient aucun jeu d'équipements (une seule donnée sur data.gouv.fr : les stationnements vélo). Quatre sources nationales, sans clé, croisées par `scripts/lieux-vannes.ts` :
+
+| Source | Ce qu'elle donne dans la zone | Limites |
+|---|---|---|
+| DATAtourisme Bretagne (déjà lu pour les sorties) | 29 musées et 5 centres d'interprétation (Préhistoire de Carnac, Insectarium de Lizio, Village de l'An Mil), 7 parcs et jardins, 1 médiathèque ; presque tous avec un site | rien pour Vannes même ; pas d'horaires ; les piscines y sont mêlées aux spas d'hôtels (écartées) |
+| Basilic, base des lieux et équipements culturels du ministère de la Culture ([data.gouv.fr](https://www.data.gouv.fr/datasets/base-des-lieux-et-equipements-culturels-basilic), Licence Ouverte, mise à jour annuelle, CSV de 49 Mo séparé par des points-virgules) | 212 bibliothèques et médiathèques (dont Beaupré, Ménimur, Kercado, Palais des Arts à Vannes), 11 musées de France (dont les deux de Vannes) | ni site, ni horaires ; quelques entrées sont des sièges de réseau (« 56 - Vannes »), écartées si le nom ne dit pas bibliothèque ou médiathèque ; noms parfois bruts (« Mediatheque Municipale Service Culturel ») |
+| Data ES, équipements sportifs du ministère des Sports ([equipements.sports.gouv.fr](https://equipements.sports.gouv.fr/explore/dataset/data-es/), Licence Ouverte, mis à jour en continu) | 26 piscines publiques ouvertes à l'année (Vanocéa et Kercado à Vannes, Alré'O à Auray, Aquagolfe) et la patinoire de Vannes | 34 bassins privés (campings, thalassos) écartés : on ne garde que ceux des communes et des intercommunalités ; les piscines d'été aussi ; peu de liens |
+| OpenStreetMap (Overpass, ODbL) | 135 parcs et 83 aires de jeux qui portent un nom (Kérizac, Jardin des remparts, Limur, Parc Treulen à Auray) | 586 aires de jeux sans nom, écartées ; presque jamais de commune (retrouvée par les contours des communes, [geo.api.gouv.fr](https://geo.api.gouv.fr)), de site ou d'horaires ; le serveur Overpass ne répond pas toujours |
+
+Un même lieu vu par deux sources (même type, à moins de 300 m, un mot du nom en commun) n'est gardé qu'une fois. Premier passage sur les fichiers du jour : **526 lieux** (252 parcs et aires de jeux, 210 bibliothèques, 38 musées, 26 piscines et patinoires), dont 46 avec un lien, **aucun avec des horaires**.
+
+**Pas branchés :** les parcs animaliers et parcs de loisirs de DATAtourisme (Branféré, Tropical Parc, Les Terres de Nataé, Cité des Moussaillons, Base de loisirs de Coëtdan) : ils n'entrent dans aucun des quatre types de lieux `[à trancher avec la gérante]`.
 
 **Conclusion :** DATAtourisme, déjà publié chaque jour sans clé, couvre Auray, la baie de Quiberon et l'arrière-pays ; Vannes passe par l'agenda de son office de tourisme (lecture des fiches ou flux demandé) et par la veille.
 

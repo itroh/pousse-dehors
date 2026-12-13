@@ -1,12 +1,14 @@
 // Récupère les lieux ouverts sans programmation (DEC-38) et leurs horaires, produit public/lieux.json et,
 // avec la clé secrète, les range dans la base sans toucher aux horaires saisis à la main (DEC-40).
-// Sources : équipements publics et horaires de Nantes Métropole (docs/spike-donnees.md, « Les lieux ouverts sans programmation »).
+// Sources : équipements publics et horaires de Nantes Métropole (docs/spike-donnees.md, « Les lieux ouverts sans programmation ») ;
+// autour de Vannes et d'Auray, quatre sources nationales (DEC-46, scripts/lieux-vannes.ts).
 
 import { mkdir, writeFile } from "node:fs/promises";
 import { createClient } from "@supabase/supabase-js";
 import { SUPABASE_URL } from "../src/lib/base.ts";
 import { joursCouverts, lireJson } from "./sorties.ts";
 import { jourDe, type JourSemaine } from "../src/lib/horaires.ts";
+import { lieuxVannes } from "./lieux-vannes.ts";
 
 export type TypeLieu = "Parcs et aires de jeux" | "Musées et châteaux" | "Bibliothèques et ludothèques" | "Piscines et patinoires";
 
@@ -109,21 +111,24 @@ export function depuisEquipement(e: any, lignes: LigneHoraire[], jours: string[]
 
 async function main() {
   const jours = joursCouverts(new Date(), NB_JOURS);
-  const [equipements, horaires] = await Promise.all([lireJson(EQUIPEMENTS), lireJson(HORAIRES)]);
+  const [equipements, horaires, vannes] = await Promise.all([lireJson(EQUIPEMENTS), lireJson(HORAIRES), lieuxVannes(jours)]);
   const parLieu = new Map<string, LigneHoraire[]>();
   for (const h of horaires as LigneHoraire[]) {
     if (!h.id_obj) continue;
     parLieu.set(h.id_obj, [...(parLieu.get(h.id_obj) ?? []), h]);
   }
-  const lieux = equipements
-    .map((e) => depuisEquipement(e, parLieu.get(String(e.idobj_equipub)) ?? [], jours))
-    .filter((l): l is Lieu => l !== null)
-    .sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
+  const lieux = [
+    ...equipements
+      .map((e) => depuisEquipement(e, parLieu.get(String(e.idobj_equipub)) ?? [], jours))
+      .filter((l): l is Lieu => l !== null),
+    ...vannes.lieux,
+  ].sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
 
   await mkdir("public", { recursive: true });
   await writeFile("public/lieux.json", JSON.stringify({ genereLe: new Date().toISOString(), jours, lieux }));
   console.log(`${lieux.length} lieux écrits dans public/lieux.json`);
-  if (process.env.SUPABASE_SECRET_KEY) await rangerDansLaBase(lieux);
+  console.log(`  dont ${vannes.lieux.length} autour de Vannes et d'Auray`);
+  if (process.env.SUPABASE_SECRET_KEY) await rangerDansLaBase(lieux, vannes.echecs.length === 0);
   else console.log("Pas de SUPABASE_SECRET_KEY : la base n'est pas mise à jour.");
   for (const t of new Set(lieux.map((l) => l.type))) {
     const duType = lieux.filter((l) => l.type === t);
@@ -131,14 +136,18 @@ async function main() {
   }
 }
 
-/** Ajoute ou met à jour les lieux sans toucher aux horaires saisis à la main, puis retire ceux que la source ne donne plus. */
-async function rangerDansLaBase(lieux: Lieu[]) {
+/**
+ * Ajoute ou met à jour les lieux sans toucher aux horaires saisis à la main, puis retire ceux que les sources ne donnent plus.
+ * Si une source n'a pas répondu, on ne retire rien : ses lieux restent jusqu'à la nuit suivante.
+ */
+async function rangerDansLaBase(lieux: Lieu[], nettoyer: boolean) {
   const base = createClient(SUPABASE_URL, process.env.SUPABASE_SECRET_KEY!, { auth: { persistSession: false } });
   const vuLe = new Date().toISOString();
   for (let i = 0; i < lieux.length; i += 500) {
     const { error } = await base.from("lieux").upsert(lieux.slice(i, i + 500).map((l) => ({ ...l, vuLe })));
     if (error) throw new Error(`Base : envoi refusé (${error.message})`);
   }
+  if (!nettoyer) return console.log(`${lieux.length} lieux rangés dans la base ; une source manquait, rien n'est retiré`);
   // Un lieu renseigné à la main reste, même absent un soir de la source : la saisie de la gérante ne se perd pas.
   const { error } = await base.from("lieux").delete().lt("vuLe", vuLe).is("horairesManuels", null);
   if (error) throw new Error(`Base : nettoyage refusé (${error.message})`);
