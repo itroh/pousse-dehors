@@ -6,6 +6,13 @@ Une entrée publiée ne change plus. Pour revenir sur un choix, on écrit une no
 
 ---
 
+### DEC-47 · 2026-12-16 · Après le relevé Instagram : on garde l'ajout par capture
+
+- **Décision :** les sorties vues sur Instagram et absentes des sources continuent d'entrer par les captures envoyées depuis l'appli (DEC-28). On ne demande pas, pour l'instant, de flux ou d'agenda aux comptes.
+- **Pourquoi :** le relevé du 5 au 11 décembre dépasse le seuil de DEC-22 : plus d'une sortie sur trois vue en story manquait (12 sorties, surtout des fêtes et marchés de Noël de communes). L'ajout par capture est déjà en place et a publié ces sorties ; demander aux comptes serait plus lent et incertain. Limite acceptée : la couverture dépend des captures de la gérante.
+- **Conséquences :** `docs/now.md` (la tâche « choisir la suite » sort de la liste), `docs/spike-donnees.md`. Le bilan à 3 semaines de l'ajout par capture (`docs/now.md`) dira s'il faut revenir sur ce choix.
+- **Source :** Hortense, le 2026-12-16 (« pour l'instant on garde les captures »).
+
 ### DEC-46 · 2026-12-13 · Les lieux autour de Vannes et d'Auray : quatre sources nationales
 
 - **Décision :** le mode Lieux couvre aussi la zone Vannes et Auray. Le script de la nuit croise DATAtourisme Bretagne (musées, parcs et jardins, avec leur site), Basilic du ministère de la Culture (médiathèques, musées de France), Data ES du ministère des Sports (piscines et patinoire publiques, ouvertes à l'année) et OpenStreetMap (parcs qui portent un nom, et toutes les aires de jeux : « Aire de jeux » quand elles n'ont pas de nom). Les parcs animaliers et de loisirs de DATAtourisme (Branféré, Tropical Parc) sont rangés dans « Musées et châteaux ». Un même lieu vu par deux sources n'apparaît qu'une fois. Ces sources ne donnent pas d'horaires : les lieux s'affichent sous « Horaires non précisés », et la gérante peut les saisir (DEC-40). Si une source ne répond pas une nuit, ses lieux restent dans la base jusqu'à la nuit suivante. Les serveurs publics d'Overpass refusent ou saturent depuis GitHub Actions : OpenStreetMap est lu dans un instantané du dépôt (`donnees/osm-vannes.json`), rafraîchi à la main avec `npm run osm`. Dans « Gérer », l'onglet « Horaires » montre une zone à la fois (celle de la liste au départ), avec des puces pour passer à l'autre.

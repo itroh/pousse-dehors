@@ -36,7 +36,7 @@ Volontairement hors de la V1 : planifier plus loin que 3 jours, les alertes, les
 
 **Le spike données** ([détail](docs/spike-donnees.md)) a comparé cinq sources. L'agenda ouvert de Nantes Métropole donne 16 à 31 sorties pour enfants par mercredi ou jour de week-end, avec horaires, adresse, prix et même « complet ». Mais l'âge n'est précisé qu'une fois sur deux. Hors métropole, la base régionale a du volume, mais ni âge ni public. Instagram n'est pas exploitable automatiquement.
 
-**Quelques décisions** (46 au total, [journal](docs/decisions.md)) :
+**Quelques décisions** (47 au total, [journal](docs/decisions.md)) :
 
 - **Hors métropole, le titre doit parler d'enfants** (DEC-17). Le tri par catégorie laissait passer des marchés alimentaires et des domaines viticoles, ce qui ruine la confiance dans la liste. J'ai préféré une règle simple à un tri par IA. La couverture régionale baisse (79 sorties au lieu de 138 un samedi), mais la liste reste fiable.
 - **Pas d'écran fiche** (DEC-19). En testant, la fiche n'apportait presque rien par rapport à la liste. Les actions (y aller, partager, favori) sont sur la liste : un écran et un tap de moins.

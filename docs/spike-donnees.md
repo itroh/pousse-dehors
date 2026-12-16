@@ -97,7 +97,7 @@ Mesuré le 2026-12-04 sur les jours du 5 au 8 décembre, à moins de 70 km de Na
 
 **Bilan de la semaine du 5 au 11 décembre (captures envoyées depuis l'appli, DEC-28).** 11 captures publiées, soit 12 sorties absentes de nos sources (comptées dans `donnees/sorties-ajoutees.json`, ids `c-…`) : spectacle « Légendaires », déambulation de l'ours polaire, contes de Noël, circuit de Noël aux Olivettes, marché de l'Atelier Dulcie, petit déjeuner de Noël, « Un petit R de Noël », marchés de Noël de Thouaré, de La Chapelle-sur-Erdre et de Clisson, « Sill'on faisait la fête », kermesse de Noël. Moins de 24 captures écartées comme « déjà publiée » (compté par la gérante dans « Mes envois », le 2026-12-16).
 
-**Verdict : le seuil est dépassé.** Plus d'une sortie sur trois vue en story manquait dans nos sources. Le trou est le même qu'au premier relevé : les fêtes et marchés de Noël des communes, et des sorties de commerces et d'associations. Limites : une semaine, en pleine période de Noël, et `[à vérifier : toutes les stories de sorties vues ont-elles été capturées ?]`. La suite (demander aux comptes, ou garder l'ajout par capture) est à trancher : voir [`docs/now.md`](now.md).
+**Verdict : le seuil est dépassé.** Plus d'une sortie sur trois vue en story manquait dans nos sources. Le trou est le même qu'au premier relevé : les fêtes et marchés de Noël des communes, et des sorties de commerces et d'associations. Limites : une semaine, en pleine période de Noël, et `[à vérifier : toutes les stories de sorties vues ont-elles été capturées ?]`. Suite : on garde l'ajout par capture (DEC-47).
 
 ## Veille : lieux culturels du centre-ville et de l'île de Nantes
 

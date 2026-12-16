@@ -8,7 +8,6 @@ Dernière revue : 2026-12-16
 
 - **Lieux et Activités (DEC-38, DEC-39) :** premier pas codé le 2026-12-07 (style « Douceur », jour dans les filtres, lieux de la métropole), validé et publié le 2026-12-08, avec les lieux dans la base, l'onglet « Horaires » pour les renseigner et les repères regroupés (DEC-40). Ensuite : le reste du rayon d'1 h par la base touristique régionale (aires de jeux, fermes, zoos, parcs à thèmes : les types « Fermes et animaux » et « Autres ») ; les horaires de saison et les fermetures exceptionnelles dans la saisie ; vérifier les conditions de réutilisation des photos des sources.
 
-- **Après le relevé Instagram (DEC-22) : choisir la suite.** Le relevé du 5 au 11 décembre dépasse le seuil : plus d'une sortie sur trois vue en story manquait (12 sorties, surtout des fêtes et marchés de Noël de communes ; détail dans [`docs/spike-donnees.md`](spike-donnees.md)). À trancher : demander aux comptes un flux ou un agenda, ou garder l'ajout par capture (DEC-28) comme voie normale, ou les deux. Fait quand : une décision notée dans [`docs/decisions.md`](decisions.md).
 
 ## Ensuite
 
