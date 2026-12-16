@@ -1,6 +1,6 @@
 # Maintenant, ensuite, plus tard
 
-Dernière revue : 2026-12-06
+Dernière revue : 2026-12-16
 
 ## Maintenant
 
@@ -8,13 +8,11 @@ Dernière revue : 2026-12-06
 
 - **Lieux et Activités (DEC-38, DEC-39) :** premier pas codé le 2026-12-07 (style « Douceur », jour dans les filtres, lieux de la métropole), validé et publié le 2026-12-08, avec les lieux dans la base, l'onglet « Horaires » pour les renseigner et les repères regroupés (DEC-40). Ensuite : le reste du rayon d'1 h par la base touristique régionale (aires de jeux, fermes, zoos, parcs à thèmes : les types « Fermes et animaux » et « Autres ») ; les horaires de saison et les fermetures exceptionnelles dans la saisie ; vérifier les conditions de réutilisation des photos des sources.
 
-## En cours de mesure
-
-- **Relevé des stories Instagram (DEC-22) :** du 5 au 11 décembre : à chaque story qui montre une sortie pour enfants, fais une capture et envoie-la depuis « Ajouter des sorties » (DEC-28). Le 12, l'agent lit les captures de `releve-stories/`, vérifie chaque sortie dans les sources pour sa date, et note le résultat dans [`docs/spike-donnees.md`](spike-donnees.md). Seuil : si plus d'une sortie sur trois manque, on passe à la piste « demander aux comptes » ou à l'ajout à la main.
+- **Après le relevé Instagram (DEC-22) : choisir la suite.** Le relevé du 5 au 11 décembre dépasse le seuil : plus d'une sortie sur trois vue en story manquait (12 sorties, surtout des fêtes et marchés de Noël de communes ; détail dans [`docs/spike-donnees.md`](spike-donnees.md)). À trancher : demander aux comptes un flux ou un agenda, ou garder l'ajout par capture (DEC-28) comme voie normale, ou les deux. Fait quand : une décision notée dans [`docs/decisions.md`](decisions.md).
 
 ## Ensuite
 
-- **Vannes et Auray (DEC-43) :** DATAtourisme branché et veille de l'office de tourisme du Golfe du Morbihan ajoutée le 2026-12-12, en ligne le 2026-12-13 (22 sorties DATAtourisme le premier jour). Zone et filtres (DEC-44) construits le 2026-12-13, à tester par la gérante avant mise en ligne ; à suivre ensuite dans GoatCounter : `zone-nantes` / `zone-vannes`, et si `ouvrir-filtres` et `filtre-age-*` baissent. Lieux autour de Vannes (DEC-46) en ligne le 2026-12-13, aucun horaire : la gérante renseigne les plus fréquentés dans « Horaires ». Rafraîchir l'instantané OpenStreetMap (`npm run osm`) tous les quelques mois.
+- **Vannes et Auray (DEC-43) :** DATAtourisme branché et veille de l'office de tourisme du Golfe du Morbihan ajoutée le 2026-12-12, en ligne le 2026-12-13 (22 sorties DATAtourisme le premier jour). Zone et filtres (DEC-44, DEC-45) en ligne depuis le 2026-12-13 ; à suivre dans GoatCounter : `zone-nantes` / `zone-vannes`, et si `ouvrir-filtres` et `filtre-age-*` baissent. Lieux autour de Vannes (DEC-46) en ligne le 2026-12-13, aucun horaire : la gérante renseigne les plus fréquentés dans « Horaires ». Rafraîchir l'instantané OpenStreetMap (`npm run osm`) tous les quelques mois.
 - **Veille des lieux (DEC-24) :** fichier `donnees/sorties-ajoutees.json` et consigne [`docs/veille.md`](veille.md) faits le 2026-12-04 ; l'agent tourne chaque lundi à 7 h (tâche planifiée « Pousse dehors · veille des lieux »). Premier passage le 2026-12-04 : 8 sorties, fusionnées. Restent illisibles depuis le cloud : Stereolux, Muséum, musée Jules Verne (certificat) ; programme Katorza à trouver. À juger après 3 semaines : combien de sorties ajoutées, combien de pull requests refusées.
 - **Ajout de sorties par capture (DEC-28) :** code fait le 2026-12-05, mise en place côté Supabase et cloud faite. Une capture d'une sortie déjà dans l'agenda de la métropole n'est pas affichée deux fois (DEC-34). À juger après 3 semaines : nombre de captures, part publiée sans revue, part illisible (au-delà d'une sur trois à revoir, la lecture ne fait pas gagner de temps).
 - **Accès ouvert (DEC-35) :** le 2026-12-06, Cloudflare Access est retiré et le site passe sur le projet Pages `pousse-dehors`. L'ancien projet `kids-planner` ne sert plus qu'à rediriger : le supprimer dans Cloudflare quand plus personne ne passe par l'ancienne adresse (début 2027), puis retirer l'étape « Ancienne adresse » de `.github/workflows/site.yml`.

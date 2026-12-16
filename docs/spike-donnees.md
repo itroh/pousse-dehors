@@ -95,6 +95,10 @@ Mesuré le 2026-12-04 sur les jours du 5 au 8 décembre, à moins de 70 km de Na
 - Le second trou, ce sont **les fêtes organisées par les communes** (Orvault et Basse-Goulaine sont pourtant dans la métropole) : elles vivent sur les sites des mairies et leurs applis `[à vérifier : Intramuros, PanneauPocket]`.
 - Le relevé continue jusqu'au 11 décembre ; un seul post, très orienté Noël, ne suffit pas à conclure.
 
+**Bilan de la semaine du 5 au 11 décembre (captures envoyées depuis l'appli, DEC-28).** 11 captures publiées, soit 12 sorties absentes de nos sources (comptées dans `donnees/sorties-ajoutees.json`, ids `c-…`) : spectacle « Légendaires », déambulation de l'ours polaire, contes de Noël, circuit de Noël aux Olivettes, marché de l'Atelier Dulcie, petit déjeuner de Noël, « Un petit R de Noël », marchés de Noël de Thouaré, de La Chapelle-sur-Erdre et de Clisson, « Sill'on faisait la fête », kermesse de Noël. Moins de 24 captures écartées comme « déjà publiée » (compté par la gérante dans « Mes envois », le 2026-12-16).
+
+**Verdict : le seuil est dépassé.** Plus d'une sortie sur trois vue en story manquait dans nos sources. Le trou est le même qu'au premier relevé : les fêtes et marchés de Noël des communes, et des sorties de commerces et d'associations. Limites : une semaine, en pleine période de Noël, et `[à vérifier : toutes les stories de sorties vues ont-elles été capturées ?]`. La suite (demander aux comptes, ou garder l'ajout par capture) est à trancher : voir [`docs/now.md`](now.md).
+
 ## Veille : lieux culturels du centre-ville et de l'île de Nantes
 
 Mesuré le 2026-12-04 sur deux mois (4 décembre au 4 février), dans l'agenda métropole (champ `lieu_quartier`) : 118 lieux, dont 34 avec au moins une sortie marquée pour enfants. Bien couverts : Théâtre La Cachette, Théâtre de Poche Graslin, Château des ducs, le lieu unique, musée Dobrée, Musée d'arts, Jardin des plantes, Angers Nantes Opéra.
