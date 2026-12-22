@@ -6,6 +6,13 @@ Une entrée publiée ne change plus. Pour revenir sur un choix, on écrit une no
 
 ---
 
+### DEC-48 · 2026-12-22 · Le nettoyage de la nuit garde les masquées et les sources muettes ; seuls les liens web passent
+
+- **Décision :** le script de la nuit ne supprime plus une sortie masquée que sa source ne donne plus : elle reste invisible et garde son masquage si elle revient. Une source qui ne donne aucune sortie un soir garde celles de la veille. Une sortie dont l'âge a été corrigé, retirée par sa source, disparaît quand même (elle peut avoir été annulée). Un lien venu d'une source n'est gardé que s'il commence par `http://` ou `https://` (« www.… » reçoit `https://`).
+- **Pourquoi :** revue de code du 2026-12-22. Une source en panne effaçait toutes ses sorties à venir, avec les masquages et les corrections. Un lien `javascript:` glissé dans une fiche aurait pu voler la session de la gérante.
+- **Conséquences :** `scripts/sorties.ts` (`rangerDansLaBase`, `lienWeb`), `scripts/lieux.ts`, `scripts/captures.ts` (`nomDeFichier`), `supabase/2026-12-22-droits.sql`, `public/_headers`, `index.html` (GoatCounter figé), `.github/workflows/site.yml` (actions et wrangler figés). Si une source change l'heure ou le titre d'une sortie, son identifiant change : elle revient comme neuve, et l'ancienne, masquée, reste jusqu'à sa date.
+- **Source :** Hortense, le 2026-12-22 (« garder ma correction », puis « la retirer » pour une sortie à l'âge corrigé).
+
 ### DEC-47 · 2026-12-16 · Après le relevé Instagram : on garde l'ajout par capture
 
 - **Décision :** les sorties vues sur Instagram et absentes des sources continuent d'entrer par les captures envoyées depuis l'appli (DEC-28). On ne demande pas, pour l'instant, de flux ou d'agenda aux comptes.

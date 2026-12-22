@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { imageASupprimer, note } from "./captures.ts";
+import { imageASupprimer, nomDeFichier, note } from "./captures.ts";
 
 test("captures : une note complète passe", () => {
   assert.deepEqual(note(["abc.jpg", "publiee", "", "a-c-abc-1,a-c-abc-2"]), {
@@ -22,4 +22,11 @@ test("captures : on garde l'image tant que la gérante doit la regarder", () => 
   assert.equal(imageASupprimer("ecartee"), true);
   assert.equal(imageASupprimer("a_revoir"), false);
   assert.equal(imageASupprimer("illisible"), false);
+});
+
+test("captures : un chemin n'est qu'un nom de fichier, jamais un chemin vers un autre dossier", () => {
+  assert.equal(nomDeFichier("3f2a9b1c-0000-4000-8000-000000000000.jpg"), true);
+  assert.equal(nomDeFichier("../.github/workflows/x.yml"), false);
+  assert.equal(nomDeFichier("a/b.jpg"), false);
+  assert.throws(() => note(["../x.jpg", "illisible", "motif"]), /chemin/);
 });

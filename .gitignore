@@ -5,4 +5,5 @@ public/lieux.json
 dist/
 releve-stories/
 .env
+.env.*
 captures-a-lire/

@@ -11,9 +11,13 @@ export const ETATS = ["publiee", "a_revoir", "ecartee", "illisible"] as const;
 export type Etat = (typeof ETATS)[number];
 const DOSSIER = "captures-a-lire";
 
+/** Un nom de fichier du stockage (cheminPour : uuid.ext), jamais un chemin qui sortirait de captures-a-lire/. */
+export const nomDeFichier = (chemin: string) => /^[a-z0-9-]+\.[a-z0-9]{1,5}$/i.test(chemin);
+
 /** Lit « noter <chemin> <etat> [motif] [ids] » ; lève une erreur lisible si c'est incomplet. */
 export function note(args: string[]) {
   const [chemin, etat, motif, ids] = args;
+  if (chemin && !nomDeFichier(chemin)) throw new Error(`chemin invalide : ${chemin}`);
   if (!chemin || !ETATS.includes(etat as Etat)) throw new Error(`usage : noter <chemin> <${ETATS.join("|")}> [motif] [ids]`);
   const sortieIds = ids ? ids.split(",").filter(Boolean) : [];
   if (sortieIds.some((id) => !id.startsWith("a-"))) throw new Error("les ids de sortie commencent par a-");
@@ -41,6 +45,10 @@ async function telecharger() {
   if (error) throw new Error(`Lecture des captures refusée (${error.message})`);
   await mkdir(DOSSIER, { recursive: true });
   for (const c of data) {
+    if (!nomDeFichier(c.chemin)) {
+      console.warn(`${c.chemin} : chemin invalide, ignoré`);
+      continue;
+    }
     const { data: image, error: e } = await base.storage.from("captures").download(c.chemin);
     if (e) {
       console.warn(`${c.chemin} : image introuvable (${e.message})`);
@@ -55,8 +63,10 @@ async function telecharger() {
 async function noter(args: string[]) {
   const n = note(args);
   const base = await connecter();
-  const { error } = await base.from("captures").update({ etat: n.etat, motif: n.motif, sortieIds: n.sortieIds }).eq("chemin", n.chemin);
+  const { data, error } = await base.from("captures").update({ etat: n.etat, motif: n.motif, sortieIds: n.sortieIds }).eq("chemin", n.chemin).select("chemin");
   if (error) throw new Error(`Note refusée (${error.message})`);
+  // Un chemin mal tapé ne touche aucune ligne sans erreur : on s'arrête avant de supprimer l'image.
+  if (!data.length) throw new Error(`${n.chemin} : aucune capture à ce nom`);
   if (imageASupprimer(n.etat)) {
     const { error: e } = await base.storage.from("captures").remove([n.chemin]);
     if (e) console.warn(`${n.chemin} : image non supprimée (${e.message})`);

@@ -6,7 +6,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { createClient } from "@supabase/supabase-js";
 import { SUPABASE_URL } from "../src/lib/base.ts";
-import { joursCouverts, lireJson } from "./sorties.ts";
+import { joursCouverts, lienWeb, lireJson } from "./sorties.ts";
 import { jourDe, type JourSemaine } from "../src/lib/horaires.ts";
 import { lieuxVannes } from "./lieux-vannes.ts";
 
@@ -104,7 +104,7 @@ export function depuisEquipement(e: any, lignes: LigneHoraire[], jours: string[]
     ville: e.commune ?? null,
     lat: point.lat,
     lon: point.lon,
-    lien: e.site_web ?? e.url_nantesfr ?? null,
+    lien: lienWeb(e.site_web) ?? lienWeb(e.url_nantesfr),
     horaires: Object.fromEntries(jours.map((j) => [j, lignes.length ? horairesDuJour(lignes, j) : null])),
   };
 }

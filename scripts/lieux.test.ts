@@ -47,3 +47,8 @@ test("lieux : seuls les types retenus entrent ; le lien de la source est gardé"
   assert.equal(depuisEquipement({ ...base, type: "Pataugeoire" }, [], []), null);
   assert.equal(depuisEquipement({ ...base, type: "Parc", geo_point_2d: null }, [], []), null);
 });
+
+test("lieux : un lien qui n'est pas http(s) est ignoré", () => {
+  const l = depuisEquipement({ idobj_equipub: "1", nom_complet: "Parc", type: "Parc", geo_point_2d: { lat: 47.22, lon: -1.54 }, site_web: "javascript:alert(1)", url_nantesfr: null }, [], []);
+  assert.equal(l?.lien, null);
+});

@@ -214,3 +214,57 @@ test("DATAtourisme : écarte le trop loin, les lieux et les longues périodes", 
   assert.equal(depuisDatatourisme({ ...dt, Categories_de_POI: cat("Museum", "PointOfInterest") }, jours).length, 0);
   assert.equal(depuisDatatourisme({ ...dt, Periodes_regroupees: "2026-12-01<->2027-01-05" }, jours).length, 0);
 });
+
+// ---------- revue du 2026-12-22 ----------
+
+test("liens : seuls http(s) passent ; un lien javascript: d'une source ne devient jamais un lien", () => {
+  const s = depuisMetropole({ ...metro, url_site: "javascript:alert(1)", lien_agenda: "https://metropole.nantes.fr/agenda/1", media_url: "javascript:x" })!;
+  assert.equal(s.lienOrganisateur, null);
+  assert.equal(s.lienSource, "https://metropole.nantes.fr/agenda/1");
+  assert.equal(s.image, null);
+  assert.equal(depuisRegion({ ...region, commweb: " JavaScript:alert(1)" }, ["2026-12-05"])[0]!.lienOrganisateur, null);
+  assert.equal(depuisRegion({ ...region, commweb: "http://mairie.example.fr" }, ["2026-12-05"])[0]!.lienOrganisateur, "http://mairie.example.fr");
+  // La région écrit parfois « www.… » sans https:// : sans lui, le lien mènerait à une page du site.
+  assert.equal(depuisRegion({ ...region, commweb: "www.maisondupotier.net" }, ["2026-12-05"])[0]!.lienOrganisateur, "https://www.maisondupotier.net");
+});
+
+test("réservation : « sur réservation » l'emporte sur « entrée libre »", () => {
+  assert.equal(reservationExplicite("Réservation obligatoire, entrée libre dans la limite des places"), true);
+  assert.equal(reservationExplicite("Gratuit, entrée libre sur réservation"), true);
+  assert.equal(reservationExplicite("Entrée libre, sans réservation"), false);
+  assert.equal(reservationExplicite("Sans réservation nécessaire"), false);
+});
+
+test("région : « sauf » et « fermé » retirent les jours cités", () => {
+  const jours = (precision: string) => creneaux(`01/12/2026||31/12/2026||||||${precision}||`)[0]?.joursSemaine;
+  assert.deepEqual(jours("Tous les jours sauf le lundi"), [0, 2, 3, 4, 5, 6]);
+  assert.deepEqual(jours("Ouvert tous les jours et fermé les mardis"), [0, 1, 3, 4, 5, 6]);
+  assert.deepEqual(jours("Jeudi et samedi mais fermé le samedi 26"), [4]);
+  assert.deepEqual(jours("La ferme ouverte le samedi"), [6]); // une ferme n'est pas « fermé »
+});
+
+test("région : l'heure n'est lue que si elle est annoncée (« de 14h », « à 15h30 ») ; un rang de jour est trop flou", () => {
+  const debut = (precision: string) => creneaux(`05/12/2026||06/12/2026||||||${precision}||`)[0]?.debut;
+  assert.equal(debut("Durée 1h30"), null);
+  assert.equal(debut("À partir de 14h30"), "14:30");
+  assert.equal(debut("Le samedi à 9h"), "09:00");
+  assert.deepEqual(creneaux("01/01/2026||31/12/2026||||||Le 1er dimanche du mois de 10h à 12h||"), []);
+});
+
+test("une fin qui n'est pas après le début est inconnue (après minuit, ou « 10 h – 10 h »)", () => {
+  assert.equal(creneaux("05/12/2026||05/12/2026||10:00||10:00||||")[0]!.fin, null);
+  assert.equal(depuisMetropole({ ...metro, heure_debut: "18:00", heure_fin: "00:30" })!.fin, null);
+  assert.equal(depuisMetropole(metro)!.fin, "12:00");
+});
+
+test("métropole : une ligne sans date lisible est écartée (la base l'exige)", () => {
+  assert.equal(depuisMetropole({ ...metro, date: undefined }), null);
+  assert.equal(depuisMetropole({ ...metro, date: "05/12/2026" }), null);
+});
+
+test("ajouts : heure, date, âges et fin incohérents sont refusés", () => {
+  assert.match(erreurAjout({ ...ajout, debut: "25:99" })!, /debut/);
+  assert.match(erreurAjout({ ...ajout, date: "2026-02-30" })!, /date/);
+  assert.match(erreurAjout({ ...ajout, debut: "16:00", fin: "15:00" })!, /fin/);
+  assert.match(erreurAjout({ ...ajout, ageMin: 9, ageMax: 3 })!, /ageMin/);
+});

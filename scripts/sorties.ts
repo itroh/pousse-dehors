@@ -40,6 +40,7 @@ const HEURE_MAX = "20:00"; // rien qui commence à 20 h ou plus (DEC-13)
 const AGE_MIN = 3;
 const AGE_MAX = 9;
 const AJOUTS = "donnees/sorties-ajoutees.json";
+const DELAI_MS = 120_000; // une source qui ne répond pas fait échouer la nuit au lieu de la bloquer
 const NB_JOURS = 4; // aujourd'hui + 3 : le site garde de la marge si la mise à jour de la nuit échoue
 
 const METROPOLE_API =
@@ -146,23 +147,32 @@ export function commenceAvant20h(debut: string | null): boolean {
 /** Ne dit « réservation » que si le texte l'écrit explicitement ; sinon null (non précisé). */
 export function reservationExplicite(...textes: (string | null | undefined)[]): boolean | null {
   const t = textes.filter(Boolean).join(" ").toLowerCase();
-  if (/sans (r[ée]servation|inscription)|entr[ée]e libre/.test(t)) return false;
+  // « sans réservation » d'abord, puis « sur réservation », qui l'emporte sur « entrée libre » (« entrée libre sur réservation »).
+  if (/sans (r[ée]servation|inscription)/.test(t)) return false;
   if (/sur (r[ée]servation|inscription)|r[ée]servation (obligatoire|n[ée]cessaire|conseill[ée]e|indispensable)|inscription (obligatoire|n[ée]cessaire|conseill[ée]e|indispensable)/.test(t)) return true;
+  if (/entr[ée]e libre/.test(t)) return false;
   return null;
 }
 
 const ouiNon = (v: unknown): boolean | null => (v === "oui" ? true : v === "non" ? false : null);
 const texte = (v: unknown): string | null => (typeof v === "string" && v.trim() ? v.trim() : null);
+/** Un lien web, ou null : un « javascript: » venu d'une source ne doit jamais devenir un lien cliquable. */
+export const lienWeb = (v: unknown): string | null => {
+  const t = texte(v)?.replace(/^www\./i, "https://www.");
+  return t && /^https?:\/\//i.test(t) ? t : null;
+};
+/** Une heure de fin qui n'est pas après le début (après minuit, ou « 10 h – 10 h ») est inconnue. */
+const finApres = (debut: string | null, fin: string | null) => (fin && debut && fin <= debut ? null : fin);
 const liste = (v: unknown): string[] => (Array.isArray(v) ? v : typeof v === "string" && v ? v.split(", ") : []);
 
 export async function lireJson(url: string): Promise<any[]> {
-  const rep = await fetch(url);
+  const rep = await fetch(url, { signal: AbortSignal.timeout(DELAI_MS) });
   if (!rep.ok) throw new Error(`${url} → HTTP ${rep.status}`);
   return (await rep.json()) as any[];
 }
 
 export async function lireTexte(url: string): Promise<string> {
-  const rep = await fetch(url);
+  const rep = await fetch(url, { signal: AbortSignal.timeout(DELAI_MS) });
   if (!rep.ok) throw new Error(`${url} → HTTP ${rep.status}`);
   return rep.text();
 }
@@ -195,6 +205,7 @@ export function depuisMetropole(r: any): Sortie | null {
   // Le marquage « enfants » de la source rate des sorties « Jeune public », des fêtes de Noël, des parades (DEC-23) : on les rattrape.
   if (r.accueil_enfant !== "oui" && !/Jeune Public/i.test(pub) && !titreAnnonceUneFete(r.nom ?? "")) return null;
   if (r.annule === "oui") return null;
+  if (typeof r.date !== "string" || !DATE.test(r.date)) return null;
   if (typeof r.latitude !== "number" || typeof r.longitude !== "number") return null;
   const ageMin = Number(pub.match(/Age minimum : (\d+)/)?.[1] ?? NaN);
   const ageMaxBrut = Number(pub.match(/Age maximum : (\d+)/)?.[1] ?? NaN);
@@ -213,7 +224,7 @@ export function depuisMetropole(r: any): Sortie | null {
     description: texte(r.description_evt),
     date: r.date,
     debut,
-    fin: texte(r.heure_fin),
+    fin: finApres(debut, texte(r.heure_fin)),
     lieu: texte(r.lieu),
     adresse: texte(r.adresse),
     ville: texte(r.ville),
@@ -227,9 +238,9 @@ export function depuisMetropole(r: any): Sortie | null {
     prix: texte(r.precisions_tarifs_evt),
     reservation: reservationExplicite(r.description_evt, r.precisions_tarifs_evt, r.info_suppl_evt),
     complet: ouiNon(r.complet),
-    image: texte(r.media_url),
-    lienSource: texte(r.lien_agenda),
-    lienOrganisateur: texte(r.url_site),
+    image: lienWeb(r.media_url),
+    lienSource: lienWeb(r.lien_agenda),
+    lienOrganisateur: lienWeb(r.url_site),
     accesFauteuil: ouiNon(r.h_moteur),
   };
 }
@@ -265,12 +276,21 @@ export function creneaux(granule: string | null): Creneau[] {
     const au = iso(f[1] ?? "");
     if (!du || !au) return [];
     const precision = f.slice(4).join(" ").toLowerCase();
-    const nommes = JOURS_SEMAINE.flatMap((j, i) => (precision.includes(j) ? [i] : []));
+    // « 1er dimanche du mois », « 2e samedi » : on ne sait pas lequel, on écarte plutôt que d'afficher tous les dimanches.
+    if (new RegExp(`\\d+\\s*(er|e|eme|ème)\\s+(${JOURS_SEMAINE.join("|")})`).test(precision)) return [];
+    // Les jours cités après « sauf » ou « fermé » sont retirés (« tous les jours sauf le lundi »).
+    const [ouverts = "", ...fermes] = precision.split(/\bsauf\b|fermé|fermeture/);
+    const cites = (t: string) => JOURS_SEMAINE.flatMap((j, i) => (t.includes(j) ? [i] : []));
+    const exclus = cites(fermes.join(" "));
+    let nommes = cites(ouverts);
+    if (exclus.length) nommes = (nommes.length ? nommes : [0, 1, 2, 3, 4, 5, 6]).filter((i) => !exclus.includes(i));
     const longue = (Date.parse(au) - Date.parse(du)) / 86_400_000 > LONGUE_PERIODE_JOURS;
     if (longue && nommes.length === 0) return [];
-    const heure = precision.match(/(\d{1,2})\s*h\s*(\d{2})?/);
-    const debut = texte(f[2]) ?? (heure ? `${heure[1]!.padStart(2, "0")}:${heure[2] ?? "00"}` : null);
-    return [{ du, au, debut, fin: texte(f[3]), joursSemaine: nommes.length ? nommes : null }];
+    // Une heure annoncée (« de 14h », « à 15h30 ») ; jamais une durée (« 1h30 »).
+    const heure = precision.match(/(?:^|\s)(?:de|d[èe]s|[àa])\s+(\d{1,2})\s*h\s*(\d{2})?/);
+    const lue = heure && Number(heure[1]) < 24 ? `${heure[1]!.padStart(2, "0")}:${heure[2] ?? "00"}` : null;
+    const debut = texte(f[2]) ?? lue;
+    return [{ du, au, debut, fin: finApres(debut, texte(f[3])), joursSemaine: nommes.length ? nommes : null }];
   });
 }
 
@@ -313,7 +333,7 @@ export function depuisRegion(r: any, jours: string[]): Sortie[] {
         complet: null,
         image: null,
         lienSource: null,
-        lienOrganisateur: texte(r.commweb),
+        lienOrganisateur: lienWeb(r.commweb),
         accesFauteuil: null,
       });
     }
@@ -411,19 +431,22 @@ export function depuisDatatourisme(r: Record<string, string>, jours: string[]): 
 
 const PILULES_VALIDES: (Pilule | null)[] = ["Spectacles", "Ateliers et jeux", "Histoires", "Expos et visites", "Fêtes et marchés", null];
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
-const HEURE = /^\d{2}:\d{2}$/;
+const HEURE = /^([01]\d|2[0-3]):[0-5]\d$/;
+const dateReelle = (d: string) => DATE.test(d) && new Date(`${d}T12:00:00Z`).toISOString().startsWith(d);
 const ID_AJOUT = /^[a-z0-9-]+$/;
 
 /** Ce qui ne va pas dans une sortie ajoutée, ou null si elle est complète. Le fichier est écrit par un agent : on vérifie tout. */
 export function erreurAjout(a: any): string | null {
   if (!texte(a?.titre)) return "titre manquant";
   if (a.id != null && (typeof a.id !== "string" || !ID_AJOUT.test(a.id))) return "id en minuscules, chiffres et tirets attendu";
-  if (typeof a.date !== "string" || !DATE.test(a.date)) return "date au format AAAA-MM-JJ attendue";
+  if (typeof a.date !== "string" || !dateReelle(a.date)) return "date au format AAAA-MM-JJ attendue";
   for (const h of ["debut", "fin"]) if (a[h] != null && !HEURE.test(a[h])) return `${h} au format HH:MM attendu`;
+  if (a.debut && a.fin && a.fin <= a.debut) return "fin après le début attendue";
   if (typeof a.lat !== "number" || typeof a.lon !== "number") return "lat et lon (nombres) attendus";
   if (!dansUneZone({ lat: a.lat, lon: a.lon })) return "hors des zones couvertes (70 km de Nantes, 50 km de Vannes ou d'Auray)";
   if (!/^https:\/\//.test(a.lienOrganisateur ?? "")) return "lienOrganisateur (https://…) attendu : la source doit toujours être là";
   for (const k of ["ageMin", "ageMax"]) if (a[k] != null && !Number.isInteger(a[k])) return `${k} entier ou null attendu`;
+  if (a.ageMin != null && a.ageMax != null && a.ageMin > a.ageMax) return "ageMin plus petit que ageMax attendu";
   if (!PILULES_VALIDES.includes(a.pilule ?? null)) return `pilule inconnue : ${a.pilule}`;
   return null;
 }
@@ -548,7 +571,9 @@ async function rangerDansLaBase(sorties: Sortie[], aujourdhui: string) {
     if (error) throw new Error(`Base : envoi refusé (${error.message})`);
   }
   // Une sortie à venir absente de ce passage a été retirée par sa source ; une sortie passée ne sert plus (les favoris gardent leur copie).
-  const retirees = await base.from("sorties").delete().gte("date", aujourdhui).lt("vuLe", vuLe);
+  // Une sortie masquée reste (invisible, elle garde son masquage si elle revient) ; une source qui n'a rien donné garde ses sorties.
+  const sources = [...new Set(sorties.map((s) => s.source))];
+  const retirees = await base.from("sorties").delete().gte("date", aujourdhui).lt("vuLe", vuLe).neq("statut", "inactif").in("source", sources);
   const passees = await base.from("sorties").delete().lt("date", aujourdhui);
   if (retirees.error || passees.error) throw new Error(`Base : nettoyage refusé (${(retirees.error ?? passees.error)!.message})`);
   console.log(`${sorties.length} sorties rangées dans la base`);
